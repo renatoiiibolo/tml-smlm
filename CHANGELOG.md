@@ -2,6 +2,13 @@
 
 Each entry says what changed and which part of the paper it keeps in step with.
 
+## 0.2.1
+
+Figure 5 only. No analysis, result file or paper number changes.
+
+### Changed
+- `figures/paper_figures.py`: the Figure 5 legend lists only the molecule colours and the archive and radiation-quality shapes, in one row. The open marker, the no-signal cross and the dotted floor are labelled on the panels. The y-axis label "Discriminative spatial scale (nm)" appears on all three panels, as the 0.2.0 entry states. The figure is 13.0 by 5.5 inches. *Paper: Figure 5.*
+
 ## 0.2.0
 
 Released alongside the revised manuscript.

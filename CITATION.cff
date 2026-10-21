@@ -6,7 +6,7 @@ message: >-
   data/README.md for further provenance notes.
 title: "tml-smlm: multi-scale topological machine learning for single-molecule localization microscopy"
 type: software
-version: 0.2.0
+version: 0.2.1
 license: GPL-3.0-or-later
 repository-code: "https://github.com/renatoiiibolo/tml-smlm"
 authors:

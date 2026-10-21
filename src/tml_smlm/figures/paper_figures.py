@@ -63,7 +63,7 @@ FONT_SIZE = 13
 LABEL_SIZE = 14
 PANEL_LABEL_SIZE = 19
 
-WIDE_3 = (13.0, 7.5)          # 1x3 layout (Fig. 5)
+WIDE_3 = (13.0, 5.5)          # 1x3 layout (Fig. 5)
 GRID_2x2 = (12.0, 10.5)       # 2x2 layout (Figs. 2, 4)
 FIG3_SIZE = (13.0, 9.5)       # Fig. 3, three panels in a 2x2-ish gridspec
 
@@ -819,36 +819,40 @@ def make_fig5(d: Dict, out_dir: Path) -> None:
             ax.annotate("silent", xy=(stp, silent_y), xytext=(0, 10), textcoords="offset points",
                         fontsize=TICK_SIZE, color=NS_COLOR, ha="center", va="bottom")
         if silent_tps:
-            ax.axhline(vmin - 0.08 * vrange, color=SPINE_COLOR, lw=0.8, ls=":", zorder=1)
+            floor_y = vmin - 0.08 * vrange
+            ax.axhline(floor_y, color=SPINE_COLOR, lw=0.8, ls=":", zorder=1)
+            ax.annotate("no-signal zone", xy=(0.03, floor_y), xycoords=("axes fraction", "data"),
+                        xytext=(0, -4), textcoords="offset points", fontsize=TICK_SIZE - 1,
+                        color=NS_COLOR, ha="left", va="top", style="italic")
             ax.set_ylim(silent_y - 0.30 * vrange, vmax + 0.20 * vrange)
+        if contested_tp:
+            ax.annotate("open: seeds\ndisagree", xy=(min(contested_tp), min(contested_pos)),
+                        xytext=(-12, -6), textcoords="offset points", fontsize=TICK_SIZE - 1,
+                        color=NS_COLOR, ha="right", va="top", style="italic")
 
         ax.set_xscale("log")
         ax.set_xlabel("Time post-irradiation (h)")
         _style_ax(ax)
 
-    axes[0].set_ylabel("Discriminative spatial scale\n(nm)")
+    for ax in axes:
+        ax.set_ylabel("Discriminative spatial scale (nm)")
 
     for i, (ax, (src, marker, _s, _l)) in enumerate(zip(axes, HEADLINE_PANELS)):
         _panel_label(ax, f"({chr(97 + i)})")
         ax.set_title(f"{DATASET_LABEL[src].split(',')[0]}, {MARKER_LABEL[marker]}",
                      fontsize=TICK_SIZE, color=TEXT_COLOR, pad=6)
 
-    handles = [Line2D([0], [0], color=MARKER_COLOR[m], marker="o", ms=9, lw=2.2, label=MARKER_LABEL[m])
+    # The legend holds the two keys found nowhere else: molecule (colour) and
+    # archive with radiation quality (shape). The open marker, the cross and the
+    # dotted floor are labelled on the panels.
+    handles = [Line2D([0], [0], color=MARKER_COLOR[m], lw=3.0, label=MARKER_LABEL[m])
                for m in ["Mre11", "yH2AX"]]
-    handles.append(Line2D([0], [0], marker="o", color="w", markerfacecolor="white",
-                          markeredgecolor=TEXT_COLOR, markeredgewidth=2.0, ms=10,
-                          label="contested position (signal present, seeds disagree)"))
-    handles.append(Line2D([0], [0], marker="x", color="w", markerfacecolor=NS_COLOR,
-                          markeredgecolor=NS_COLOR, ms=10, markeredgewidth=2.2,
-                          label="no seed-stable signal at this timepoint"))
-    handles.append(Line2D([0], [0], color=SPINE_COLOR, lw=0.8, ls=":",
-                          label="floor: separates real data from the 'no signal' zone below"))
     handles += [Line2D([0], [0], marker=DATASET_MARKER_SHAPE[s], color="w", markerfacecolor=TEXT_COLOR,
                        markeredgecolor="white", ms=10, label=DATASET_LABEL[s]) for s in ("kuentzelmann", "hahn")]
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.01),
-               ncol=3, framealpha=1.0, edgecolor="#CCCCCC", fontsize=LEGEND_SIZE)
+               ncol=4, framealpha=1.0, edgecolor="#CCCCCC", fontsize=LEGEND_SIZE)
     fig.tight_layout()
-    fig.subplots_adjust(bottom=0.22)
+    fig.subplots_adjust(bottom=0.20)
     _savefig(fig, out_dir / "fig5_spatial_trajectory")
 
     _write_notes(out_dir, "fig5_spatial_trajectory",
