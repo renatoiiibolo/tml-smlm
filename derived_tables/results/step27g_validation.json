@@ -1,0 +1,240 @@
+{
+ "equal_null": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 0.042,
+    "mc_se": 0.006,
+    "n": 1000
+   },
+   "called": {
+    "rate": 0.042,
+    "mc_se": 0.006,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999,
+   "bins_nonempty_mean": 10.0,
+   "share_remaining": {
+    "median": 0.872,
+    "q25_q75": [
+     0.284,
+     1.292
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 0.047,
+    "mc_se": 0.007,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 1.0
+  },
+  "state_ten_bins": "IN",
+  "state_five_bins": "IN"
+ },
+ "above_cap_null": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 0.045,
+    "mc_se": 0.007,
+    "n": 1000
+   },
+   "called": {
+    "rate": 0.045,
+    "mc_se": 0.007,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.941,
+   "bins_nonempty_mean": 2.04,
+   "share_remaining": {
+    "median": 0.73,
+    "q25_q75": [
+     0.237,
+     0.917
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 0.042,
+    "mc_se": 0.006,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.941
+  },
+  "state_ten_bins": "IN",
+  "state_five_bins": "IN"
+ },
+ "count_null": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 0.07,
+    "mc_se": 0.008,
+    "n": 1000
+   },
+   "called": {
+    "rate": 0.065,
+    "mc_se": 0.008,
+    "n": 918
+   },
+   "share_called": 0.918,
+   "free_share": 0.63,
+   "bins_nonempty_mean": 10.0,
+   "share_remaining": {
+    "median": 0.019,
+    "q25_q75": [
+     -0.032,
+     0.067
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 0.18,
+    "mc_se": 0.012,
+    "n": 987
+   },
+   "share_called": 0.987,
+   "free_share": 0.782
+  },
+  "state_ten_bins": "IN*",
+  "state_five_bins": "LIBERAL"
+ },
+ "disjoint_null": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 0.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "called": null,
+   "share_called": 0.0,
+   "free_share": 0.0,
+   "bins_nonempty_mean": 6.7,
+   "share_remaining": null
+  },
+  "five_bins_step27f": {
+   "called": null,
+   "share_called": 0.0,
+   "free_share": 0.084
+  },
+  "state_ten_bins": "not called",
+  "state_five_bins": "not called"
+ },
+ "shape_equal": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999,
+   "bins_nonempty_mean": 10.0,
+   "share_remaining": {
+    "median": 0.999,
+    "q25_q75": [
+     0.985,
+     1.007
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 1.0
+  },
+  "state_ten_bins": "power",
+  "state_five_bins": "power"
+ },
+ "area_overlap_null": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999,
+   "bins_nonempty_mean": 1.08,
+   "share_remaining": {
+    "median": 1.0,
+    "q25_q75": [
+     0.999,
+     1.001
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999
+  },
+  "state_ten_bins": "power",
+  "state_five_bins": "power"
+ },
+ "area_overlap_shape": {
+  "studies": 1000,
+  "ten_bins": {
+   "all": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999,
+   "bins_nonempty_mean": 1.08,
+   "share_remaining": {
+    "median": 1.0,
+    "q25_q75": [
+     1.0,
+     1.001
+    ]
+   }
+  },
+  "five_bins_step27f": {
+   "called": {
+    "rate": 1.0,
+    "mc_se": 0.0,
+    "n": 1000
+   },
+   "share_called": 1.0,
+   "free_share": 0.999
+  },
+  "state_ten_bins": "power",
+  "state_five_bins": "power"
+ }
+}

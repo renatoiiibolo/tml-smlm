@@ -1,0 +1,104 @@
+step27e_area_stratified_energy: summary
+==============================================================================
+
+Within-bin permutations over 10 quantile bins of the masked area, 999 permutations; energy statistic in W2 units.
+observed = departure of the irradiated (or first) group; null mean = what the area composition alone gives; excess = observed - null mean;
+free share = nuclei in a bin with both groups (identified from 0.5). Primary matrix: after the declared linear count adjustment.
+
+Section B (timepoints against the unirradiated nuclei)
+  kuentzelmann/NHDF/53BP1: beyond size (Holm survivors, identified) ['0.08h', '0.5h', '1h', '4h', '8h']; all Holm survivors ['0.08h', '0.5h', '1h', '4h', '8h']
+      0.08h area  215.2 vs  209.2 um2  observed     79.7  null mean     5.7  excess     74.0 (share 0.928)  p 0.0140  free 1.00 ID    raw: observed     90.0 excess     83.3 p 0.0110
+       0.5h area  221.2 vs  209.2 um2  observed    281.7  null mean    27.6  excess    254.1 (share 0.902)  p 0.0010  free 1.00 ID    raw: observed    281.0 excess    253.5 p 0.0010
+         1h area  262.4 vs  209.2 um2  observed    389.0  null mean   146.2  excess    242.8 (share 0.624)  p 0.0120  free 0.73 ID    raw: observed    388.8 excess    243.9 p 0.0060
+        24h area  225.8 vs  209.2 um2  observed    125.5  null mean    52.6  excess     72.9 (share 0.581)  p 0.0540  free 0.79 ID    raw: observed    122.7 excess     71.2 p 0.0690
+         4h area  211.8 vs  209.2 um2  observed    291.3  null mean     5.8  excess    285.6 (share 0.98)  p 0.0010  free 1.00 ID    raw: observed    311.5 excess    305.1 p 0.0010
+         8h area  244.0 vs  209.2 um2  observed    426.6  null mean    21.1  excess    405.4 (share 0.95)  p 0.0010  free 1.00 ID    raw: observed    433.6 excess    411.6 p 0.0010
+  kuentzelmann/NHDF/yH2AX: beyond size (Holm survivors, identified) ['4h']; all Holm survivors ['4h']
+      0.08h area  215.2 vs  209.2 um2  observed     53.1  null mean     4.3  excess     48.8 (share 0.919)  p 0.0390  free 1.00 ID    raw: observed     52.8 excess     47.6 p 0.0540
+       0.5h area  221.2 vs  209.2 um2  observed     19.2  null mean     1.9  excess     17.2 (share 0.898)  p 0.1840  free 1.00 ID    raw: observed     51.1 excess     44.5 p 0.0830
+         1h area  262.4 vs  209.2 um2  observed      0.1  null mean     8.8  excess     -8.7 (share -186.803)  p 0.5950  free 0.73 ID    raw: observed    126.3 excess     90.3 p 0.0050
+        24h area  225.8 vs  209.2 um2  observed    -18.2  null mean    -0.6  excess    -17.6 (share None)  p 0.7890  free 0.79 ID    raw: observed     -6.8 excess    -14.3 p 0.6280
+         4h area  211.8 vs  209.2 um2  observed    181.2  null mean     1.8  excess    179.4 (share 0.99)  p 0.0020  free 1.00 ID    raw: observed    263.1 excess    261.9 p 0.0010
+         8h area  244.0 vs  209.2 um2  observed     61.0  null mean    14.6  excess     46.4 (share 0.761)  p 0.0630  free 1.00 ID    raw: observed     60.0 excess     45.8 p 0.0790
+  kuentzelmann/U87/53BP1: beyond size (Holm survivors, identified) ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; all Holm survivors ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      0.08h area  175.1 vs  215.3 um2  observed    369.6  null mean    52.7  excess    316.9 (share 0.857)  p 0.0010  free 0.91 ID    raw: observed    417.3 excess    355.8 p 0.0010
+       0.5h area  190.7 vs  215.3 um2  observed    876.0  null mean    40.3  excess    835.7 (share 0.954)  p 0.0010  free 1.00 ID    raw: observed    948.1 excess    904.2 p 0.0010
+         1h area  210.4 vs  215.3 um2  observed    842.5  null mean   102.8  excess    739.8 (share 0.878)  p 0.0010  free 0.69 ID    raw: observed    901.3 excess    793.9 p 0.0010
+        24h area  212.2 vs  215.3 um2  observed    748.9  null mean    79.3  excess    669.6 (share 0.894)  p 0.0010  free 0.82 ID    raw: observed    969.6 excess    858.5 p 0.0010
+         4h area  221.4 vs  215.3 um2  observed    869.5  null mean    35.5  excess    834.0 (share 0.959)  p 0.0010  free 0.91 ID    raw: observed    911.9 excess    882.5 p 0.0010
+         8h area  225.0 vs  215.3 um2  observed    866.8  null mean    79.9  excess    786.9 (share 0.908)  p 0.0010  free 0.79 ID    raw: observed   1140.7 excess   1044.0 p 0.0010
+  kuentzelmann/U87/yH2AX: beyond size (Holm survivors, identified) ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; all Holm survivors ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      0.08h area  175.1 vs  215.3 um2  observed    232.7  null mean    27.1  excess    205.6 (share 0.884)  p 0.0010  free 0.91 ID    raw: observed    269.8 excess    236.4 p 0.0010
+       0.5h area  190.7 vs  215.3 um2  observed    393.9  null mean    33.7  excess    360.2 (share 0.915)  p 0.0010  free 1.00 ID    raw: observed    449.0 excess    412.4 p 0.0010
+         1h area  210.4 vs  215.3 um2  observed    420.4  null mean    83.8  excess    336.6 (share 0.801)  p 0.0010  free 0.69 ID    raw: observed    512.4 excess    413.4 p 0.0010
+        24h area  212.2 vs  215.3 um2  observed    309.4  null mean    56.6  excess    252.8 (share 0.817)  p 0.0010  free 0.82 ID    raw: observed    345.6 excess    277.1 p 0.0010
+         4h area  221.4 vs  215.3 um2  observed    528.1  null mean    11.9  excess    516.3 (share 0.978)  p 0.0010  free 0.91 ID    raw: observed    598.1 excess    585.5 p 0.0010
+         8h area  225.0 vs  215.3 um2  observed    547.3  null mean    44.9  excess    502.4 (share 0.918)  p 0.0010  free 0.79 ID    raw: observed    715.6 excess    658.2 p 0.0010
+  hahn/HGF/Mre11: beyond size (Holm survivors, identified) []; all Holm survivors []
+      0.16h area  257.3 vs  279.7 um2  observed    -27.6  null mean    -0.8  excess    -26.8 (share None)  p 0.9970  free 0.90 ID    raw: observed     13.6 excess     14.6 p 0.1680
+       0.5h area  244.5 vs  279.7 um2  observed     26.4  null mean    10.9  excess     15.5 (share 0.588)  p 0.1660  free 0.81 ID    raw: observed     34.1 excess     20.0 p 0.1520
+         1h area  267.0 vs  279.7 um2  observed     -3.1  null mean    -4.5  excess      1.3 (share None)  p 0.3590  free 0.90 ID    raw: observed     -0.2 excess      5.5 p 0.2770
+        24h area  269.5 vs  279.7 um2  observed     24.1  null mean    -4.2  excess     28.3 (share 1.173)  p 0.0500  free 1.00 ID    raw: observed     26.2 excess     28.7 p 0.0760
+         2h area  258.5 vs  279.7 um2  observed     13.0  null mean    15.3  excess     -2.3 (share -0.174)  p 0.4600  free 0.89 ID    raw: observed     10.6 excess     -4.4 p 0.5000
+         3h area  242.9 vs  279.7 um2  observed      1.0  null mean     7.3  excess     -6.3 (share -6.204)  p 0.5650  free 0.90 ID    raw: observed      0.9 excess     -6.5 p 0.5720
+        48h area  307.4 vs  279.7 um2  observed     -7.7  null mean     0.5  excess     -8.2 (share None)  p 0.6400  free 0.90 ID    raw: observed     26.5 excess     23.0 p 0.1180
+  hahn/HGF/yH2AX: beyond size (Holm survivors, identified) ['0.16h', '0.5h', '1h', '2h', '48h']; all Holm survivors ['0.16h', '0.5h', '1h', '2h', '48h']
+      0.16h area  257.3 vs  279.7 um2  observed   2016.4  null mean     7.3  excess   2009.0 (share 0.996)  p 0.0010  free 0.90 ID    raw: observed   2198.1 excess   2189.2 p 0.0010
+       0.5h area  244.5 vs  279.7 um2  observed    571.6  null mean    16.0  excess    555.6 (share 0.972)  p 0.0010  free 0.81 ID    raw: observed    570.8 excess    554.2 p 0.0010
+         1h area  267.0 vs  279.7 um2  observed    800.8  null mean    -4.5  excess    805.3 (share 1.006)  p 0.0010  free 0.90 ID    raw: observed    863.8 excess    869.2 p 0.0010
+        24h area  269.5 vs  279.7 um2  observed      7.7  null mean    -9.4  excess     17.1 (share 2.227)  p 0.0890  free 1.00 ID    raw: observed     10.8 excess     20.5 p 0.0500
+         2h area  258.5 vs  279.7 um2  observed    525.2  null mean    24.3  excess    500.9 (share 0.954)  p 0.0010  free 0.89 ID    raw: observed    556.7 excess    532.0 p 0.0010
+         3h area  242.9 vs  279.7 um2  observed     24.6  null mean    24.6  excess     -0.1 (share -0.002)  p 0.4110  free 0.90 ID    raw: observed    218.1 excess    194.3 p 0.0010
+        48h area  307.4 vs  279.7 um2  observed    294.2  null mean    27.0  excess    267.2 (share 0.908)  p 0.0010  free 0.90 ID    raw: observed    317.4 excess    291.4 p 0.0010
+  hahn/MCF7/Mre11: beyond size (Holm survivors, identified) ['0.16h', '1h', '3h']; all Holm survivors ['0.16h', '1h', '3h']
+      0.16h area  162.0 vs  190.4 um2  observed    104.0  null mean    19.6  excess     84.5 (share 0.812)  p 0.0030  free 0.79 ID    raw: observed    123.5 excess    101.3 p 0.0020
+       0.5h area  209.8 vs  190.4 um2  observed     19.6  null mean     4.5  excess     15.1 (share 0.768)  p 0.1210  free 0.91 ID    raw: observed     21.1 excess     16.6 p 0.1150
+         1h area  176.7 vs  190.4 um2  observed     82.9  null mean    18.9  excess     64.0 (share 0.773)  p 0.0060  free 0.79 ID    raw: observed    164.3 excess    145.4 p 0.0010
+        24h area  166.8 vs  190.4 um2  observed     51.5  null mean    27.0  excess     24.4 (share 0.475)  p 0.1200  free 0.90 ID    raw: observed     49.8 excess     23.1 p 0.1120
+         2h area  231.5 vs  190.4 um2  observed    -30.4  null mean    45.0  excess    -75.4 (share None)  p 1.0000  free 0.80 ID    raw: observed     60.0 excess      8.8 p 0.3660
+         3h area  157.1 vs  190.4 um2  observed    145.3  null mean    50.5  excess     94.8 (share 0.652)  p 0.0010  free 0.80 ID    raw: observed    194.9 excess    145.1 p 0.0010
+        48h area  179.6 vs  190.4 um2  observed      8.4  null mean     1.0  excess      7.5 (share 0.886)  p 0.2340  free 0.80 ID    raw: observed     34.6 excess     33.4 p 0.0250
+  hahn/MCF7/yH2AX: beyond size (Holm survivors, identified) ['24h', '2h', '48h']; all Holm survivors ['24h', '2h', '48h']
+      0.16h area  162.0 vs  190.4 um2  observed     57.4  null mean    35.6  excess     21.8 (share 0.379)  p 0.2000  free 0.79 ID    raw: observed     77.5 excess     41.1 p 0.1150
+       0.5h area  209.8 vs  190.4 um2  observed    -17.1  null mean     5.7  excess    -22.8 (share None)  p 0.9660  free 0.91 ID    raw: observed     30.2 excess     23.9 p 0.1130
+         1h area  176.7 vs  190.4 um2  observed     35.7  null mean    24.4  excess     11.3 (share 0.316)  p 0.2640  free 0.79 ID    raw: observed     94.0 excess     70.5 p 0.0360
+        24h area  166.8 vs  190.4 um2  observed    253.9  null mean    24.9  excess    228.9 (share 0.902)  p 0.0010  free 0.90 ID    raw: observed    256.6 excess    230.8 p 0.0010
+         2h area  231.5 vs  190.4 um2  observed    323.1  null mean    66.9  excess    256.2 (share 0.793)  p 0.0010  free 0.80 ID    raw: observed    352.8 excess    281.1 p 0.0010
+         3h area  157.1 vs  190.4 um2  observed    118.7  null mean    57.5  excess     61.2 (share 0.515)  p 0.0520  free 0.80 ID    raw: observed    136.1 excess     76.4 p 0.0390
+        48h area  179.6 vs  190.4 um2  observed    367.6  null mean    -1.3  excess    368.9 (share 1.004)  p 0.0010  free 0.80 ID    raw: observed    369.6 excess    370.0 p 0.0010
+
+Section A (two cell lines; p < 0.05 as in Table I)
+  hahn/Mre11
+     pooled observed    188.8  null mean   177.7  excess     11.1  p 0.2450  free 0.90 ID 
+      0.16h observed    324.5  null mean   227.3  excess     97.2  p 0.0240  free 0.40 NOT
+       0.5h observed    173.7  null mean    40.6  excess    133.1  p 0.0020  free 0.91 ID 
+         1h observed    634.0  null mean   488.8  excess    145.2  p 0.0420  free 0.20 NOT
+        24h observed    276.1  null mean   315.9  excess    -39.8  p 0.8970  free 0.30 NOT
+         2h observed     88.4  null mean   -13.3  excess    101.7  p 0.0010  free 0.90 ID 
+         3h observed    562.4  null mean   490.3  excess     72.1  p 0.0770  free 0.32 NOT
+        48h observed    162.6  null mean   194.2  excess    -31.6  p 0.9220  free 0.30 NOT
+  hahn/yH2AX
+     pooled observed    216.1  null mean   201.7  excess     14.3  p 0.2240  free 0.90 ID 
+      0.16h observed   1727.8  null mean   782.1  excess    945.7  p 0.0010  free 0.40 NOT
+       0.5h observed    464.5  null mean    76.7  excess    387.8  p 0.0010  free 0.91 ID 
+         1h observed    914.8  null mean   729.1  excess    185.7  p 0.0610  free 0.20 NOT
+        24h observed    348.8  null mean   315.0  excess     33.8  p 0.0460  free 0.30 NOT
+         2h observed    -15.7  null mean   -15.8  excess      0.1  p 0.4400  free 0.90 ID 
+         3h observed    303.4  null mean   322.7  excess    -19.3  p 0.6440  free 0.32 NOT
+        48h observed    412.0  null mean   322.4  excess     89.5  p 0.0370  free 0.30 NOT
+  kuentzelmann/53BP1
+     pooled observed    -12.8  null mean     2.6  excess    -15.4  p 1.0000  free 1.00 ID 
+      0.08h observed    196.2  null mean    12.3  excess    183.9  p 0.0010  free 0.90 ID 
+       0.5h observed    -58.7  null mean    -1.2  excess    -57.6  p 1.0000  free 0.92 ID 
+         1h observed    -43.2  null mean    -1.7  excess    -41.5  p 0.9880  free 0.90 ID 
+        24h observed     13.2  null mean    18.1  excess     -4.9  p 0.4900  free 0.91 ID 
+         4h observed     76.0  null mean    19.6  excess     56.5  p 0.0850  free 0.81 ID 
+         8h observed    253.4  null mean    -2.9  excess    256.3  p 0.0010  free 1.00 ID 
+  kuentzelmann/yH2AX
+     pooled observed     -8.7  null mean     1.4  excess    -10.2  p 1.0000  free 1.00 ID 
+      0.08h observed    269.2  null mean    33.7  excess    235.5  p 0.0020  free 0.90 ID 
+       0.5h observed      8.9  null mean    17.1  excess     -8.2  p 0.5450  free 0.92 ID 
+         1h observed    -30.7  null mean    -2.5  excess    -28.1  p 0.9600  free 0.90 ID 
+        24h observed      4.2  null mean    -5.5  excess      9.7  p 0.2540  free 0.91 ID 
+         4h observed   -125.8  null mean   -12.9  excess   -112.9  p 1.0000  free 0.81 ID 
+         8h observed    182.2  null mean     3.1  excess    179.0  p 0.0010  free 1.00 ID 

@@ -1,0 +1,154 @@
+step28d: draw-averaged estimates and the noise floor of the capped subsample
+==============================================================================
+
+Noise floor: median own distance of a nucleus at the cap (its diagrams on different draws) against the median
+distance between nuclei at the cap; own distance is zero below the cap
+  kuentzelmann/NHDF/53BP1: 149 of 165 nuclei at the cap, sham 20 of 20; own 667, between 1144, ratio 0.58; mean distance by members at the cap: 0 at cap: 1039 (120 pairs); 1 at cap: 1162 (2384 pairs); 2 at cap: 1195 (11026 pairs)
+  kuentzelmann/NHDF/yH2AX: 127 of 165 nuclei at the cap, sham 11 of 20; own 655, between 1111, ratio 0.59; mean distance by members at the cap: 0 at cap: 1132 (703 pairs); 1 at cap: 1346 (4826 pairs); 2 at cap: 1164 (8001 pairs)
+  kuentzelmann/U87/53BP1: 113 of 161 nuclei at the cap, sham 0 of 22; own 588, between 1043, ratio 0.56; mean distance by members at the cap: 0 at cap: 1263 (1128 pairs); 1 at cap: 1402 (5424 pairs); 2 at cap: 1089 (6328 pairs)
+  kuentzelmann/U87/yH2AX: 76 of 161 nuclei at the cap, sham 0 of 22; own 592, between 1071, ratio 0.55; mean distance by members at the cap: 0 at cap: 1207 (3570 pairs); 1 at cap: 1297 (6460 pairs); 2 at cap: 1114 (2850 pairs)
+  hahn/HGF/Mre11: 232 of 263 nuclei at the cap, sham 104 of 121; own 741, between 1171, ratio 0.63; mean distance by members at the cap: 0 at cap: 1477 (465 pairs); 1 at cap: 1815 (7192 pairs); 2 at cap: 1216 (26796 pairs)
+  hahn/HGF/yH2AX: 242 of 263 nuclei at the cap, sham 121 of 121; own 696, between 1171, ratio 0.59; mean distance by members at the cap: 0 at cap: 1368 (210 pairs); 1 at cap: 2252 (5082 pairs); 2 at cap: 1241 (29161 pairs)
+  hahn/MCF7/Mre11: 254 of 287 nuclei at the cap, sham 125 of 145; own 608, between 971, ratio 0.63; mean distance by members at the cap: 0 at cap: 1140 (528 pairs); 1 at cap: 1325 (8382 pairs); 2 at cap: 1032 (32131 pairs)
+  hahn/MCF7/yH2AX: 274 of 287 nuclei at the cap, sham 136 of 145; own 583, between 1077, ratio 0.54; mean distance by members at the cap: 0 at cap: 1019 (78 pairs); 1 at cap: 1165 (3562 pairs); 2 at cap: 1133 (37401 pairs)
+
+View 3 coupling on displacements averaged over the draws (cancer, normal, difference, interval of the difference)
+  published: kuentzelmann 0.5339, 0.1598, 0.3741 [0.1513, 0.5789]; hahn 0.2952, 0.1488, 0.1464 [-0.04, 0.3175]
+  101: kuentzelmann 0.5701, 0.2477, 0.3224 [0.1029, 0.5261]; hahn 0.3331, 0.1873, 0.1458 [-0.0351, 0.3168]
+  102: kuentzelmann 0.5618, 0.2167, 0.3451 [0.1072, 0.5474]; hahn 0.2902, 0.1728, 0.1173 [-0.0646, 0.2949]
+  103: kuentzelmann 0.5352, 0.1539, 0.3813 [0.14, 0.5671]; hahn 0.2803, 0.1543, 0.126 [-0.0493, 0.3057]
+  all_draws: kuentzelmann 0.5823, 0.2023, 0.38 [0.1516, 0.5816]; hahn 0.3169, 0.17, 0.1469 [-0.0387, 0.3119]
+  without_published: kuentzelmann 0.5802, 0.2165, 0.3637 [0.1336, 0.5569]; hahn 0.3188, 0.1779, 0.141 [-0.0394, 0.3267]
+  without_101: kuentzelmann 0.5774, 0.1855, 0.3919 [0.1637, 0.5745]; hahn 0.3044, 0.1627, 0.1417 [-0.0538, 0.3164]
+  without_102: kuentzelmann 0.5728, 0.1892, 0.3836 [0.1446, 0.5791]; hahn 0.3189, 0.1694, 0.1495 [-0.0181, 0.3267]
+  without_103: kuentzelmann 0.5833, 0.2182, 0.3651 [0.1372, 0.5531]; hahn 0.323, 0.1778, 0.1452 [-0.0311, 0.3216]
+  Monte Carlo SE over the draws, kuentzelmann: 0.021 against 0.110 over nuclei (ratio 0.19)
+  Monte Carlo SE over the draws, hahn: 0.006 against 0.089 over nuclei (ratio 0.07)
+
+Baseline-return survivors (Holm) on the draw-averaged matrix and on each draw: medoid statistic | all-pairs statistic
+  kuentzelmann/NHDF/53BP1
+      published: [] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 159 (next best +69%)
+      101: ['4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +36%)
+      102: ['24h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +132%)
+      103: ['24h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +21%)
+      all_draws: ['1h', '24h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +42%)
+      without_published: ['1h', '24h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +73%)
+      without_101: ['4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +32%)
+      without_102: ['1h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +15%)
+      without_103: ['1h', '24h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 147 (next best +43%)
+  kuentzelmann/NHDF/yH2AX
+      published: [] | ['4h']; sham medoid 163 (next best +7%)
+      101: [] | ['4h']; sham medoid 163 (next best +5%)
+      102: [] | ['4h']; sham medoid 163 (next best +8%)
+      103: [] | ['4h']; sham medoid 163 (next best +5%)
+      all_draws: [] | ['4h']; sham medoid 163 (next best +12%)
+      without_published: [] | ['4h']; sham medoid 163 (next best +9%)
+      without_101: [] | ['4h']; sham medoid 163 (next best +15%)
+      without_102: [] | ['4h']; sham medoid 163 (next best +10%)
+      without_103: [] | ['4h']; sham medoid 163 (next best +8%)
+  kuentzelmann/U87/53BP1
+      published: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +26%)
+      101: ['0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +24%)
+      102: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +25%)
+      103: ['0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +24%)
+      all_draws: ['0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +25%)
+      without_published: ['0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +24%)
+      without_101: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +25%)
+      without_102: ['0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +25%)
+      without_103: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 145 (next best +25%)
+  kuentzelmann/U87/yH2AX
+      published: ['4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      101: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      102: ['0.5h', '4h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      103: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      all_draws: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      without_published: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      without_101: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      without_102: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+      without_103: ['4h', '8h'] | ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; sham medoid 153 (next best +46%)
+  hahn/HGF/Mre11
+      published: [] | []; sham medoid 186 (next best +6%)
+      101: [] | []; sham medoid 186 (next best +1%)
+      102: [] | []; sham medoid 146 (next best +3%)
+      103: [] | []; sham medoid 186 (next best +4%)
+      all_draws: [] | []; sham medoid 186 (next best +2%)
+      without_published: [] | []; sham medoid 186 (next best +4%)
+      without_101: [] | []; sham medoid 186 (next best +2%)
+      without_102: [] | []; sham medoid 186 (next best +2%)
+      without_103: [] | []; sham medoid 186 (next best +2%)
+  hahn/HGF/yH2AX
+      published: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +18%)
+      101: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +15%)
+      102: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +62%)
+      103: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +43%)
+      all_draws: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +50%)
+      without_published: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +59%)
+      without_101: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +45%)
+      without_102: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +43%)
+      without_103: ['0.16h'] | ['0.16h', '0.5h', '1h', '2h', '48h']; sham medoid 223 (next best +53%)
+  hahn/MCF7/Mre11
+      published: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 276 (next best +11%)
+      101: [] | ['0.16h', '1h', '3h']; sham medoid 142 (next best +3%)
+      102: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 276 (next best +9%)
+      103: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 142 (next best +13%)
+      all_draws: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 276 (next best +2%)
+      without_published: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 142 (next best +2%)
+      without_101: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 276 (next best +3%)
+      without_102: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 142 (next best +1%)
+      without_103: [] | ['0.16h', '1h', '24h', '3h']; sham medoid 276 (next best +6%)
+  hahn/MCF7/yH2AX
+      published: [] | ['24h', '2h', '3h', '48h']; sham medoid 277 (next best +3%)
+      101: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +12%)
+      102: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +9%)
+      103: [] | ['24h', '2h', '3h', '48h']; sham medoid 190 (next best +7%)
+      all_draws: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +38%)
+      without_published: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +36%)
+      without_101: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +19%)
+      without_102: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +32%)
+      without_103: [] | ['24h', '2h', '3h', '48h']; sham medoid 221 (next best +36%)
+
+View 2 coupling on landscape values averaged over the draws (cancer, normal, difference, interval of the difference)
+  hahn/Mre11-yH2AX/scaleC_h0
+      published: 0.3263, 0.1776, 0.1486 [-0.0044, 0.3046]
+      101: 0.3851, 0.1467, 0.2384 [0.0717, 0.3991]
+      102: 0.3593, 0.1392, 0.2201 [0.0483, 0.3653]
+      103: 0.3124, 0.1802, 0.1322 [-0.04, 0.2995]
+      all_draws: 0.4748, 0.2095, 0.2654 [0.1109, 0.4233]
+      without_published: 0.4477, 0.1935, 0.2542 [0.0818, 0.4062]
+      without_101: 0.467, 0.2185, 0.2486 [0.0841, 0.3939]
+      without_102: 0.4251, 0.1998, 0.2253 [0.0601, 0.3807]
+      without_103: 0.4775, 0.1999, 0.2776 [0.1224, 0.4254]
+      Monte Carlo SE over the draws 0.032 against 0.080 over nuclei (ratio 0.40)
+  kuentzelmann/yH2AX-53BP1/scaleC_h1
+      published: 0.38, 0.2246, 0.1554 [-0.0584, 0.3572]
+      101: 0.3684, 0.1732, 0.1951 [-0.0142, 0.3967]
+      102: 0.3571, 0.2743, 0.0828 [-0.1371, 0.2772]
+      103: 0.374, 0.2171, 0.1568 [-0.0448, 0.3585]
+      all_draws: 0.415, 0.2749, 0.14 [-0.0712, 0.3456]
+      without_published: 0.4056, 0.2539, 0.1516 [-0.0721, 0.3557]
+      without_101: 0.4202, 0.2843, 0.1359 [-0.0793, 0.3414]
+      without_102: 0.4073, 0.2615, 0.1458 [-0.0641, 0.3565]
+      without_103: 0.4075, 0.2542, 0.1533 [-0.0691, 0.366]
+      Monte Carlo SE over the draws 0.012 against 0.106 over nuclei (ratio 0.11)
+  hahn/yH2AX-Mre11/noise_h1
+      published: 0.1943, 0.0041, 0.1902 [0.0218, 0.3639]
+      101: 0.2062, 0.0357, 0.1705 [-0.0074, 0.3376]
+      102: 0.1788, 0.0105, 0.1684 [-0.0031, 0.3345]
+      103: 0.1454, 0.0105, 0.135 [-0.0324, 0.3099]
+      all_draws: 0.2041, 0.0123, 0.1918 [0.0, 0.3612]
+      without_published: 0.1936, 0.0232, 0.1705 [-0.0013, 0.3339]
+      without_101: 0.1854, 0.0286, 0.1567 [-0.0149, 0.3388]
+      without_102: 0.2102, 0.0116, 0.1987 [0.0251, 0.3636]
+      without_103: 0.2139, 0.0128, 0.2011 [0.0188, 0.3682]
+      Monte Carlo SE over the draws 0.033 against 0.092 over nuclei (ratio 0.35)
+
+View 2 on bagged landscapes: balanced accuracy at the selected strength (singles, all draws, leave-one-out)
+  kuentzelmann/yH2AX/scaleC_h1/lambda1: published 0.592, 101 0.555, 102 0.613, 103 0.572, all_draws 0.589, without_published 0.579, without_101 0.586, without_102 0.577, without_103 0.585; nested 0.574
+      Monte Carlo SE of the accuracy over the draws 0.0068
+      null (1000 permutations, grid rebuilt): mean 0.531, SD 0.024, largest 0.613; p 0.01798; observed 2.4 and nested 1.8 SD above the mean
+  hahn/Mre11/scaleC_h0/lambda1: published 0.649, 101 0.648, 102 0.615, 103 0.644, all_draws 0.642, without_published 0.653, without_101 0.651, without_102 0.657, without_103 0.649; nested 0.639
+      Monte Carlo SE of the accuracy over the draws 0.0047
+      null (1000 permutations, grid rebuilt): mean 0.523, SD 0.018, largest 0.586; p 0.000999; observed 6.5 and nested 6.3 SD above the mean
+  hahn/yH2AX/noise_h1/lambda2: published 0.631, 101 0.649, 102 0.645, 103 0.636, all_draws 0.641, without_published 0.655, without_101 0.644, without_102 0.642, without_103 0.644; nested 0.621
+      Monte Carlo SE of the accuracy over the draws 0.0091
+      null (1000 permutations, grid rebuilt): mean 0.523, SD 0.020, largest 0.593; p 0.000999; observed 6.0 and nested 4.9 SD above the mean

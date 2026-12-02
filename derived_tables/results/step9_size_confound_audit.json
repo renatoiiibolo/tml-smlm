@@ -1,0 +1,714 @@
+{
+  "kuentzelmann": {
+    "53BP1": {
+      "source": "kuentzelmann",
+      "marker": "53BP1",
+      "n_features_total": 40,
+      "baseline_importance": 0.025,
+      "n_meaningful": 21,
+      "n_missing_size_data": 0,
+      "n_excluded_untested": 0,
+      "n_tested_flagged": 1,
+      "n_clean": 20,
+      "per_feature": {
+        "scaleB_h0_betti_var": {
+          "importance": 0.029836,
+          "spearman_rho_vs_diagonal": 0.1797,
+          "p_value": 0.00798246080150746,
+          "n": 217,
+          "tier": "clean"
+        },
+        "scaleB_h1_betti_mean": {
+          "importance": 0.027013,
+          "spearman_rho_vs_diagonal": 0.1173,
+          "p_value": 0.0847022342642483,
+          "n": 217,
+          "tier": "clean"
+        },
+        "scaleB_h1_betti_var": {
+          "importance": 0.028563,
+          "spearman_rho_vs_diagonal": 0.1163,
+          "p_value": 0.08754562612495137,
+          "n": 217,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.028493,
+          "spearman_rho_vs_diagonal": 0.2021,
+          "p_value": 0.0002403416391146088,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.02697,
+          "spearman_rho_vs_diagonal": 0.2007,
+          "p_value": 0.0002660648617182171,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_persistent_entropy": {
+          "importance": 0.030127,
+          "spearman_rho_vs_diagonal": 0.1281,
+          "p_value": 0.02073137517115751,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_mean": {
+          "importance": 0.05168,
+          "spearman_rho_vs_diagonal": -0.1281,
+          "p_value": 0.02071548497944288,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_var": {
+          "importance": 0.059154,
+          "spearman_rho_vs_diagonal": -0.0003,
+          "p_value": 0.9964062566614315,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_landscape_integral": {
+          "importance": 0.027239,
+          "spearman_rho_vs_diagonal": 0.3073,
+          "p_value": 1.4731595749965608e-08,
+          "n": 326,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h1_persistent_entropy": {
+          "importance": 0.03392,
+          "spearman_rho_vs_diagonal": 0.1412,
+          "p_value": 0.010684051059024858,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_betti_mean": {
+          "importance": 0.04227,
+          "spearman_rho_vs_diagonal": -0.1021,
+          "p_value": 0.0656566037387796,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_betti_var": {
+          "importance": 0.028376,
+          "spearman_rho_vs_diagonal": 0.0154,
+          "p_value": 0.7812991901708946,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.030363,
+          "spearman_rho_vs_diagonal": 0.0606,
+          "p_value": 0.27543671559818783,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.027721,
+          "spearman_rho_vs_diagonal": 0.0516,
+          "p_value": 0.3526849144374466,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_persistent_entropy": {
+          "importance": 0.02529,
+          "spearman_rho_vs_diagonal": 0.1846,
+          "p_value": 0.0008103481699387828,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_betti_mean": {
+          "importance": 0.026997,
+          "spearman_rho_vs_diagonal": 0.0983,
+          "p_value": 0.07632692081527313,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_betti_var": {
+          "importance": 0.033865,
+          "spearman_rho_vs_diagonal": 0.1556,
+          "p_value": 0.004876592079220963,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_landscape_integral": {
+          "importance": 0.029728,
+          "spearman_rho_vs_diagonal": 0.2119,
+          "p_value": 0.0001156249146757052,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_persistent_entropy": {
+          "importance": 0.025046,
+          "spearman_rho_vs_diagonal": 0.2039,
+          "p_value": 0.0002096350728987796,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_betti_mean": {
+          "importance": 0.037412,
+          "spearman_rho_vs_diagonal": 0.0413,
+          "p_value": 0.4573925776809052,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_betti_var": {
+          "importance": 0.044143,
+          "spearman_rho_vs_diagonal": 0.1427,
+          "p_value": 0.009862931235961766,
+          "n": 326,
+          "tier": "clean"
+        }
+      },
+      "known_issue_a_cross_check": {
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.028493,
+          "spearman_rho_vs_diagonal": 0.2021,
+          "p_value": 0.0002403416391146088,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.02697,
+          "spearman_rho_vs_diagonal": 0.2007,
+          "p_value": 0.0002660648617182171,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.030363,
+          "spearman_rho_vs_diagonal": 0.0606,
+          "p_value": 0.27543671559818783,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.027721,
+          "spearman_rho_vs_diagonal": 0.0516,
+          "p_value": 0.3526849144374466,
+          "n": 326,
+          "tier": "clean"
+        }
+      },
+      "_interpretation": "excluded_untested features should not be cited as topological findings without independent confirmation the value isn't just nucleus size. tested_flagged features can be cited with the caveat stated explicitly. clean features are unaffected by this screen. This does not withdraw any step3/6 result -- those already residualize against count; this is an independent, additional check for size specifically, not previously performed for any feature outside Known Issue A's original two."
+    },
+    "yH2AX": {
+      "source": "kuentzelmann",
+      "marker": "yH2AX",
+      "n_features_total": 40,
+      "baseline_importance": 0.025,
+      "n_meaningful": 19,
+      "n_missing_size_data": 0,
+      "n_excluded_untested": 0,
+      "n_tested_flagged": 0,
+      "n_clean": 19,
+      "per_feature": {
+        "scaleA_h0_betti_mean_mean": {
+          "importance": 0.028289,
+          "spearman_rho_vs_diagonal": 0.0802,
+          "p_value": 0.2640584753861031,
+          "n": 196,
+          "tier": "clean"
+        },
+        "scaleA_h0_betti_var_mean": {
+          "importance": 0.029526,
+          "spearman_rho_vs_diagonal": 0.1019,
+          "p_value": 0.15539600899748957,
+          "n": 196,
+          "tier": "clean"
+        },
+        "scaleB_h0_betti_var": {
+          "importance": 0.027526,
+          "spearman_rho_vs_diagonal": 0.086,
+          "p_value": 0.23085667675376872,
+          "n": 196,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.027985,
+          "spearman_rho_vs_diagonal": 0.0208,
+          "p_value": 0.7085461229316369,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.028059,
+          "spearman_rho_vs_diagonal": 0.0244,
+          "p_value": 0.661020070314285,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_persistent_entropy": {
+          "importance": 0.025816,
+          "spearman_rho_vs_diagonal": 0.178,
+          "p_value": 0.001246414656030553,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_mean": {
+          "importance": 0.030885,
+          "spearman_rho_vs_diagonal": 0.0672,
+          "p_value": 0.22622587247125212,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_var": {
+          "importance": 0.026636,
+          "spearman_rho_vs_diagonal": 0.1588,
+          "p_value": 0.004055493194086228,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_landscape_integral": {
+          "importance": 0.033767,
+          "spearman_rho_vs_diagonal": 0.2574,
+          "p_value": 2.495764804513099e-06,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_landscape_peak_t": {
+          "importance": 0.035984,
+          "spearman_rho_vs_diagonal": 0.0764,
+          "p_value": 0.16881775293946766,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_betti_mean": {
+          "importance": 0.029353,
+          "spearman_rho_vs_diagonal": 0.0268,
+          "p_value": 0.6293922851035793,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h1_betti_var": {
+          "importance": 0.035082,
+          "spearman_rho_vs_diagonal": 0.1201,
+          "p_value": 0.030102586268080968,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.026281,
+          "spearman_rho_vs_diagonal": -0.0606,
+          "p_value": 0.27498735464126645,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.027241,
+          "spearman_rho_vs_diagonal": -0.0574,
+          "p_value": 0.3015811830215194,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_betti_mean": {
+          "importance": 0.027154,
+          "spearman_rho_vs_diagonal": 0.2156,
+          "p_value": 8.707793028368748e-05,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_betti_var": {
+          "importance": 0.032093,
+          "spearman_rho_vs_diagonal": 0.2574,
+          "p_value": 2.4937983462546065e-06,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_landscape_integral": {
+          "importance": 0.033581,
+          "spearman_rho_vs_diagonal": 0.1698,
+          "p_value": 0.0020935203112148392,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_landscape_peak_t": {
+          "importance": 0.026681,
+          "spearman_rho_vs_diagonal": -0.0237,
+          "p_value": 0.6703509941890503,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h1_betti_var": {
+          "importance": 0.049031,
+          "spearman_rho_vs_diagonal": 0.1786,
+          "p_value": 0.0012016610590913058,
+          "n": 326,
+          "tier": "clean"
+        }
+      },
+      "known_issue_a_cross_check": {
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.027985,
+          "spearman_rho_vs_diagonal": 0.0208,
+          "p_value": 0.7085461229316369,
+          "n": 326,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.028059,
+          "spearman_rho_vs_diagonal": 0.0244,
+          "p_value": 0.661020070314285,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.026281,
+          "spearman_rho_vs_diagonal": -0.0606,
+          "p_value": 0.27498735464126645,
+          "n": 326,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.027241,
+          "spearman_rho_vs_diagonal": -0.0574,
+          "p_value": 0.3015811830215194,
+          "n": 326,
+          "tier": "clean"
+        }
+      },
+      "_interpretation": "excluded_untested features should not be cited as topological findings without independent confirmation the value isn't just nucleus size. tested_flagged features can be cited with the caveat stated explicitly. clean features are unaffected by this screen. This does not withdraw any step3/6 result -- those already residualize against count; this is an independent, additional check for size specifically, not previously performed for any feature outside Known Issue A's original two."
+    }
+  },
+  "hahn": {
+    "Mre11": {
+      "source": "hahn",
+      "marker": "Mre11",
+      "n_features_total": 40,
+      "baseline_importance": 0.025,
+      "n_meaningful": 14,
+      "n_missing_size_data": 0,
+      "n_excluded_untested": 0,
+      "n_tested_flagged": 10,
+      "n_clean": 4,
+      "per_feature": {
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.093061,
+          "spearman_rho_vs_diagonal": 0.4272,
+          "p_value": 8.295519959634429e-26,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.052655,
+          "spearman_rho_vs_diagonal": 0.4128,
+          "p_value": 4.8246581642720445e-24,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_persistent_entropy": {
+          "importance": 0.06372,
+          "spearman_rho_vs_diagonal": 0.2935,
+          "p_value": 2.172589148253841e-12,
+          "n": 550,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_mean": {
+          "importance": 0.04342,
+          "spearman_rho_vs_diagonal": 0.3159,
+          "p_value": 3.263495301283246e-14,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_betti_var": {
+          "importance": 0.064766,
+          "spearman_rho_vs_diagonal": 0.3562,
+          "p_value": 6.7178842426686456e-18,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h1_landscape_peak_t": {
+          "importance": 0.051157,
+          "spearman_rho_vs_diagonal": 0.5031,
+          "p_value": 1.2583082137056485e-36,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h1_persistent_entropy": {
+          "importance": 0.029376,
+          "spearman_rho_vs_diagonal": 0.4211,
+          "p_value": 4.778374468840262e-25,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h1_betti_var": {
+          "importance": 0.027556,
+          "spearman_rho_vs_diagonal": 0.3318,
+          "p_value": 1.3238066051013528e-15,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.042296,
+          "spearman_rho_vs_diagonal": 0.2596,
+          "p_value": 6.416246717356148e-10,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.029889,
+          "spearman_rho_vs_diagonal": 0.2469,
+          "p_value": 4.373451672879649e-09,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h0_persistent_entropy": {
+          "importance": 0.039759,
+          "spearman_rho_vs_diagonal": 0.2744,
+          "p_value": 5.898655981577196e-11,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h1_landscape_peak_t": {
+          "importance": 0.049382,
+          "spearman_rho_vs_diagonal": 0.3174,
+          "p_value": 2.4326255946657883e-14,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h1_persistent_entropy": {
+          "importance": 0.026019,
+          "spearman_rho_vs_diagonal": 0.4152,
+          "p_value": 2.5127210775620015e-24,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h1_betti_var": {
+          "importance": 0.026031,
+          "spearman_rho_vs_diagonal": 0.3882,
+          "p_value": 3.152583857944937e-21,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        }
+      },
+      "known_issue_a_cross_check": {
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.093061,
+          "spearman_rho_vs_diagonal": 0.4272,
+          "p_value": 8.295519959634429e-26,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.052655,
+          "spearman_rho_vs_diagonal": 0.4128,
+          "p_value": 4.8246581642720445e-24,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.042296,
+          "spearman_rho_vs_diagonal": 0.2596,
+          "p_value": 6.416246717356148e-10,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h0_landscape_peak_t": {
+          "importance": 0.029889,
+          "spearman_rho_vs_diagonal": 0.2469,
+          "p_value": 4.373451672879649e-09,
+          "n": 550,
+          "tier": "clean"
+        }
+      },
+      "_interpretation": "excluded_untested features should not be cited as topological findings without independent confirmation the value isn't just nucleus size. tested_flagged features can be cited with the caveat stated explicitly. clean features are unaffected by this screen. This does not withdraw any step3/6 result -- those already residualize against count; this is an independent, additional check for size specifically, not previously performed for any feature outside Known Issue A's original two."
+    },
+    "yH2AX": {
+      "source": "hahn",
+      "marker": "yH2AX",
+      "n_features_total": 40,
+      "baseline_importance": 0.025,
+      "n_meaningful": 17,
+      "n_missing_size_data": 0,
+      "n_excluded_untested": 0,
+      "n_tested_flagged": 6,
+      "n_clean": 11,
+      "per_feature": {
+        "scaleA_h0_landscape_integral_mean": {
+          "importance": 0.026151,
+          "spearman_rho_vs_diagonal": 0.2519,
+          "p_value": 5.6816866926734554e-08,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h0_betti_mean_mean": {
+          "importance": 0.043549,
+          "spearman_rho_vs_diagonal": -0.1565,
+          "p_value": 0.0008417645438297109,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h0_betti_var_mean": {
+          "importance": 0.031415,
+          "spearman_rho_vs_diagonal": -0.0385,
+          "p_value": 0.41361358453124397,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h1_landscape_integral_mean": {
+          "importance": 0.041302,
+          "spearman_rho_vs_diagonal": -0.2281,
+          "p_value": 9.534286062410665e-07,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h1_landscape_peak_t_mean": {
+          "importance": 0.045566,
+          "spearman_rho_vs_diagonal": -0.2736,
+          "p_value": 3.35187913746964e-09,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h1_betti_mean_mean": {
+          "importance": 0.039527,
+          "spearman_rho_vs_diagonal": -0.1455,
+          "p_value": 0.0019260143183321612,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleA_h1_betti_var_mean": {
+          "importance": 0.028815,
+          "spearman_rho_vs_diagonal": -0.0131,
+          "p_value": 0.7819011891055814,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleB_h0_betti_var": {
+          "importance": 0.030081,
+          "spearman_rho_vs_diagonal": 0.3247,
+          "p_value": 1.4825461176545951e-12,
+          "n": 452,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleB_h1_betti_var": {
+          "importance": 0.025819,
+          "spearman_rho_vs_diagonal": 0.2839,
+          "p_value": 7.906143827610352e-10,
+          "n": 452,
+          "tier": "clean"
+        },
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.048484,
+          "spearman_rho_vs_diagonal": 0.4821,
+          "p_value": 2.355903817637867e-33,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.0318,
+          "spearman_rho_vs_diagonal": 0.4832,
+          "p_value": 1.5800368746538087e-33,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_betti_mean": {
+          "importance": 0.030878,
+          "spearman_rho_vs_diagonal": 0.2298,
+          "p_value": 5.01143352712068e-08,
+          "n": 550,
+          "tier": "clean"
+        },
+        "scaleC_h0_betti_var": {
+          "importance": 0.05729,
+          "spearman_rho_vs_diagonal": 0.3042,
+          "p_value": 3.0699617055794915e-13,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h1_betti_var": {
+          "importance": 0.036434,
+          "spearman_rho_vs_diagonal": 0.3085,
+          "p_value": 1.358568697534005e-13,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.052243,
+          "spearman_rho_vs_diagonal": 0.2792,
+          "p_value": 2.627491212020526e-11,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h0_persistent_entropy": {
+          "importance": 0.028867,
+          "spearman_rho_vs_diagonal": 0.2998,
+          "p_value": 6.977182550547266e-13,
+          "n": 550,
+          "tier": "clean"
+        },
+        "noise_h1_betti_var": {
+          "importance": 0.033462,
+          "spearman_rho_vs_diagonal": 0.4222,
+          "p_value": 3.507448540038936e-25,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        }
+      },
+      "known_issue_a_cross_check": {
+        "scaleC_h0_landscape_integral": {
+          "importance": 0.048484,
+          "spearman_rho_vs_diagonal": 0.4821,
+          "p_value": 2.355903817637867e-33,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "importance": 0.0318,
+          "spearman_rho_vs_diagonal": 0.4832,
+          "p_value": 1.5800368746538087e-33,
+          "n": 550,
+          "tier": "tested_flagged",
+          "holm_adjusted_p": 0.0,
+          "survives_holm_0.05": true
+        },
+        "noise_h0_landscape_integral": {
+          "importance": 0.052243,
+          "spearman_rho_vs_diagonal": 0.2792,
+          "p_value": 2.627491212020526e-11,
+          "n": 550,
+          "tier": "clean"
+        }
+      },
+      "_interpretation": "excluded_untested features should not be cited as topological findings without independent confirmation the value isn't just nucleus size. tested_flagged features can be cited with the caveat stated explicitly. clean features are unaffected by this screen. This does not withdraw any step3/6 result -- those already residualize against count; this is an independent, additional check for size specifically, not previously performed for any feature outside Known Issue A's original two."
+    }
+  }
+}

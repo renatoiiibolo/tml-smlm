@@ -1,0 +1,48 @@
+step44_reference_starts: the reference diagram of each control group from other starting diagrams
+====================================================================================================
+Update of step 7 (tolerance 0.0001, at most 100 iterations); every control diagram as a start in a group of at most 24, otherwise 12 starts at evenly spaced ranks of centrality.
+R1 (all converge; declared V within 5% of the lowest): True; R2 (Spearman of displacements at least 0.95): False.
+
+group                                 n starts  conv     iters        card     V decl      V min      V max     gap  max/min  rho lo  rho hi
+hahn/HGF/Mre11                      121     12  True   11-35      36-422      1259689    1248535    2624099  0.0089    2.102   0.995   0.527
+hahn/HGF/yH2AX                      121     12  True    9-46     242-376       889096     872541     912975  0.0190    1.046   0.997   0.998
+hahn/MCF7/Mre11                     145     12  True   10-49     103-409       769306     767374     869404  0.0025    1.133   0.995   0.950
+hahn/MCF7/yH2AX                     145     12  True   11-81     114-315       851907     845394    1025605  0.0077    1.213   0.997   0.906
+kuentzelmann/NHDF/53BP1              20     20  True    7-46     257-423       611764     602087     652984  0.0161    1.085   0.992   0.996
+kuentzelmann/NHDF/yH2AX              20     20  True    7-22      94-244       856302     848521    1002151  0.0092    1.181   0.990   0.915
+kuentzelmann/U87/53BP1               22     22  True    3-17       1-137      1012695    1000356    1325158  0.0123    1.325   0.997   0.917
+kuentzelmann/U87/yH2AX               22     22  True    6-20       5-210      1091980    1056874    1267651  0.0332    1.199   0.994   0.917
+
+Coupling (audited level, all nuclei of a line) with the references of lowest_V: replicates True
+  hahn/HGF: declared 0.1488, new 0.1364 [0.0086, 0.2642], n 263, within 0.05: True
+  hahn/MCF7: declared 0.2952, new 0.2999 [0.1808, 0.4203], n 287, within 0.05: True
+  kuentzelmann/NHDF: declared 0.1598, new 0.1803 [0.0142, 0.3644], n 165, within 0.05: True
+  kuentzelmann/U87: declared 0.5339, new 0.5229 [0.3749, 0.6386], n 161, within 0.05: True
+  difference hahn: declared 0.1464, new 0.1635 (bootstrap [-0.0168, 0.3402]), same sign: True
+  difference kuentzelmann: declared 0.3741, new 0.3426 (bootstrap [0.1051, 0.538]), same sign: True
+
+Coupling (audited level, all nuclei of a line) with the references of highest_V: replicates False
+  hahn/HGF: declared 0.1488, new 0.099 [-0.0201, 0.2357], n 263, within 0.05: True
+  hahn/MCF7: declared 0.2952, new 0.3086 [0.1877, 0.419], n 287, within 0.05: True
+  kuentzelmann/NHDF: declared 0.1598, new 0.2143 [0.0467, 0.3883], n 165, within 0.05: False
+  kuentzelmann/U87: declared 0.5339, new 0.6474 [0.5198, 0.7515], n 161, within 0.05: False
+  difference hahn: declared 0.1464, new 0.2096 (bootstrap [0.0215, 0.364]), same sign: True
+  difference kuentzelmann: declared 0.3741, new 0.4331 (bootstrap [0.2229, 0.6252]), same sign: True
+
+Coupling (audited level, all nuclei of a line) with the references of median_V (exploratory, no reading): replicates False
+  hahn/HGF: declared 0.1488, new 0.1441 [0.021, 0.2728], n 263, within 0.05: True
+  hahn/MCF7: declared 0.2952, new 0.3013 [0.1834, 0.4224], n 287, within 0.05: True
+  kuentzelmann/NHDF: declared 0.1598, new 0.2104 [0.0459, 0.3879], n 165, within 0.05: False
+  kuentzelmann/U87: declared 0.5339, new 0.5144 [0.3732, 0.6412], n 161, within 0.05: True
+  difference hahn: declared 0.1464, new 0.1572 (bootstrap [-0.0228, 0.3264]), same sign: True
+  difference kuentzelmann: declared 0.3741, new 0.304 (bootstrap [0.0781, 0.5077]), same sign: True
+
+Coupling (audited level, all nuclei of a line) with the references of upper_quartile_V (exploratory, no reading): replicates False
+  hahn/HGF: declared 0.1488, new 0.1344 [0.0128, 0.269], n 263, within 0.05: True
+  hahn/MCF7: declared 0.2952, new 0.3042 [0.1849, 0.4236], n 287, within 0.05: True
+  kuentzelmann/NHDF: declared 0.1598, new 0.2238 [0.0547, 0.3902], n 165, within 0.05: False
+  kuentzelmann/U87: declared 0.5339, new 0.5322 [0.3905, 0.6515], n 161, within 0.05: True
+  difference hahn: declared 0.1464, new 0.1698 (bootstrap [-0.0152, 0.3378]), same sign: True
+  difference kuentzelmann: declared 0.3741, new 0.3084 (bootstrap [0.09, 0.5139]), same sign: True
+
+R3 in both scenarios: False

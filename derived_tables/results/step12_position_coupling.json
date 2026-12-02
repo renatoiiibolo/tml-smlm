@@ -1,0 +1,65 @@
+[
+  {
+    "label": "hahn/Mre11-yH2AX/scaleC_h0/lambda1",
+    "source": "hahn",
+    "marker_a": "Mre11",
+    "marker_b": "yH2AX",
+    "scale": "scaleC",
+    "core_indices_shared_grid": [
+      299
+    ],
+    "n_pairs": 550,
+    "grid_min_nm": 0.0,
+    "grid_max_nm": 719.98,
+    "raw_pooled_spearman_rho": 0.3458,
+    "raw_pooled_spearman_p": 0.0,
+    "timepoint_resid_spearman_rho": 0.3289,
+    "timepoint_resid_spearman_p": 0.0,
+    "timepoint_count_resid_spearman_rho": 0.3048,
+    "timepoint_count_resid_spearman_p": 0.0,
+    "_interpretation": "This asks whether the two markers' LANDSCAPE VALUES at the panel's own confirmed stable position(s) move together within one nucleus -- a position-specific, complementary question to step8's holistic Wasserstein-displacement coupling, not a re-derivation of it. raw is confounded by shared timepoint response; timepoint_resid is the primary test; timepoint_count_resid is the strongest version, controlling for both timepoint and each marker's own count."
+  },
+  {
+    "label": "kuentzelmann/yH2AX-53BP1/scaleC_h1/lambda1",
+    "source": "kuentzelmann",
+    "marker_a": "yH2AX",
+    "marker_b": "53BP1",
+    "scale": "scaleC",
+    "core_indices_shared_grid": [
+      218
+    ],
+    "n_pairs": 326,
+    "grid_min_nm": 0.0,
+    "grid_max_nm": 1874.74,
+    "raw_pooled_spearman_rho": 0.2857,
+    "raw_pooled_spearman_p": 0.0,
+    "timepoint_resid_spearman_rho": 0.2758,
+    "timepoint_resid_spearman_p": 0.0,
+    "timepoint_count_resid_spearman_rho": 0.2753,
+    "timepoint_count_resid_spearman_p": 0.0,
+    "_interpretation": "This asks whether the two markers' LANDSCAPE VALUES at the panel's own confirmed stable position(s) move together within one nucleus -- a position-specific, complementary question to step8's holistic Wasserstein-displacement coupling, not a re-derivation of it. raw is confounded by shared timepoint response; timepoint_resid is the primary test; timepoint_count_resid is the strongest version, controlling for both timepoint and each marker's own count."
+  },
+  {
+    "label": "hahn/yH2AX-Mre11/noise_h1/lambda2",
+    "source": "hahn",
+    "marker_a": "yH2AX",
+    "marker_b": "Mre11",
+    "scale": "noise",
+    "core_indices_shared_grid": [
+      101,
+      140,
+      157,
+      299
+    ],
+    "n_pairs": 550,
+    "grid_min_nm": 0.0,
+    "grid_max_nm": 1339.97,
+    "raw_pooled_spearman_rho": 0.1301,
+    "raw_pooled_spearman_p": 0.002227,
+    "timepoint_resid_spearman_rho": 0.1388,
+    "timepoint_resid_spearman_p": 0.001101,
+    "timepoint_count_resid_spearman_rho": 0.1531,
+    "timepoint_count_resid_spearman_p": 0.000313,
+    "_interpretation": "This asks whether the two markers' LANDSCAPE VALUES at the panel's own confirmed stable position(s) move together within one nucleus -- a position-specific, complementary question to step8's holistic Wasserstein-displacement coupling, not a re-derivation of it. raw is confounded by shared timepoint response; timepoint_resid is the primary test; timepoint_count_resid is the strongest version, controlling for both timepoint and each marker's own count."
+  }
+]

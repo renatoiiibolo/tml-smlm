@@ -1,0 +1,42 @@
+step27_count_adjustment_simulation: rejection rate at p < 0.05 (Monte Carlo SE in brackets)
+==============================================================================
+
+scenario         studies              none          linear             log          capped       sqrt_area      stratified
+equal_null           200     0.045 (0.015)    0.05 (0.015)    0.04 (0.014)    0.05 (0.015)               -    0.04 (0.014)
+count_null           200      0.94 (0.017)    0.11 (0.022)    0.07 (0.018)     0.1 (0.021)               -   0.035 (0.013)
+straddle_null        200      0.99 (0.007)   0.535 (0.035)   0.075 (0.019)    0.05 (0.015)               -   0.015 (0.009)
+above_cap_null       200      0.03 (0.012)   0.035 (0.013)    0.03 (0.012)    0.03 (0.012)               -    0.03 (0.012)
+shape_equal          200      0.81 (0.028)    0.27 (0.031)    0.32 (0.033)    0.27 (0.031)               -    0.81 (0.028)
+shape_aligned        200     0.035 (0.013)   0.025 (0.011)     0.02 (0.01)    0.03 (0.012)               -   0.025 (0.011)
+shape_opposed        200     0.985 (0.009)   0.655 (0.034)   0.595 (0.035)    0.61 (0.034)               -    0.35 (0.034)
+area_shift           200     0.995 (0.005)     0.9 (0.021)   0.895 (0.022)   0.995 (0.005)   0.055 (0.016)   0.995 (0.005)
+
+Median count of the two groups, and share of nuclei at the cap
+  equal_null: [116.5, 113.0]; [0.0, 0.0]
+  count_null: [123.5, 243.0]; [0.001, 0.072]
+  straddle_null: [207.0, 836.0]; [0.023, 0.976]
+  above_cap_null: [572.0, 1127.0]; [0.877, 0.999]
+  shape_equal: [132.0, 127.0]; [0.0, 0.0]
+  shape_aligned: [148.5, 256.5]; [0.0, 0.072]
+  shape_opposed: [249.5, 120.5]; [0.075, 0.0]
+  area_shift: [1171.0, 1351.5]; [0.999, 0.999]
+
+Share of nuclei whose label the stratified permutation can move (mean over studies; 1 = every nucleus shares a bin with the other group)
+  equal_null: 1.0
+  count_null: 0.8
+  straddle_null: 0.416
+  above_cap_null: 0.942
+  shape_equal: 1.0
+  shape_aligned: 0.79
+  shape_opposed: 0.772
+  area_shift: 0.999
+
+Mean rank correlation of the (adjusted) distances with |c_i - c_j|
+  equal_null: {'none': 0.443, 'linear': 0.003, 'log': 0.0, 'capped': 0.002}
+  count_null: {'none': 0.643, 'linear': 0.092, 'log': 0.036, 'capped': 0.011}
+  straddle_null: {'none': 0.366, 'linear': 0.048, 'log': -0.273, 'capped': -0.123}
+  above_cap_null: {'none': 0.027, 'linear': -0.009, 'log': -0.081, 'capped': -0.002}
+  shape_equal: {'none': 0.219, 'linear': -0.002, 'log': 0.018, 'capped': -0.002}
+  shape_aligned: {'none': 0.119, 'linear': -0.011, 'log': -0.046, 'capped': -0.021}
+  shape_opposed: {'none': 0.59, 'linear': 0.104, 'log': 0.103, 'capped': 0.036}
+  area_shift: {'none': 0.0, 'linear': 0.001, 'log': -0.001, 'capped': 0.0, 'sqrt_area': 0.001}

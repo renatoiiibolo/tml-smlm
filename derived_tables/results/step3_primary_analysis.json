@@ -1,0 +1,4948 @@
+{
+  "kuentzelmann": {
+    "source": "kuentzelmann",
+    "section_A": {
+      "53BP1": {
+        "meta": {
+          "source": "kuentzelmann",
+          "marker": "53BP1",
+          "irradiated_only": false,
+          "n_total": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "pos_label": "U87",
+          "ref_label": "NHDF",
+          "n_zero_cluster": 109
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.0015,
+              "scaleA_h0_landscape_peak_t_mean": 0.0026,
+              "scaleA_h0_persistent_entropy_mean": 0.0049,
+              "scaleA_h0_betti_mean_mean": 0.0022,
+              "scaleA_h0_betti_var_mean": 0.0021,
+              "scaleA_h1_landscape_integral_mean": 0.0124,
+              "scaleA_h1_landscape_peak_t_mean": 0.0241,
+              "scaleA_h1_persistent_entropy_mean": 0.0015,
+              "scaleA_h1_betti_mean_mean": 0.0006,
+              "scaleA_h1_betti_var_mean": 0.0
+            },
+            "mean_r2": 0.0052,
+            "max_r2": 0.0241
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0034,
+              "scaleB_h0_landscape_peak_t": 0.0381,
+              "scaleB_h0_persistent_entropy": 0.8083,
+              "scaleB_h0_betti_mean": 0.6153,
+              "scaleB_h0_betti_var": 0.8614,
+              "scaleB_h1_landscape_integral": 0.2195,
+              "scaleB_h1_landscape_peak_t": 0.2679,
+              "scaleB_h1_persistent_entropy": 0.5198,
+              "scaleB_h1_betti_mean": 0.3781,
+              "scaleB_h1_betti_var": 0.3081
+            },
+            "mean_r2": 0.402,
+            "max_r2": 0.8614
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0111,
+              "scaleC_h0_landscape_peak_t": 0.0074,
+              "scaleC_h0_persistent_entropy": 0.2201,
+              "scaleC_h0_betti_mean": 0.2503,
+              "scaleC_h0_betti_var": 0.3082,
+              "scaleC_h1_landscape_integral": 0.0017,
+              "scaleC_h1_landscape_peak_t": 0.0356,
+              "scaleC_h1_persistent_entropy": 0.2598,
+              "scaleC_h1_betti_mean": 0.3115,
+              "scaleC_h1_betti_var": 0.3579
+            },
+            "mean_r2": 0.1764,
+            "max_r2": 0.3579
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0689,
+              "noise_h0_landscape_peak_t": 0.0797,
+              "noise_h0_persistent_entropy": 0.3877,
+              "noise_h0_betti_mean": 0.5141,
+              "noise_h0_betti_var": 0.575,
+              "noise_h1_landscape_integral": 0.0105,
+              "noise_h1_landscape_peak_t": 0.1385,
+              "noise_h1_persistent_entropy": 0.3893,
+              "noise_h1_betti_mean": 0.5108,
+              "noise_h1_betti_var": 0.5811
+            },
+            "mean_r2": 0.3256,
+            "max_r2": 0.5811
+          }
+        },
+        "scale_B": {
+          "label": "kuentzelmann/53BP1/scaleB/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6766,
+          "raw_sd": 0.0494,
+          "resid_ba": 0.6727,
+          "resid_sd": 0.045,
+          "raw_minus_resid": 0.0039,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.39061374807427907,
+          "permutation": {
+            "observed_ba": 0.6727,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4964,
+            "perm_sd_ba": 0.0347,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6667,
+          "oob_cv_discordance": 0.0061,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.124466,
+              "sd_importance": 0.006295
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.118423,
+              "sd_importance": 0.006249
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.111645,
+              "sd_importance": 0.011773
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.115665,
+              "sd_importance": 0.007593
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.166909,
+              "sd_importance": 0.011231
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.073455,
+              "sd_importance": 0.011193
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.059339,
+              "sd_importance": 0.009668
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.054954,
+              "sd_importance": 0.007973
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.085677,
+              "sd_importance": 0.009985
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.089467,
+              "sd_importance": 0.011372
+            }
+          }
+        },
+        "scale_C": {
+          "label": "kuentzelmann/53BP1/scaleC/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.668,
+          "raw_sd": 0.0488,
+          "resid_ba": 0.7128,
+          "resid_sd": 0.0583,
+          "raw_minus_resid": -0.0448,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 8.366778289155673e-05,
+          "permutation": {
+            "observed_ba": 0.7128,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4987,
+            "perm_sd_ba": 0.0359,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7116,
+          "oob_cv_discordance": 0.0012,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.076042,
+              "sd_importance": 0.00691
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.069795,
+              "sd_importance": 0.005104
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.105814,
+              "sd_importance": 0.007619
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.131793,
+              "sd_importance": 0.009854
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.17222,
+              "sd_importance": 0.010185
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.081605,
+              "sd_importance": 0.006213
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.071586,
+              "sd_importance": 0.00494
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.105359,
+              "sd_importance": 0.009045
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.106153,
+              "sd_importance": 0.009021
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.079633,
+              "sd_importance": 0.005678
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "kuentzelmann/53BP1/scaleCnoise/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.7307,
+          "raw_sd": 0.0442,
+          "resid_ba": 0.7307,
+          "resid_sd": 0.0483,
+          "raw_minus_resid": 0.0,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.9704500996012473,
+          "permutation": {
+            "observed_ba": 0.7307,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5004,
+            "perm_sd_ba": 0.0363,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7118,
+          "oob_cv_discordance": 0.0189,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.039335,
+              "sd_importance": 0.004175
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.035959,
+              "sd_importance": 0.002896
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.059264,
+              "sd_importance": 0.00581
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.079385,
+              "sd_importance": 0.00827
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.10007,
+              "sd_importance": 0.00717
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.041054,
+              "sd_importance": 0.003154
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.033782,
+              "sd_importance": 0.002968
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.059163,
+              "sd_importance": 0.006716
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.057552,
+              "sd_importance": 0.006122
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.041311,
+              "sd_importance": 0.00368
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.046387,
+              "sd_importance": 0.004146
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.042157,
+              "sd_importance": 0.003938
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.03482,
+              "sd_importance": 0.002446
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.038816,
+              "sd_importance": 0.002656
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.059581,
+              "sd_importance": 0.005433
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.047059,
+              "sd_importance": 0.005557
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.034381,
+              "sd_importance": 0.002382
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.037813,
+              "sd_importance": 0.00246
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.047785,
+              "sd_importance": 0.004782
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.064327,
+              "sd_importance": 0.007269
+            }
+          }
+        },
+        "all_scales": {
+          "label": "kuentzelmann/53BP1/allscales/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.746,
+          "raw_sd": 0.0442,
+          "resid_ba": 0.7448,
+          "resid_sd": 0.0418,
+          "raw_minus_resid": 0.0012,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.9240918064906889,
+          "permutation": {
+            "observed_ba": 0.7448,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4981,
+            "perm_sd_ba": 0.0349,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7453,
+          "oob_cv_discordance": 0.0005,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.015152,
+              "sd_importance": 0.001953
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.014069,
+              "sd_importance": 0.001888
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.013555,
+              "sd_importance": 0.001759
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.013006,
+              "sd_importance": 0.001282
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.014435,
+              "sd_importance": 0.001837
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.014667,
+              "sd_importance": 0.001649
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.018636,
+              "sd_importance": 0.003369
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.015628,
+              "sd_importance": 0.001678
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.012711,
+              "sd_importance": 0.001737
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.015736,
+              "sd_importance": 0.002483
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.015612,
+              "sd_importance": 0.002925
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.013471,
+              "sd_importance": 0.002087
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.017322,
+              "sd_importance": 0.003739
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.011262,
+              "sd_importance": 0.001656
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.029836,
+              "sd_importance": 0.00488
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.021407,
+              "sd_importance": 0.003683
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.01828,
+              "sd_importance": 0.004147
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.017293,
+              "sd_importance": 0.003878
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.027013,
+              "sd_importance": 0.004834
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.028563,
+              "sd_importance": 0.005036
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.028493,
+              "sd_importance": 0.003034
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.02697,
+              "sd_importance": 0.002553
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.030127,
+              "sd_importance": 0.003605
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.05168,
+              "sd_importance": 0.005613
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.059154,
+              "sd_importance": 0.006789
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.027239,
+              "sd_importance": 0.002749
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.021975,
+              "sd_importance": 0.001704
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.03392,
+              "sd_importance": 0.004494
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.04227,
+              "sd_importance": 0.004856
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.028376,
+              "sd_importance": 0.002669
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.030363,
+              "sd_importance": 0.002806
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.027721,
+              "sd_importance": 0.002604
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.02529,
+              "sd_importance": 0.001912
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.026997,
+              "sd_importance": 0.002521
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.033865,
+              "sd_importance": 0.003538
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.029728,
+              "sd_importance": 0.004068
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.021577,
+              "sd_importance": 0.001507
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.025046,
+              "sd_importance": 0.001846
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.037412,
+              "sd_importance": 0.003366
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.044143,
+              "sd_importance": 0.006529
+            }
+          }
+        }
+      },
+      "yH2AX": {
+        "meta": {
+          "source": "kuentzelmann",
+          "marker": "yH2AX",
+          "irradiated_only": false,
+          "n_total": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "pos_label": "U87",
+          "ref_label": "NHDF",
+          "n_zero_cluster": 130
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.0374,
+              "scaleA_h0_landscape_peak_t_mean": 0.0461,
+              "scaleA_h0_persistent_entropy_mean": 0.1394,
+              "scaleA_h0_betti_mean_mean": 0.2442,
+              "scaleA_h0_betti_var_mean": 0.2407,
+              "scaleA_h1_landscape_integral_mean": 0.0934,
+              "scaleA_h1_landscape_peak_t_mean": 0.0524,
+              "scaleA_h1_persistent_entropy_mean": 0.072,
+              "scaleA_h1_betti_mean_mean": 0.2109,
+              "scaleA_h1_betti_var_mean": 0.131
+            },
+            "mean_r2": 0.1268,
+            "max_r2": 0.2442
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0105,
+              "scaleB_h0_landscape_peak_t": 0.0759,
+              "scaleB_h0_persistent_entropy": 0.8218,
+              "scaleB_h0_betti_mean": 0.6205,
+              "scaleB_h0_betti_var": 0.8471,
+              "scaleB_h1_landscape_integral": 0.1354,
+              "scaleB_h1_landscape_peak_t": 0.3949,
+              "scaleB_h1_persistent_entropy": 0.518,
+              "scaleB_h1_betti_mean": 0.5604,
+              "scaleB_h1_betti_var": 0.5617
+            },
+            "mean_r2": 0.4546,
+            "max_r2": 0.8471
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0427,
+              "scaleC_h0_landscape_peak_t": 0.0518,
+              "scaleC_h0_persistent_entropy": 0.2956,
+              "scaleC_h0_betti_mean": 0.3283,
+              "scaleC_h0_betti_var": 0.3448,
+              "scaleC_h1_landscape_integral": 0.019,
+              "scaleC_h1_landscape_peak_t": 0.0984,
+              "scaleC_h1_persistent_entropy": 0.3493,
+              "scaleC_h1_betti_mean": 0.4415,
+              "scaleC_h1_betti_var": 0.4913
+            },
+            "mean_r2": 0.2463,
+            "max_r2": 0.4913
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0837,
+              "noise_h0_landscape_peak_t": 0.1101,
+              "noise_h0_persistent_entropy": 0.5043,
+              "noise_h0_betti_mean": 0.6747,
+              "noise_h0_betti_var": 0.7362,
+              "noise_h1_landscape_integral": 0.0701,
+              "noise_h1_landscape_peak_t": 0.2058,
+              "noise_h1_persistent_entropy": 0.4887,
+              "noise_h1_betti_mean": 0.6246,
+              "noise_h1_betti_var": 0.703
+            },
+            "mean_r2": 0.4201,
+            "max_r2": 0.7362
+          }
+        },
+        "scale_B": {
+          "label": "kuentzelmann/yH2AX/scaleB/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6862,
+          "raw_sd": 0.0518,
+          "resid_ba": 0.6807,
+          "resid_sd": 0.0425,
+          "raw_minus_resid": 0.0055,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.07118400225026386,
+          "permutation": {
+            "observed_ba": 0.6807,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5021,
+            "perm_sd_ba": 0.0344,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7073,
+          "oob_cv_discordance": 0.0266,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.159021,
+              "sd_importance": 0.020038
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.136069,
+              "sd_importance": 0.013448
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.111914,
+              "sd_importance": 0.012591
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.113144,
+              "sd_importance": 0.009583
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.17264,
+              "sd_importance": 0.018352
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.081683,
+              "sd_importance": 0.012899
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.048178,
+              "sd_importance": 0.010174
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.05359,
+              "sd_importance": 0.013709
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.051862,
+              "sd_importance": 0.008713
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.071897,
+              "sd_importance": 0.012252
+            }
+          }
+        },
+        "scale_C": {
+          "label": "kuentzelmann/yH2AX/scaleC/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.6295,
+          "raw_sd": 0.05,
+          "resid_ba": 0.6579,
+          "resid_sd": 0.0597,
+          "raw_minus_resid": -0.0283,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.010965790278094564,
+          "permutation": {
+            "observed_ba": 0.6579,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4994,
+            "perm_sd_ba": 0.0336,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6532,
+          "oob_cv_discordance": 0.0047,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.083826,
+              "sd_importance": 0.005663
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.079615,
+              "sd_importance": 0.005532
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.097394,
+              "sd_importance": 0.006363
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.102172,
+              "sd_importance": 0.0086
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.121939,
+              "sd_importance": 0.007353
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.086558,
+              "sd_importance": 0.006904
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.112832,
+              "sd_importance": 0.011146
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.089279,
+              "sd_importance": 0.006681
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.082606,
+              "sd_importance": 0.00583
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.143779,
+              "sd_importance": 0.013158
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "kuentzelmann/yH2AX/scaleCnoise/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.6755,
+          "raw_sd": 0.0581,
+          "resid_ba": 0.6742,
+          "resid_sd": 0.0575,
+          "raw_minus_resid": 0.0013,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.5636907866343139,
+          "permutation": {
+            "observed_ba": 0.6742,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4977,
+            "perm_sd_ba": 0.0363,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6773,
+          "oob_cv_discordance": 0.0031,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.040997,
+              "sd_importance": 0.003376
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.04006,
+              "sd_importance": 0.003064
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.050316,
+              "sd_importance": 0.004543
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.054791,
+              "sd_importance": 0.006068
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.055852,
+              "sd_importance": 0.003493
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.046111,
+              "sd_importance": 0.004417
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.057399,
+              "sd_importance": 0.006741
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.048274,
+              "sd_importance": 0.004483
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.045478,
+              "sd_importance": 0.004546
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.072904,
+              "sd_importance": 0.008358
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.037933,
+              "sd_importance": 0.003213
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.038663,
+              "sd_importance": 0.002477
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.043575,
+              "sd_importance": 0.002716
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.050987,
+              "sd_importance": 0.003629
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.069342,
+              "sd_importance": 0.007555
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.045896,
+              "sd_importance": 0.003745
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.041071,
+              "sd_importance": 0.003277
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.036421,
+              "sd_importance": 0.00203
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.036222,
+              "sd_importance": 0.001893
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.087709,
+              "sd_importance": 0.007644
+            }
+          }
+        },
+        "all_scales": {
+          "label": "kuentzelmann/yH2AX/allscales/full",
+          "n": 326,
+          "n_pos": 161,
+          "n_neg": 165,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.6914,
+          "raw_sd": 0.0569,
+          "resid_ba": 0.6812,
+          "resid_sd": 0.0568,
+          "raw_minus_resid": 0.0102,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.01906762055922744,
+          "permutation": {
+            "observed_ba": 0.6812,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5,
+            "perm_sd_ba": 0.0362,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6746,
+          "oob_cv_discordance": 0.0066,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.022903,
+              "sd_importance": 0.003
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.023747,
+              "sd_importance": 0.003046
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.024342,
+              "sd_importance": 0.005487
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.028289,
+              "sd_importance": 0.004127
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.029526,
+              "sd_importance": 0.003685
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.024655,
+              "sd_importance": 0.003406
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.019443,
+              "sd_importance": 0.002738
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.020469,
+              "sd_importance": 0.002955
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.021596,
+              "sd_importance": 0.003453
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.021575,
+              "sd_importance": 0.003594
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.022151,
+              "sd_importance": 0.004532
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.016923,
+              "sd_importance": 0.00299
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.018373,
+              "sd_importance": 0.003127
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.014066,
+              "sd_importance": 0.001752
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.027526,
+              "sd_importance": 0.00543
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.018696,
+              "sd_importance": 0.003984
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.01072,
+              "sd_importance": 0.002926
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.014704,
+              "sd_importance": 0.004297
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.012969,
+              "sd_importance": 0.003581
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.019145,
+              "sd_importance": 0.004234
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.027985,
+              "sd_importance": 0.002405
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.028059,
+              "sd_importance": 0.002626
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.025816,
+              "sd_importance": 0.002645
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.030885,
+              "sd_importance": 0.003565
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.026636,
+              "sd_importance": 0.002285
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.033767,
+              "sd_importance": 0.004253
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.035984,
+              "sd_importance": 0.005563
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.024025,
+              "sd_importance": 0.002158
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.029353,
+              "sd_importance": 0.002962
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.035082,
+              "sd_importance": 0.005208
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.026281,
+              "sd_importance": 0.001806
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.027241,
+              "sd_importance": 0.001585
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.02484,
+              "sd_importance": 0.001862
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.027154,
+              "sd_importance": 0.002489
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.032093,
+              "sd_importance": 0.003643
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.033581,
+              "sd_importance": 0.003158
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.026681,
+              "sd_importance": 0.002133
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.02115,
+              "sd_importance": 0.001612
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.022539,
+              "sd_importance": 0.001706
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.049031,
+              "sd_importance": 0.007334
+            }
+          }
+        }
+      }
+    },
+    "section_C_irradiated_only": {
+      "53BP1": {
+        "meta": {
+          "source": "kuentzelmann",
+          "marker": "53BP1",
+          "irradiated_only": true,
+          "n_total": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "pos_label": "U87",
+          "ref_label": "NHDF",
+          "n_zero_cluster": 81
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.0044,
+              "scaleA_h0_landscape_peak_t_mean": 0.0052,
+              "scaleA_h0_persistent_entropy_mean": 0.0174,
+              "scaleA_h0_betti_mean_mean": 0.009,
+              "scaleA_h0_betti_var_mean": 0.0069,
+              "scaleA_h1_landscape_integral_mean": 0.0245,
+              "scaleA_h1_landscape_peak_t_mean": 0.015,
+              "scaleA_h1_persistent_entropy_mean": 0.0116,
+              "scaleA_h1_betti_mean_mean": 0.0051,
+              "scaleA_h1_betti_var_mean": 0.0008
+            },
+            "mean_r2": 0.01,
+            "max_r2": 0.0245
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0084,
+              "scaleB_h0_landscape_peak_t": 0.0485,
+              "scaleB_h0_persistent_entropy": 0.7989,
+              "scaleB_h0_betti_mean": 0.6079,
+              "scaleB_h0_betti_var": 0.8499,
+              "scaleB_h1_landscape_integral": 0.2205,
+              "scaleB_h1_landscape_peak_t": 0.2617,
+              "scaleB_h1_persistent_entropy": 0.5272,
+              "scaleB_h1_betti_mean": 0.3615,
+              "scaleB_h1_betti_var": 0.2917
+            },
+            "mean_r2": 0.3976,
+            "max_r2": 0.8499
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0001,
+              "scaleC_h0_landscape_peak_t": 0.0013,
+              "scaleC_h0_persistent_entropy": 0.266,
+              "scaleC_h0_betti_mean": 0.1943,
+              "scaleC_h0_betti_var": 0.2519,
+              "scaleC_h1_landscape_integral": 0.0098,
+              "scaleC_h1_landscape_peak_t": 0.0002,
+              "scaleC_h1_persistent_entropy": 0.342,
+              "scaleC_h1_betti_mean": 0.2277,
+              "scaleC_h1_betti_var": 0.2529
+            },
+            "mean_r2": 0.1546,
+            "max_r2": 0.342
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0238,
+              "noise_h0_landscape_peak_t": 0.0298,
+              "noise_h0_persistent_entropy": 0.4732,
+              "noise_h0_betti_mean": 0.5121,
+              "noise_h0_betti_var": 0.5598,
+              "noise_h1_landscape_integral": 0.0003,
+              "noise_h1_landscape_peak_t": 0.0686,
+              "noise_h1_persistent_entropy": 0.4822,
+              "noise_h1_betti_mean": 0.4655,
+              "noise_h1_betti_var": 0.5173
+            },
+            "mean_r2": 0.3133,
+            "max_r2": 0.5598
+          }
+        },
+        "scale_B": {
+          "label": "kuentzelmann/53BP1/scaleB/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6518,
+          "raw_sd": 0.0526,
+          "resid_ba": 0.6418,
+          "resid_sd": 0.0494,
+          "raw_minus_resid": 0.01,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.05046779966905426,
+          "permutation": {
+            "observed_ba": 0.6418,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5041,
+            "perm_sd_ba": 0.0346,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6464,
+          "oob_cv_discordance": 0.0046,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.126731,
+              "sd_importance": 0.008939
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.122507,
+              "sd_importance": 0.007522
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.111674,
+              "sd_importance": 0.01009
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.121213,
+              "sd_importance": 0.006522
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.168658,
+              "sd_importance": 0.011043
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.068299,
+              "sd_importance": 0.008765
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.059126,
+              "sd_importance": 0.007499
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.05326,
+              "sd_importance": 0.006221
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.081656,
+              "sd_importance": 0.009443
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.086874,
+              "sd_importance": 0.0094
+            }
+          }
+        },
+        "scale_C": {
+          "label": "kuentzelmann/53BP1/scaleC/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.6235,
+          "raw_sd": 0.0633,
+          "resid_ba": 0.6886,
+          "resid_sd": 0.0541,
+          "raw_minus_resid": -0.0651,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 8.722770609388702e-07,
+          "permutation": {
+            "observed_ba": 0.6886,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4996,
+            "perm_sd_ba": 0.0378,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.714,
+          "oob_cv_discordance": 0.0254,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.072476,
+              "sd_importance": 0.008983
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.07183,
+              "sd_importance": 0.006818
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.103973,
+              "sd_importance": 0.009507
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.133612,
+              "sd_importance": 0.008811
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.191567,
+              "sd_importance": 0.013439
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.075185,
+              "sd_importance": 0.005155
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.072341,
+              "sd_importance": 0.004396
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.097492,
+              "sd_importance": 0.007917
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.093321,
+              "sd_importance": 0.006055
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.088204,
+              "sd_importance": 0.009188
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "kuentzelmann/53BP1/scaleCnoise/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.699,
+          "raw_sd": 0.0439,
+          "resid_ba": 0.7052,
+          "resid_sd": 0.0483,
+          "raw_minus_resid": -0.0062,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.47909589035091116,
+          "permutation": {
+            "observed_ba": 0.7052,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4998,
+            "perm_sd_ba": 0.037,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7072,
+          "oob_cv_discordance": 0.0021,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.039036,
+              "sd_importance": 0.005054
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.039155,
+              "sd_importance": 0.004596
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.062875,
+              "sd_importance": 0.007483
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.084072,
+              "sd_importance": 0.006466
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.116695,
+              "sd_importance": 0.00889
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.037896,
+              "sd_importance": 0.003106
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.034179,
+              "sd_importance": 0.002372
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.055006,
+              "sd_importance": 0.006044
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.050575,
+              "sd_importance": 0.004437
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.046106,
+              "sd_importance": 0.005092
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.043937,
+              "sd_importance": 0.004395
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.040689,
+              "sd_importance": 0.003569
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.038461,
+              "sd_importance": 0.003972
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.037365,
+              "sd_importance": 0.002643
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.044449,
+              "sd_importance": 0.004666
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.044697,
+              "sd_importance": 0.004471
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.037119,
+              "sd_importance": 0.002808
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.043212,
+              "sd_importance": 0.004465
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.049024,
+              "sd_importance": 0.004892
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.055452,
+              "sd_importance": 0.00621
+            }
+          }
+        },
+        "all_scales": {
+          "label": "kuentzelmann/53BP1/allscales/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.7181,
+          "raw_sd": 0.0499,
+          "resid_ba": 0.7231,
+          "resid_sd": 0.0379,
+          "raw_minus_resid": -0.005,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.3615192440286107,
+          "permutation": {
+            "observed_ba": 0.7231,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4977,
+            "perm_sd_ba": 0.0376,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7036,
+          "oob_cv_discordance": 0.0194,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.015482,
+              "sd_importance": 0.002347
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.015251,
+              "sd_importance": 0.001737
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.013326,
+              "sd_importance": 0.001733
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.011352,
+              "sd_importance": 0.001304
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.014161,
+              "sd_importance": 0.002121
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.012808,
+              "sd_importance": 0.001433
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.021897,
+              "sd_importance": 0.003653
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.014811,
+              "sd_importance": 0.001775
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.011734,
+              "sd_importance": 0.001282
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.015835,
+              "sd_importance": 0.002188
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.017318,
+              "sd_importance": 0.00376
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.016012,
+              "sd_importance": 0.003494
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.014482,
+              "sd_importance": 0.002398
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.01189,
+              "sd_importance": 0.001543
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.026469,
+              "sd_importance": 0.004624
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.017568,
+              "sd_importance": 0.002811
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.017636,
+              "sd_importance": 0.003367
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.014844,
+              "sd_importance": 0.002705
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.024208,
+              "sd_importance": 0.004334
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.025966,
+              "sd_importance": 0.004767
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.028154,
+              "sd_importance": 0.003971
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.027544,
+              "sd_importance": 0.003814
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.036126,
+              "sd_importance": 0.006246
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.059935,
+              "sd_importance": 0.006508
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.080322,
+              "sd_importance": 0.008674
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.026844,
+              "sd_importance": 0.002159
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.023988,
+              "sd_importance": 0.002001
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.033857,
+              "sd_importance": 0.004798
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.037621,
+              "sd_importance": 0.004682
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.028911,
+              "sd_importance": 0.00405
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.028686,
+              "sd_importance": 0.002923
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.026643,
+              "sd_importance": 0.002699
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.026114,
+              "sd_importance": 0.002931
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.02428,
+              "sd_importance": 0.002269
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.02575,
+              "sd_importance": 0.002451
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.027873,
+              "sd_importance": 0.003165
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.023657,
+              "sd_importance": 0.002254
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.027854,
+              "sd_importance": 0.00326
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.037258,
+              "sd_importance": 0.004026
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.035532,
+              "sd_importance": 0.004586
+            }
+          }
+        }
+      },
+      "yH2AX": {
+        "meta": {
+          "source": "kuentzelmann",
+          "marker": "yH2AX",
+          "irradiated_only": true,
+          "n_total": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "pos_label": "U87",
+          "ref_label": "NHDF",
+          "n_zero_cluster": 101
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.032,
+              "scaleA_h0_landscape_peak_t_mean": 0.0414,
+              "scaleA_h0_persistent_entropy_mean": 0.1598,
+              "scaleA_h0_betti_mean_mean": 0.24,
+              "scaleA_h0_betti_var_mean": 0.2369,
+              "scaleA_h1_landscape_integral_mean": 0.095,
+              "scaleA_h1_landscape_peak_t_mean": 0.0582,
+              "scaleA_h1_persistent_entropy_mean": 0.0935,
+              "scaleA_h1_betti_mean_mean": 0.2084,
+              "scaleA_h1_betti_var_mean": 0.128
+            },
+            "mean_r2": 0.1293,
+            "max_r2": 0.24
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0061,
+              "scaleB_h0_landscape_peak_t": 0.0623,
+              "scaleB_h0_persistent_entropy": 0.8225,
+              "scaleB_h0_betti_mean": 0.6227,
+              "scaleB_h0_betti_var": 0.8482,
+              "scaleB_h1_landscape_integral": 0.1345,
+              "scaleB_h1_landscape_peak_t": 0.3906,
+              "scaleB_h1_persistent_entropy": 0.5216,
+              "scaleB_h1_betti_mean": 0.5616,
+              "scaleB_h1_betti_var": 0.5643
+            },
+            "mean_r2": 0.4534,
+            "max_r2": 0.8482
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0279,
+              "scaleC_h0_landscape_peak_t": 0.036,
+              "scaleC_h0_persistent_entropy": 0.3205,
+              "scaleC_h0_betti_mean": 0.3043,
+              "scaleC_h0_betti_var": 0.303,
+              "scaleC_h1_landscape_integral": 0.0099,
+              "scaleC_h1_landscape_peak_t": 0.0666,
+              "scaleC_h1_persistent_entropy": 0.3762,
+              "scaleC_h1_betti_mean": 0.4059,
+              "scaleC_h1_betti_var": 0.4511
+            },
+            "mean_r2": 0.2301,
+            "max_r2": 0.4511
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0664,
+              "noise_h0_landscape_peak_t": 0.0917,
+              "noise_h0_persistent_entropy": 0.5456,
+              "noise_h0_betti_mean": 0.6644,
+              "noise_h0_betti_var": 0.7194,
+              "noise_h1_landscape_integral": 0.0595,
+              "noise_h1_landscape_peak_t": 0.1975,
+              "noise_h1_persistent_entropy": 0.5209,
+              "noise_h1_betti_mean": 0.6024,
+              "noise_h1_betti_var": 0.6819
+            },
+            "mean_r2": 0.415,
+            "max_r2": 0.7194
+          }
+        },
+        "scale_B": {
+          "label": "kuentzelmann/yH2AX/scaleB/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6922,
+          "raw_sd": 0.0622,
+          "resid_ba": 0.6896,
+          "resid_sd": 0.0606,
+          "raw_minus_resid": 0.0026,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.39974067848132155,
+          "permutation": {
+            "observed_ba": 0.6896,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5007,
+            "perm_sd_ba": 0.0363,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6891,
+          "oob_cv_discordance": 0.0005,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.165316,
+              "sd_importance": 0.016319
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.139083,
+              "sd_importance": 0.013607
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.110415,
+              "sd_importance": 0.010549
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.115736,
+              "sd_importance": 0.009283
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.166588,
+              "sd_importance": 0.017541
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.079059,
+              "sd_importance": 0.015648
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.047107,
+              "sd_importance": 0.009409
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.053263,
+              "sd_importance": 0.011748
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.05176,
+              "sd_importance": 0.009785
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.071672,
+              "sd_importance": 0.012658
+            }
+          }
+        },
+        "scale_C": {
+          "label": "kuentzelmann/yH2AX/scaleC/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.6126,
+          "raw_sd": 0.0594,
+          "resid_ba": 0.6402,
+          "resid_sd": 0.0556,
+          "raw_minus_resid": -0.0276,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.007770765366865535,
+          "permutation": {
+            "observed_ba": 0.6402,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5001,
+            "perm_sd_ba": 0.0372,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6329,
+          "oob_cv_discordance": 0.0073,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.084804,
+              "sd_importance": 0.006321
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.080269,
+              "sd_importance": 0.005544
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.083972,
+              "sd_importance": 0.005546
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.109934,
+              "sd_importance": 0.008691
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.122673,
+              "sd_importance": 0.009878
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.083907,
+              "sd_importance": 0.00708
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.120797,
+              "sd_importance": 0.012083
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.085161,
+              "sd_importance": 0.005901
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.086865,
+              "sd_importance": 0.006452
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.141618,
+              "sd_importance": 0.014557
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "kuentzelmann/yH2AX/scaleCnoise/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.6485,
+          "raw_sd": 0.0617,
+          "resid_ba": 0.6404,
+          "resid_sd": 0.0616,
+          "raw_minus_resid": 0.0081,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.21550537586249596,
+          "permutation": {
+            "observed_ba": 0.6404,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4993,
+            "perm_sd_ba": 0.0363,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.644,
+          "oob_cv_discordance": 0.0036,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.043865,
+              "sd_importance": 0.003438
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.041324,
+              "sd_importance": 0.003134
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.04063,
+              "sd_importance": 0.003434
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.060634,
+              "sd_importance": 0.006284
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.059015,
+              "sd_importance": 0.005401
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.043729,
+              "sd_importance": 0.005366
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.063026,
+              "sd_importance": 0.007502
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.043857,
+              "sd_importance": 0.004005
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.047331,
+              "sd_importance": 0.004063
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.072799,
+              "sd_importance": 0.008382
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.040667,
+              "sd_importance": 0.004115
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.041556,
+              "sd_importance": 0.004058
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.038894,
+              "sd_importance": 0.003247
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.045536,
+              "sd_importance": 0.00508
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.063354,
+              "sd_importance": 0.008843
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.043055,
+              "sd_importance": 0.004002
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.046894,
+              "sd_importance": 0.004272
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.037935,
+              "sd_importance": 0.003255
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.037468,
+              "sd_importance": 0.002366
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.088432,
+              "sd_importance": 0.008915
+            }
+          }
+        },
+        "all_scales": {
+          "label": "kuentzelmann/yH2AX/allscales/irr",
+          "n": 284,
+          "n_pos": 139,
+          "n_neg": 145,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.6804,
+          "raw_sd": 0.0564,
+          "resid_ba": 0.6769,
+          "resid_sd": 0.0595,
+          "raw_minus_resid": 0.0034,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.2961563397032221,
+          "permutation": {
+            "observed_ba": 0.6769,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5005,
+            "perm_sd_ba": 0.039,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6684,
+          "oob_cv_discordance": 0.0085,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.026085,
+              "sd_importance": 0.00354
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.026682,
+              "sd_importance": 0.004242
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.029442,
+              "sd_importance": 0.005367
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.032164,
+              "sd_importance": 0.004894
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.035659,
+              "sd_importance": 0.005385
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.028854,
+              "sd_importance": 0.004689
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.019923,
+              "sd_importance": 0.002484
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.020206,
+              "sd_importance": 0.004044
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.024002,
+              "sd_importance": 0.003562
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.024581,
+              "sd_importance": 0.002996
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.024105,
+              "sd_importance": 0.004782
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.018635,
+              "sd_importance": 0.003464
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.018438,
+              "sd_importance": 0.004007
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.015298,
+              "sd_importance": 0.002315
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.029363,
+              "sd_importance": 0.006045
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.019103,
+              "sd_importance": 0.005185
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.011309,
+              "sd_importance": 0.002403
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.01601,
+              "sd_importance": 0.004876
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.013621,
+              "sd_importance": 0.003944
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.01912,
+              "sd_importance": 0.004445
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.024051,
+              "sd_importance": 0.001717
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.023872,
+              "sd_importance": 0.001605
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.021598,
+              "sd_importance": 0.002029
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.03192,
+              "sd_importance": 0.00435
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.025448,
+              "sd_importance": 0.002737
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.031754,
+              "sd_importance": 0.00386
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.039955,
+              "sd_importance": 0.006207
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.022244,
+              "sd_importance": 0.001821
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.028888,
+              "sd_importance": 0.002916
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.033138,
+              "sd_importance": 0.00533
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.023343,
+              "sd_importance": 0.001904
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.023457,
+              "sd_importance": 0.001639
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.021747,
+              "sd_importance": 0.002471
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.026505,
+              "sd_importance": 0.002438
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.027306,
+              "sd_importance": 0.002859
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.030129,
+              "sd_importance": 0.003898
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.028857,
+              "sd_importance": 0.002539
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.021145,
+              "sd_importance": 0.001928
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.021982,
+              "sd_importance": 0.001905
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.040056,
+              "sd_importance": 0.005608
+            }
+          }
+        }
+      }
+    }
+  },
+  "hahn": {
+    "source": "hahn",
+    "section_A": {
+      "Mre11": {
+        "meta": {
+          "source": "hahn",
+          "marker": "Mre11",
+          "irradiated_only": false,
+          "n_total": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "pos_label": "MCF7",
+          "ref_label": "HGF",
+          "n_zero_cluster": 280
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.0007,
+              "scaleA_h0_landscape_peak_t_mean": 0.0034,
+              "scaleA_h0_persistent_entropy_mean": 0.0518,
+              "scaleA_h0_betti_mean_mean": 0.0692,
+              "scaleA_h0_betti_var_mean": 0.0378,
+              "scaleA_h1_landscape_integral_mean": 0.0735,
+              "scaleA_h1_landscape_peak_t_mean": 0.0588,
+              "scaleA_h1_persistent_entropy_mean": 0.0066,
+              "scaleA_h1_betti_mean_mean": 0.036,
+              "scaleA_h1_betti_var_mean": 0.0102
+            },
+            "mean_r2": 0.0348,
+            "max_r2": 0.0735
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0055,
+              "scaleB_h0_landscape_peak_t": 0.001,
+              "scaleB_h0_persistent_entropy": 0.6637,
+              "scaleB_h0_betti_mean": 0.7281,
+              "scaleB_h0_betti_var": 0.871,
+              "scaleB_h1_landscape_integral": 0.5175,
+              "scaleB_h1_landscape_peak_t": 0.3541,
+              "scaleB_h1_persistent_entropy": 0.8574,
+              "scaleB_h1_betti_mean": 0.8862,
+              "scaleB_h1_betti_var": 0.6344
+            },
+            "mean_r2": 0.5519,
+            "max_r2": 0.8862
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0392,
+              "scaleC_h0_landscape_peak_t": 0.0425,
+              "scaleC_h0_persistent_entropy": 0.1889,
+              "scaleC_h0_betti_mean": 0.2085,
+              "scaleC_h0_betti_var": 0.2394,
+              "scaleC_h1_landscape_integral": 0.0045,
+              "scaleC_h1_landscape_peak_t": 0.0124,
+              "scaleC_h1_persistent_entropy": 0.2742,
+              "scaleC_h1_betti_mean": 0.4186,
+              "scaleC_h1_betti_var": 0.6102
+            },
+            "mean_r2": 0.2038,
+            "max_r2": 0.6102
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0609,
+              "noise_h0_landscape_peak_t": 0.0898,
+              "noise_h0_persistent_entropy": 0.2541,
+              "noise_h0_betti_mean": 0.2584,
+              "noise_h0_betti_var": 0.2787,
+              "noise_h1_landscape_integral": 0.017,
+              "noise_h1_landscape_peak_t": 0.0722,
+              "noise_h1_persistent_entropy": 0.3198,
+              "noise_h1_betti_mean": 0.5247,
+              "noise_h1_betti_var": 0.6963
+            },
+            "mean_r2": 0.2572,
+            "max_r2": 0.6963
+          }
+        },
+        "scale_B": {
+          "label": "hahn/Mre11/scaleB/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6428,
+          "raw_sd": 0.0408,
+          "resid_ba": 0.6467,
+          "resid_sd": 0.0448,
+          "raw_minus_resid": -0.0039,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.20890671981192876,
+          "permutation": {
+            "observed_ba": 0.6467,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4975,
+            "perm_sd_ba": 0.0251,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6086,
+          "oob_cv_discordance": 0.0381,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.105711,
+              "sd_importance": 0.007394
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.095024,
+              "sd_importance": 0.005828
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.134798,
+              "sd_importance": 0.012706
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.109766,
+              "sd_importance": 0.007563
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.208089,
+              "sd_importance": 0.008229
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.061758,
+              "sd_importance": 0.00773
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.054622,
+              "sd_importance": 0.006037
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.043963,
+              "sd_importance": 0.007023
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.057184,
+              "sd_importance": 0.007789
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.129084,
+              "sd_importance": 0.01096
+            }
+          }
+        },
+        "scale_C": {
+          "label": "hahn/Mre11/scaleC/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.7122,
+          "raw_sd": 0.0437,
+          "resid_ba": 0.8169,
+          "resid_sd": 0.0332,
+          "raw_minus_resid": -0.1047,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 1.7763568394002505e-15,
+          "permutation": {
+            "observed_ba": 0.8169,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4994,
+            "perm_sd_ba": 0.0269,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.818,
+          "oob_cv_discordance": 0.0011,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.167215,
+              "sd_importance": 0.010852
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.095964,
+              "sd_importance": 0.00758
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.139256,
+              "sd_importance": 0.01077
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.095753,
+              "sd_importance": 0.007236
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.139746,
+              "sd_importance": 0.010948
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.059104,
+              "sd_importance": 0.004276
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.101489,
+              "sd_importance": 0.006417
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.073272,
+              "sd_importance": 0.004979
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.060622,
+              "sd_importance": 0.004011
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.067578,
+              "sd_importance": 0.003451
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "hahn/Mre11/scaleCnoise/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.7452,
+          "raw_sd": 0.0401,
+          "resid_ba": 0.833,
+          "resid_sd": 0.0272,
+          "raw_minus_resid": -0.0877,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 8.029280680234973e-10,
+          "permutation": {
+            "observed_ba": 0.833,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5004,
+            "perm_sd_ba": 0.026,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8395,
+          "oob_cv_discordance": 0.0066,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.10409,
+              "sd_importance": 0.007423
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.059501,
+              "sd_importance": 0.006479
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.0843,
+              "sd_importance": 0.007388
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.062102,
+              "sd_importance": 0.006746
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.087377,
+              "sd_importance": 0.006385
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.026854,
+              "sd_importance": 0.002351
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.053879,
+              "sd_importance": 0.00462
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.035056,
+              "sd_importance": 0.002865
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.030536,
+              "sd_importance": 0.002753
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.034076,
+              "sd_importance": 0.002242
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.057809,
+              "sd_importance": 0.004269
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.038848,
+              "sd_importance": 0.003427
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.05256,
+              "sd_importance": 0.005518
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.03417,
+              "sd_importance": 0.001741
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.038455,
+              "sd_importance": 0.002368
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.032911,
+              "sd_importance": 0.002652
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.065147,
+              "sd_importance": 0.007787
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.035955,
+              "sd_importance": 0.002227
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.028955,
+              "sd_importance": 0.001971
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.037419,
+              "sd_importance": 0.003155
+            }
+          }
+        },
+        "all_scales": {
+          "label": "hahn/Mre11/allscales/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.8032,
+          "raw_sd": 0.0355,
+          "resid_ba": 0.8391,
+          "resid_sd": 0.0279,
+          "raw_minus_resid": -0.0359,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 7.136523131456087e-09,
+          "permutation": {
+            "observed_ba": 0.8391,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4992,
+            "perm_sd_ba": 0.027,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8269,
+          "oob_cv_discordance": 0.0123,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.011049,
+              "sd_importance": 0.002012
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.010755,
+              "sd_importance": 0.001891
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.006807,
+              "sd_importance": 0.00073
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.01323,
+              "sd_importance": 0.001742
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.008414,
+              "sd_importance": 0.001136
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.015824,
+              "sd_importance": 0.002326
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.011567,
+              "sd_importance": 0.001767
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.007639,
+              "sd_importance": 0.000817
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.011621,
+              "sd_importance": 0.001578
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.008902,
+              "sd_importance": 0.001028
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.005518,
+              "sd_importance": 0.000789
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.004858,
+              "sd_importance": 0.000582
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.017937,
+              "sd_importance": 0.003575
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.007162,
+              "sd_importance": 0.001044
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.022897,
+              "sd_importance": 0.00427
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.010028,
+              "sd_importance": 0.001907
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.007808,
+              "sd_importance": 0.001155
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.005707,
+              "sd_importance": 0.000929
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.010211,
+              "sd_importance": 0.001926
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.021698,
+              "sd_importance": 0.00405
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.093061,
+              "sd_importance": 0.006734
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.052655,
+              "sd_importance": 0.006196
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.06372,
+              "sd_importance": 0.006026
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.04342,
+              "sd_importance": 0.005839
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.064766,
+              "sd_importance": 0.006692
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.024856,
+              "sd_importance": 0.002228
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.051157,
+              "sd_importance": 0.004898
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.029376,
+              "sd_importance": 0.002715
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.024229,
+              "sd_importance": 0.002444
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.027556,
+              "sd_importance": 0.001839
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.042296,
+              "sd_importance": 0.003844
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.029889,
+              "sd_importance": 0.002622
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.039759,
+              "sd_importance": 0.00456
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.021875,
+              "sd_importance": 0.001278
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.024582,
+              "sd_importance": 0.001531
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.024975,
+              "sd_importance": 0.001799
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.049382,
+              "sd_importance": 0.005648
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.026019,
+              "sd_importance": 0.001997
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.020765,
+              "sd_importance": 0.001361
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.026031,
+              "sd_importance": 0.002275
+            }
+          }
+        }
+      },
+      "yH2AX": {
+        "meta": {
+          "source": "hahn",
+          "marker": "yH2AX",
+          "irradiated_only": false,
+          "n_total": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "pos_label": "MCF7",
+          "ref_label": "HGF",
+          "n_zero_cluster": 98
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.107,
+              "scaleA_h0_landscape_peak_t_mean": 0.1079,
+              "scaleA_h0_persistent_entropy_mean": 0.1067,
+              "scaleA_h0_betti_mean_mean": 0.1595,
+              "scaleA_h0_betti_var_mean": 0.219,
+              "scaleA_h1_landscape_integral_mean": 0.0728,
+              "scaleA_h1_landscape_peak_t_mean": 0.0207,
+              "scaleA_h1_persistent_entropy_mean": 0.1398,
+              "scaleA_h1_betti_mean_mean": 0.1416,
+              "scaleA_h1_betti_var_mean": 0.1689
+            },
+            "mean_r2": 0.1244,
+            "max_r2": 0.219
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0679,
+              "scaleB_h0_landscape_peak_t": 0.0366,
+              "scaleB_h0_persistent_entropy": 0.6888,
+              "scaleB_h0_betti_mean": 0.7307,
+              "scaleB_h0_betti_var": 0.888,
+              "scaleB_h1_landscape_integral": 0.3533,
+              "scaleB_h1_landscape_peak_t": 0.1887,
+              "scaleB_h1_persistent_entropy": 0.8207,
+              "scaleB_h1_betti_mean": 0.8343,
+              "scaleB_h1_betti_var": 0.7305
+            },
+            "mean_r2": 0.534,
+            "max_r2": 0.888
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0013,
+              "scaleC_h0_landscape_peak_t": 0.0006,
+              "scaleC_h0_persistent_entropy": 0.1685,
+              "scaleC_h0_betti_mean": 0.0612,
+              "scaleC_h0_betti_var": 0.0849,
+              "scaleC_h1_landscape_integral": 0.023,
+              "scaleC_h1_landscape_peak_t": 0.001,
+              "scaleC_h1_persistent_entropy": 0.1519,
+              "scaleC_h1_betti_mean": 0.0786,
+              "scaleC_h1_betti_var": 0.0394
+            },
+            "mean_r2": 0.061,
+            "max_r2": 0.1685
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0414,
+              "noise_h0_landscape_peak_t": 0.0416,
+              "noise_h0_persistent_entropy": 0.2099,
+              "noise_h0_betti_mean": 0.2123,
+              "noise_h0_betti_var": 0.2529,
+              "noise_h1_landscape_integral": 0.0,
+              "noise_h1_landscape_peak_t": 0.0245,
+              "noise_h1_persistent_entropy": 0.1965,
+              "noise_h1_betti_mean": 0.2306,
+              "noise_h1_betti_var": 0.1807
+            },
+            "mean_r2": 0.139,
+            "max_r2": 0.2529
+          }
+        },
+        "scale_B": {
+          "label": "hahn/yH2AX/scaleB/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.7102,
+          "raw_sd": 0.0451,
+          "resid_ba": 0.7354,
+          "resid_sd": 0.0431,
+          "raw_minus_resid": -0.0252,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 5.571607790871345e-06,
+          "permutation": {
+            "observed_ba": 0.7354,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.5009,
+            "perm_sd_ba": 0.0271,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.742,
+          "oob_cv_discordance": 0.0065,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.157257,
+              "sd_importance": 0.009157
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.116022,
+              "sd_importance": 0.006128
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.082614,
+              "sd_importance": 0.004746
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.138521,
+              "sd_importance": 0.007956
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.143184,
+              "sd_importance": 0.00913
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.068226,
+              "sd_importance": 0.004566
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.071305,
+              "sd_importance": 0.006785
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.057207,
+              "sd_importance": 0.005471
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.065328,
+              "sd_importance": 0.008458
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.100336,
+              "sd_importance": 0.008036
+            }
+          }
+        },
+        "scale_C": {
+          "label": "hahn/yH2AX/scaleC/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.8344,
+          "raw_sd": 0.032,
+          "resid_ba": 0.8596,
+          "resid_sd": 0.0322,
+          "raw_minus_resid": -0.0252,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 6.828425129326425e-05,
+          "permutation": {
+            "observed_ba": 0.8596,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.497,
+            "perm_sd_ba": 0.0268,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8524,
+          "oob_cv_discordance": 0.0072,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.110172,
+              "sd_importance": 0.011309
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.07556,
+              "sd_importance": 0.006889
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.129541,
+              "sd_importance": 0.007726
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.104996,
+              "sd_importance": 0.005647
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.14899,
+              "sd_importance": 0.009017
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.041423,
+              "sd_importance": 0.003029
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.050281,
+              "sd_importance": 0.003614
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.092646,
+              "sd_importance": 0.005507
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.06897,
+              "sd_importance": 0.003027
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.17742,
+              "sd_importance": 0.008351
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "hahn/yH2AX/scaleCnoise/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.852,
+          "raw_sd": 0.0306,
+          "resid_ba": 0.8894,
+          "resid_sd": 0.0293,
+          "raw_minus_resid": -0.0375,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 4.251762099911231e-09,
+          "permutation": {
+            "observed_ba": 0.8894,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4971,
+            "perm_sd_ba": 0.0266,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8883,
+          "oob_cv_discordance": 0.0011,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.055615,
+              "sd_importance": 0.006802
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.038762,
+              "sd_importance": 0.004745
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.058344,
+              "sd_importance": 0.004941
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.057664,
+              "sd_importance": 0.004181
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.093937,
+              "sd_importance": 0.006993
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.020852,
+              "sd_importance": 0.001822
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.023276,
+              "sd_importance": 0.002147
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.033912,
+              "sd_importance": 0.00219
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.026755,
+              "sd_importance": 0.001645
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.087497,
+              "sd_importance": 0.006851
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.088972,
+              "sd_importance": 0.010182
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.033278,
+              "sd_importance": 0.004244
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.067146,
+              "sd_importance": 0.005636
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.03943,
+              "sd_importance": 0.004424
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.050493,
+              "sd_importance": 0.005957
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.016723,
+              "sd_importance": 0.001329
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.025305,
+              "sd_importance": 0.002798
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.047962,
+              "sd_importance": 0.004156
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.043492,
+              "sd_importance": 0.003162
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.090585,
+              "sd_importance": 0.005578
+            }
+          }
+        },
+        "all_scales": {
+          "label": "hahn/yH2AX/allscales/full",
+          "n": 550,
+          "n_pos": 287,
+          "n_neg": 263,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.8936,
+          "raw_sd": 0.0279,
+          "resid_ba": 0.9019,
+          "resid_sd": 0.026,
+          "raw_minus_resid": -0.0083,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.031642745309572964,
+          "permutation": {
+            "observed_ba": 0.9019,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4985,
+            "perm_sd_ba": 0.0267,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.9126,
+          "oob_cv_discordance": 0.0106,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.026151,
+              "sd_importance": 0.00426
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.017698,
+              "sd_importance": 0.002304
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.024339,
+              "sd_importance": 0.003142
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.043549,
+              "sd_importance": 0.004796
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.031415,
+              "sd_importance": 0.005304
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.041302,
+              "sd_importance": 0.005269
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.045566,
+              "sd_importance": 0.006809
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.017485,
+              "sd_importance": 0.002209
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.039527,
+              "sd_importance": 0.004554
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.028815,
+              "sd_importance": 0.004176
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.020519,
+              "sd_importance": 0.003501
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.012689,
+              "sd_importance": 0.001737
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.010347,
+              "sd_importance": 0.001381
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.011823,
+              "sd_importance": 0.001369
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.030081,
+              "sd_importance": 0.005896
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.012112,
+              "sd_importance": 0.002018
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.011744,
+              "sd_importance": 0.0027
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.009445,
+              "sd_importance": 0.001258
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.011988,
+              "sd_importance": 0.002325
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.025819,
+              "sd_importance": 0.005428
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.048484,
+              "sd_importance": 0.007397
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.0318,
+              "sd_importance": 0.004666
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.022468,
+              "sd_importance": 0.002753
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.030878,
+              "sd_importance": 0.004413
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.05729,
+              "sd_importance": 0.00685
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.011494,
+              "sd_importance": 0.001323
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.015546,
+              "sd_importance": 0.001845
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.017008,
+              "sd_importance": 0.00139
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.014612,
+              "sd_importance": 0.001524
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.036434,
+              "sd_importance": 0.004576
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.052243,
+              "sd_importance": 0.009826
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.01909,
+              "sd_importance": 0.002513
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.028867,
+              "sd_importance": 0.0037
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.019031,
+              "sd_importance": 0.001919
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.021757,
+              "sd_importance": 0.002365
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.009932,
+              "sd_importance": 0.001044
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.014417,
+              "sd_importance": 0.001634
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.023145,
+              "sd_importance": 0.002659
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.019626,
+              "sd_importance": 0.001842
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.033462,
+              "sd_importance": 0.003118
+            }
+          }
+        }
+      }
+    },
+    "section_C_irradiated_only": {
+      "Mre11": {
+        "meta": {
+          "source": "hahn",
+          "marker": "Mre11",
+          "irradiated_only": true,
+          "n_total": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "pos_label": "MCF7",
+          "ref_label": "HGF",
+          "n_zero_cluster": 129
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.0069,
+              "scaleA_h0_landscape_peak_t_mean": 0.0106,
+              "scaleA_h0_persistent_entropy_mean": 0.0862,
+              "scaleA_h0_betti_mean_mean": 0.1002,
+              "scaleA_h0_betti_var_mean": 0.0494,
+              "scaleA_h1_landscape_integral_mean": 0.0913,
+              "scaleA_h1_landscape_peak_t_mean": 0.0529,
+              "scaleA_h1_persistent_entropy_mean": 0.0261,
+              "scaleA_h1_betti_mean_mean": 0.0537,
+              "scaleA_h1_betti_var_mean": 0.0175
+            },
+            "mean_r2": 0.0495,
+            "max_r2": 0.1002
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.0133,
+              "scaleB_h0_landscape_peak_t": 0.0001,
+              "scaleB_h0_persistent_entropy": 0.6693,
+              "scaleB_h0_betti_mean": 0.7601,
+              "scaleB_h0_betti_var": 0.904,
+              "scaleB_h1_landscape_integral": 0.5164,
+              "scaleB_h1_landscape_peak_t": 0.3334,
+              "scaleB_h1_persistent_entropy": 0.8761,
+              "scaleB_h1_betti_mean": 0.9031,
+              "scaleB_h1_betti_var": 0.677
+            },
+            "mean_r2": 0.5653,
+            "max_r2": 0.904
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0345,
+              "scaleC_h0_landscape_peak_t": 0.0379,
+              "scaleC_h0_persistent_entropy": 0.1788,
+              "scaleC_h0_betti_mean": 0.2121,
+              "scaleC_h0_betti_var": 0.2283,
+              "scaleC_h1_landscape_integral": 0.0017,
+              "scaleC_h1_landscape_peak_t": 0.0106,
+              "scaleC_h1_persistent_entropy": 0.2649,
+              "scaleC_h1_betti_mean": 0.4042,
+              "scaleC_h1_betti_var": 0.5604
+            },
+            "mean_r2": 0.1933,
+            "max_r2": 0.5604
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0729,
+              "noise_h0_landscape_peak_t": 0.1019,
+              "noise_h0_persistent_entropy": 0.2381,
+              "noise_h0_betti_mean": 0.2468,
+              "noise_h0_betti_var": 0.2596,
+              "noise_h1_landscape_integral": 0.0175,
+              "noise_h1_landscape_peak_t": 0.0651,
+              "noise_h1_persistent_entropy": 0.2846,
+              "noise_h1_betti_mean": 0.4863,
+              "noise_h1_betti_var": 0.6089
+            },
+            "mean_r2": 0.2382,
+            "max_r2": 0.6089
+          }
+        },
+        "scale_B": {
+          "label": "hahn/Mre11/scaleB/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.6675,
+          "raw_sd": 0.0495,
+          "resid_ba": 0.6521,
+          "resid_sd": 0.0552,
+          "raw_minus_resid": 0.0154,
+          "direction": "accuracy FELL after residualizing (count-mediated signal was real)",
+          "wilcoxon_p": 0.0030022227337204435,
+          "permutation": {
+            "observed_ba": 0.6521,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4993,
+            "perm_sd_ba": 0.0351,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.6444,
+          "oob_cv_discordance": 0.0078,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.09471,
+              "sd_importance": 0.01117
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.081279,
+              "sd_importance": 0.008173
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.126272,
+              "sd_importance": 0.016442
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.089008,
+              "sd_importance": 0.008258
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.196806,
+              "sd_importance": 0.016273
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.093442,
+              "sd_importance": 0.019893
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.055741,
+              "sd_importance": 0.007399
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.058396,
+              "sd_importance": 0.009847
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.088044,
+              "sd_importance": 0.012549
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.116303,
+              "sd_importance": 0.011035
+            }
+          }
+        },
+        "scale_C": {
+          "label": "hahn/Mre11/scaleC/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.677,
+          "raw_sd": 0.0509,
+          "resid_ba": 0.8086,
+          "resid_sd": 0.0476,
+          "raw_minus_resid": -0.1315,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 7.546683182364461e-10,
+          "permutation": {
+            "observed_ba": 0.8086,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4982,
+            "perm_sd_ba": 0.0372,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8134,
+          "oob_cv_discordance": 0.0048,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.130872,
+              "sd_importance": 0.012964
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.087728,
+              "sd_importance": 0.010914
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.123415,
+              "sd_importance": 0.014054
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.089432,
+              "sd_importance": 0.009666
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.169739,
+              "sd_importance": 0.013388
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.067436,
+              "sd_importance": 0.006233
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.119031,
+              "sd_importance": 0.012576
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.079457,
+              "sd_importance": 0.005998
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.060667,
+              "sd_importance": 0.004724
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.072223,
+              "sd_importance": 0.007553
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "hahn/Mre11/scaleCnoise/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.7098,
+          "raw_sd": 0.0644,
+          "resid_ba": 0.8216,
+          "resid_sd": 0.0483,
+          "raw_minus_resid": -0.1118,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 3.051029081442898e-09,
+          "permutation": {
+            "observed_ba": 0.8216,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4981,
+            "perm_sd_ba": 0.0363,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.838,
+          "oob_cv_discordance": 0.0165,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.079604,
+              "sd_importance": 0.009139
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.051907,
+              "sd_importance": 0.007322
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.072228,
+              "sd_importance": 0.01165
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.060359,
+              "sd_importance": 0.009133
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.103304,
+              "sd_importance": 0.010764
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.031468,
+              "sd_importance": 0.003475
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.062173,
+              "sd_importance": 0.006779
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.04176,
+              "sd_importance": 0.004556
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.034775,
+              "sd_importance": 0.003855
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.044599,
+              "sd_importance": 0.004618
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.047305,
+              "sd_importance": 0.006859
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.036805,
+              "sd_importance": 0.005478
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.052523,
+              "sd_importance": 0.009274
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.036724,
+              "sd_importance": 0.00391
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.037884,
+              "sd_importance": 0.004428
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.03423,
+              "sd_importance": 0.002864
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.076363,
+              "sd_importance": 0.010893
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.035802,
+              "sd_importance": 0.002959
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.028872,
+              "sd_importance": 0.002746
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.031314,
+              "sd_importance": 0.003528
+            }
+          }
+        },
+        "all_scales": {
+          "label": "hahn/Mre11/allscales/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.7893,
+          "raw_sd": 0.0542,
+          "resid_ba": 0.8324,
+          "resid_sd": 0.0425,
+          "raw_minus_resid": -0.0431,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 1.2366032310712954e-07,
+          "permutation": {
+            "observed_ba": 0.8324,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4993,
+            "perm_sd_ba": 0.0376,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8451,
+          "oob_cv_discordance": 0.0127,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.008278,
+              "sd_importance": 0.001337
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.008001,
+              "sd_importance": 0.001309
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.005872,
+              "sd_importance": 0.000882
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.007777,
+              "sd_importance": 0.001308
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.005456,
+              "sd_importance": 0.000791
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.011234,
+              "sd_importance": 0.001901
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.011823,
+              "sd_importance": 0.001764
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.011235,
+              "sd_importance": 0.001654
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.00666,
+              "sd_importance": 0.001101
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.005992,
+              "sd_importance": 0.00096
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.006575,
+              "sd_importance": 0.001427
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.004708,
+              "sd_importance": 0.000873
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.020821,
+              "sd_importance": 0.004737
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.007988,
+              "sd_importance": 0.002165
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.027795,
+              "sd_importance": 0.005258
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.018376,
+              "sd_importance": 0.005363
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.00764,
+              "sd_importance": 0.001415
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.008441,
+              "sd_importance": 0.002009
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.017011,
+              "sd_importance": 0.00386
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.022449,
+              "sd_importance": 0.004187
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.066906,
+              "sd_importance": 0.008
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.045293,
+              "sd_importance": 0.006102
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.057022,
+              "sd_importance": 0.009518
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.04345,
+              "sd_importance": 0.008311
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.079629,
+              "sd_importance": 0.010866
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.02736,
+              "sd_importance": 0.003404
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.056848,
+              "sd_importance": 0.007231
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.035264,
+              "sd_importance": 0.003899
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.028597,
+              "sd_importance": 0.00352
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.037517,
+              "sd_importance": 0.004175
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.034201,
+              "sd_importance": 0.004996
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.028523,
+              "sd_importance": 0.004079
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.036925,
+              "sd_importance": 0.007396
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.023102,
+              "sd_importance": 0.002075
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.024751,
+              "sd_importance": 0.002542
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.025086,
+              "sd_importance": 0.002013
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.056598,
+              "sd_importance": 0.008051
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.025661,
+              "sd_importance": 0.002367
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.020709,
+              "sd_importance": 0.001943
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.022423,
+              "sd_importance": 0.002298
+            }
+          }
+        }
+      },
+      "yH2AX": {
+        "meta": {
+          "source": "hahn",
+          "marker": "yH2AX",
+          "irradiated_only": true,
+          "n_total": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "pos_label": "MCF7",
+          "ref_label": "HGF",
+          "n_zero_cluster": 31
+        },
+        "residualization_diagnostics": {
+          "scaleA_mean": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleA_h0_landscape_integral_mean": 0.2871,
+              "scaleA_h0_landscape_peak_t_mean": 0.2738,
+              "scaleA_h0_persistent_entropy_mean": 0.1197,
+              "scaleA_h0_betti_mean_mean": 0.2092,
+              "scaleA_h0_betti_var_mean": 0.343,
+              "scaleA_h1_landscape_integral_mean": 0.061,
+              "scaleA_h1_landscape_peak_t_mean": 0.003,
+              "scaleA_h1_persistent_entropy_mean": 0.1982,
+              "scaleA_h1_betti_mean_mean": 0.1823,
+              "scaleA_h1_betti_var_mean": 0.2207
+            },
+            "mean_r2": 0.1898,
+            "max_r2": 0.343
+          },
+          "scaleB": {
+            "covariate": "n_clusters",
+            "r2_per_feature": {
+              "scaleB_h0_landscape_integral": 0.1123,
+              "scaleB_h0_landscape_peak_t": 0.0778,
+              "scaleB_h0_persistent_entropy": 0.7186,
+              "scaleB_h0_betti_mean": 0.7737,
+              "scaleB_h0_betti_var": 0.9075,
+              "scaleB_h1_landscape_integral": 0.311,
+              "scaleB_h1_landscape_peak_t": 0.1868,
+              "scaleB_h1_persistent_entropy": 0.8364,
+              "scaleB_h1_betti_mean": 0.809,
+              "scaleB_h1_betti_var": 0.7311
+            },
+            "mean_r2": 0.5464,
+            "max_r2": 0.9075
+          },
+          "scaleC": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "scaleC_h0_landscape_integral": 0.0202,
+              "scaleC_h0_landscape_peak_t": 0.0068,
+              "scaleC_h0_persistent_entropy": 0.2059,
+              "scaleC_h0_betti_mean": 0.1231,
+              "scaleC_h0_betti_var": 0.1371,
+              "scaleC_h1_landscape_integral": 0.0015,
+              "scaleC_h1_landscape_peak_t": 0.0089,
+              "scaleC_h1_persistent_entropy": 0.2124,
+              "scaleC_h1_betti_mean": 0.1589,
+              "scaleC_h1_betti_var": 0.0826
+            },
+            "mean_r2": 0.0957,
+            "max_r2": 0.2124
+          },
+          "noise": {
+            "covariate": "n_localisations",
+            "r2_per_feature": {
+              "noise_h0_landscape_integral": 0.0869,
+              "noise_h0_landscape_peak_t": 0.0893,
+              "noise_h0_persistent_entropy": 0.2279,
+              "noise_h0_betti_mean": 0.2435,
+              "noise_h0_betti_var": 0.2674,
+              "noise_h1_landscape_integral": 0.0056,
+              "noise_h1_landscape_peak_t": 0.0499,
+              "noise_h1_persistent_entropy": 0.2336,
+              "noise_h1_betti_mean": 0.3214,
+              "noise_h1_betti_var": 0.3031
+            },
+            "mean_r2": 0.1829,
+            "max_r2": 0.3214
+          }
+        },
+        "scale_B": {
+          "label": "hahn/yH2AX/scaleB/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var"
+          ],
+          "resid_col": "n_clusters",
+          "raw_ba": 0.7387,
+          "raw_sd": 0.0517,
+          "resid_ba": 0.7432,
+          "resid_sd": 0.055,
+          "raw_minus_resid": -0.0045,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.8374466667861759,
+          "permutation": {
+            "observed_ba": 0.7432,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4965,
+            "perm_sd_ba": 0.0369,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.7394,
+          "oob_cv_discordance": 0.0038,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.173008,
+              "sd_importance": 0.016213
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.115366,
+              "sd_importance": 0.010506
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.085761,
+              "sd_importance": 0.007371
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.115075,
+              "sd_importance": 0.011987
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.126059,
+              "sd_importance": 0.019448
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.085168,
+              "sd_importance": 0.00816
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.070767,
+              "sd_importance": 0.0052
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.054372,
+              "sd_importance": 0.003919
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.05827,
+              "sd_importance": 0.004334
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.116153,
+              "sd_importance": 0.014234
+            }
+          }
+        },
+        "scale_C": {
+          "label": "hahn/yH2AX/scaleC/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.7963,
+          "raw_sd": 0.0565,
+          "resid_ba": 0.8436,
+          "resid_sd": 0.0445,
+          "raw_minus_resid": -0.0473,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 2.2979125482925476e-06,
+          "permutation": {
+            "observed_ba": 0.8436,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4968,
+            "perm_sd_ba": 0.0373,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8627,
+          "oob_cv_discordance": 0.0191,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.132826,
+              "sd_importance": 0.015407
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.090892,
+              "sd_importance": 0.011228
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.095491,
+              "sd_importance": 0.009265
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.126604,
+              "sd_importance": 0.012861
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.207991,
+              "sd_importance": 0.013059
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.048704,
+              "sd_importance": 0.005838
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.087805,
+              "sd_importance": 0.010405
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.066952,
+              "sd_importance": 0.005393
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.054545,
+              "sd_importance": 0.005151
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.08819,
+              "sd_importance": 0.007538
+            }
+          }
+        },
+        "scale_C_noise": {
+          "label": "hahn/yH2AX/scaleCnoise/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "n_localisations",
+          "raw_ba": 0.8242,
+          "raw_sd": 0.0507,
+          "resid_ba": 0.858,
+          "resid_sd": 0.0444,
+          "raw_minus_resid": -0.0338,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 5.0775574576132245e-05,
+          "permutation": {
+            "observed_ba": 0.858,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4942,
+            "perm_sd_ba": 0.038,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8521,
+          "oob_cv_discordance": 0.0059,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.078283,
+              "sd_importance": 0.010402
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.049975,
+              "sd_importance": 0.009478
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.044488,
+              "sd_importance": 0.005476
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.089064,
+              "sd_importance": 0.009009
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.135213,
+              "sd_importance": 0.011247
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.028436,
+              "sd_importance": 0.004
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.045565,
+              "sd_importance": 0.006715
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.02824,
+              "sd_importance": 0.00243
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.025426,
+              "sd_importance": 0.002154
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.045322,
+              "sd_importance": 0.005032
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.100072,
+              "sd_importance": 0.011077
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.053792,
+              "sd_importance": 0.006694
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.054138,
+              "sd_importance": 0.008678
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.023129,
+              "sd_importance": 0.002053
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.027876,
+              "sd_importance": 0.002805
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.018495,
+              "sd_importance": 0.002317
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.037692,
+              "sd_importance": 0.005782
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.040478,
+              "sd_importance": 0.005399
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.033137,
+              "sd_importance": 0.003558
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.04118,
+              "sd_importance": 0.005579
+            }
+          }
+        },
+        "all_scales": {
+          "label": "hahn/yH2AX/allscales/irr",
+          "n": 284,
+          "n_pos": 142,
+          "n_neg": 142,
+          "feat_cols": [
+            "scaleA_h0_landscape_integral_mean",
+            "scaleA_h0_landscape_peak_t_mean",
+            "scaleA_h0_persistent_entropy_mean",
+            "scaleA_h0_betti_mean_mean",
+            "scaleA_h0_betti_var_mean",
+            "scaleA_h1_landscape_integral_mean",
+            "scaleA_h1_landscape_peak_t_mean",
+            "scaleA_h1_persistent_entropy_mean",
+            "scaleA_h1_betti_mean_mean",
+            "scaleA_h1_betti_var_mean",
+            "scaleB_h0_landscape_integral",
+            "scaleB_h0_landscape_peak_t",
+            "scaleB_h0_persistent_entropy",
+            "scaleB_h0_betti_mean",
+            "scaleB_h0_betti_var",
+            "scaleB_h1_landscape_integral",
+            "scaleB_h1_landscape_peak_t",
+            "scaleB_h1_persistent_entropy",
+            "scaleB_h1_betti_mean",
+            "scaleB_h1_betti_var",
+            "scaleC_h0_landscape_integral",
+            "scaleC_h0_landscape_peak_t",
+            "scaleC_h0_persistent_entropy",
+            "scaleC_h0_betti_mean",
+            "scaleC_h0_betti_var",
+            "scaleC_h1_landscape_integral",
+            "scaleC_h1_landscape_peak_t",
+            "scaleC_h1_persistent_entropy",
+            "scaleC_h1_betti_mean",
+            "scaleC_h1_betti_var",
+            "noise_h0_landscape_integral",
+            "noise_h0_landscape_peak_t",
+            "noise_h0_persistent_entropy",
+            "noise_h0_betti_mean",
+            "noise_h0_betti_var",
+            "noise_h1_landscape_integral",
+            "noise_h1_landscape_peak_t",
+            "noise_h1_persistent_entropy",
+            "noise_h1_betti_mean",
+            "noise_h1_betti_var"
+          ],
+          "resid_col": "covariate_map(['n_clusters', 'n_localisations'])",
+          "raw_ba": 0.869,
+          "raw_sd": 0.0489,
+          "resid_ba": 0.871,
+          "resid_sd": 0.0466,
+          "raw_minus_resid": -0.002,
+          "direction": "accuracy ROSE after residualizing (raw features were muddied by count)",
+          "wilcoxon_p": 0.8457556311908759,
+          "permutation": {
+            "observed_ba": 0.871,
+            "n_permutations": 1000,
+            "perm_mean_ba": 0.4961,
+            "perm_sd_ba": 0.0366,
+            "p_value": 0.0,
+            "permutation_mode": "stratified_by_timepoint"
+          },
+          "oob_ba": 0.8627,
+          "oob_cv_discordance": 0.0083,
+          "oob_cv_flagged": false,
+          "feature_importances": {
+            "scaleA_h0_landscape_integral_mean": {
+              "mean_importance": 0.017626,
+              "sd_importance": 0.004174
+            },
+            "scaleA_h0_landscape_peak_t_mean": {
+              "mean_importance": 0.016283,
+              "sd_importance": 0.003291
+            },
+            "scaleA_h0_persistent_entropy_mean": {
+              "mean_importance": 0.012902,
+              "sd_importance": 0.002184
+            },
+            "scaleA_h0_betti_mean_mean": {
+              "mean_importance": 0.020773,
+              "sd_importance": 0.003236
+            },
+            "scaleA_h0_betti_var_mean": {
+              "mean_importance": 0.012975,
+              "sd_importance": 0.002104
+            },
+            "scaleA_h1_landscape_integral_mean": {
+              "mean_importance": 0.020893,
+              "sd_importance": 0.003104
+            },
+            "scaleA_h1_landscape_peak_t_mean": {
+              "mean_importance": 0.026579,
+              "sd_importance": 0.004247
+            },
+            "scaleA_h1_persistent_entropy_mean": {
+              "mean_importance": 0.011624,
+              "sd_importance": 0.001802
+            },
+            "scaleA_h1_betti_mean_mean": {
+              "mean_importance": 0.020782,
+              "sd_importance": 0.00312
+            },
+            "scaleA_h1_betti_var_mean": {
+              "mean_importance": 0.014787,
+              "sd_importance": 0.002529
+            },
+            "scaleB_h0_landscape_integral": {
+              "mean_importance": 0.023125,
+              "sd_importance": 0.004965
+            },
+            "scaleB_h0_landscape_peak_t": {
+              "mean_importance": 0.014257,
+              "sd_importance": 0.002352
+            },
+            "scaleB_h0_persistent_entropy": {
+              "mean_importance": 0.009202,
+              "sd_importance": 0.001043
+            },
+            "scaleB_h0_betti_mean": {
+              "mean_importance": 0.012042,
+              "sd_importance": 0.001654
+            },
+            "scaleB_h0_betti_var": {
+              "mean_importance": 0.016248,
+              "sd_importance": 0.003431
+            },
+            "scaleB_h1_landscape_integral": {
+              "mean_importance": 0.011142,
+              "sd_importance": 0.001675
+            },
+            "scaleB_h1_landscape_peak_t": {
+              "mean_importance": 0.009099,
+              "sd_importance": 0.001201
+            },
+            "scaleB_h1_persistent_entropy": {
+              "mean_importance": 0.008742,
+              "sd_importance": 0.00147
+            },
+            "scaleB_h1_betti_mean": {
+              "mean_importance": 0.008859,
+              "sd_importance": 0.000996
+            },
+            "scaleB_h1_betti_var": {
+              "mean_importance": 0.01714,
+              "sd_importance": 0.003571
+            },
+            "scaleC_h0_landscape_integral": {
+              "mean_importance": 0.069861,
+              "sd_importance": 0.009493
+            },
+            "scaleC_h0_landscape_peak_t": {
+              "mean_importance": 0.042877,
+              "sd_importance": 0.008554
+            },
+            "scaleC_h0_persistent_entropy": {
+              "mean_importance": 0.032165,
+              "sd_importance": 0.004516
+            },
+            "scaleC_h0_betti_mean": {
+              "mean_importance": 0.067766,
+              "sd_importance": 0.008708
+            },
+            "scaleC_h0_betti_var": {
+              "mean_importance": 0.110314,
+              "sd_importance": 0.008315
+            },
+            "scaleC_h1_landscape_integral": {
+              "mean_importance": 0.017819,
+              "sd_importance": 0.002924
+            },
+            "scaleC_h1_landscape_peak_t": {
+              "mean_importance": 0.037159,
+              "sd_importance": 0.006497
+            },
+            "scaleC_h1_persistent_entropy": {
+              "mean_importance": 0.017491,
+              "sd_importance": 0.001848
+            },
+            "scaleC_h1_betti_mean": {
+              "mean_importance": 0.017524,
+              "sd_importance": 0.00267
+            },
+            "scaleC_h1_betti_var": {
+              "mean_importance": 0.022265,
+              "sd_importance": 0.00354
+            },
+            "noise_h0_landscape_integral": {
+              "mean_importance": 0.071015,
+              "sd_importance": 0.00832
+            },
+            "noise_h0_landscape_peak_t": {
+              "mean_importance": 0.039186,
+              "sd_importance": 0.005854
+            },
+            "noise_h0_persistent_entropy": {
+              "mean_importance": 0.032412,
+              "sd_importance": 0.005669
+            },
+            "noise_h0_betti_mean": {
+              "mean_importance": 0.014655,
+              "sd_importance": 0.001688
+            },
+            "noise_h0_betti_var": {
+              "mean_importance": 0.014693,
+              "sd_importance": 0.001621
+            },
+            "noise_h1_landscape_integral": {
+              "mean_importance": 0.011906,
+              "sd_importance": 0.002169
+            },
+            "noise_h1_landscape_peak_t": {
+              "mean_importance": 0.018374,
+              "sd_importance": 0.003044
+            },
+            "noise_h1_persistent_entropy": {
+              "mean_importance": 0.021159,
+              "sd_importance": 0.003615
+            },
+            "noise_h1_betti_mean": {
+              "mean_importance": 0.015851,
+              "sd_importance": 0.002516
+            },
+            "noise_h1_betti_var": {
+              "mean_importance": 0.020431,
+              "sd_importance": 0.003118
+            }
+          }
+        }
+      }
+    }
+  },
+  "section_E_radiation_geometry": {
+    "shared_marker": "yH2AX",
+    "comparison_table": [
+      {
+        "source": "kuentzelmann",
+        "radiation_type": "heavy-ion",
+        "scale_subset": "scale_B",
+        "resid_ba": 0.6807,
+        "perm_p": 0.0
+      },
+      {
+        "source": "kuentzelmann",
+        "radiation_type": "heavy-ion",
+        "scale_subset": "scale_C",
+        "resid_ba": 0.6579,
+        "perm_p": 0.0
+      },
+      {
+        "source": "kuentzelmann",
+        "radiation_type": "heavy-ion",
+        "scale_subset": "scale_C_noise",
+        "resid_ba": 0.6742,
+        "perm_p": 0.0
+      },
+      {
+        "source": "kuentzelmann",
+        "radiation_type": "heavy-ion",
+        "scale_subset": "all_scales",
+        "resid_ba": 0.6812,
+        "perm_p": 0.0
+      },
+      {
+        "source": "hahn",
+        "radiation_type": "photon",
+        "scale_subset": "scale_B",
+        "resid_ba": 0.7354,
+        "perm_p": 0.0
+      },
+      {
+        "source": "hahn",
+        "radiation_type": "photon",
+        "scale_subset": "scale_C",
+        "resid_ba": 0.8596,
+        "perm_p": 0.0
+      },
+      {
+        "source": "hahn",
+        "radiation_type": "photon",
+        "scale_subset": "scale_C_noise",
+        "resid_ba": 0.8894,
+        "perm_p": 0.0
+      },
+      {
+        "source": "hahn",
+        "radiation_type": "photon",
+        "scale_subset": "all_scales",
+        "resid_ba": 0.9019,
+        "perm_p": 0.0
+      }
+    ],
+    "summary_by_scale": {
+      "scale_B": {
+        "kuentzelmann_heavy_ion": {
+          "source": "kuentzelmann",
+          "radiation_type": "heavy-ion",
+          "scale_subset": "scale_B",
+          "resid_ba": 0.6807,
+          "perm_p": 0.0
+        },
+        "hahn_photon": {
+          "source": "hahn",
+          "radiation_type": "photon",
+          "scale_subset": "scale_B",
+          "resid_ba": 0.7354,
+          "perm_p": 0.0
+        },
+        "sig_in_heavy_ion": true,
+        "sig_in_photon": true,
+        "sig_in_both": true
+      },
+      "scale_C": {
+        "kuentzelmann_heavy_ion": {
+          "source": "kuentzelmann",
+          "radiation_type": "heavy-ion",
+          "scale_subset": "scale_C",
+          "resid_ba": 0.6579,
+          "perm_p": 0.0
+        },
+        "hahn_photon": {
+          "source": "hahn",
+          "radiation_type": "photon",
+          "scale_subset": "scale_C",
+          "resid_ba": 0.8596,
+          "perm_p": 0.0
+        },
+        "sig_in_heavy_ion": true,
+        "sig_in_photon": true,
+        "sig_in_both": true
+      },
+      "scale_C_noise": {
+        "kuentzelmann_heavy_ion": {
+          "source": "kuentzelmann",
+          "radiation_type": "heavy-ion",
+          "scale_subset": "scale_C_noise",
+          "resid_ba": 0.6742,
+          "perm_p": 0.0
+        },
+        "hahn_photon": {
+          "source": "hahn",
+          "radiation_type": "photon",
+          "scale_subset": "scale_C_noise",
+          "resid_ba": 0.8894,
+          "perm_p": 0.0
+        },
+        "sig_in_heavy_ion": true,
+        "sig_in_photon": true,
+        "sig_in_both": true
+      },
+      "all_scales": {
+        "kuentzelmann_heavy_ion": {
+          "source": "kuentzelmann",
+          "radiation_type": "heavy-ion",
+          "scale_subset": "all_scales",
+          "resid_ba": 0.6812,
+          "perm_p": 0.0
+        },
+        "hahn_photon": {
+          "source": "hahn",
+          "radiation_type": "photon",
+          "scale_subset": "all_scales",
+          "resid_ba": 0.9019,
+          "perm_p": 0.0
+        },
+        "sig_in_heavy_ion": true,
+        "sig_in_photon": true,
+        "sig_in_both": true
+      }
+    },
+    "_note": "sig_in_both=True on the full-population run does not by itself mean the effect is radiation-quality-independent -- check the matching irradiated-only row for hahn specifically (step2's baseline-confound finding, Section 13) before treating a full-population 'both significant' result as a clean transfer between radiation types."
+  }
+}

@@ -4,9 +4,10 @@ message: >-
   If you use the bundled demo dataset (data/weidner_sample/), please
   also cite the Weidner et al. (2023) reference below, and see
   data/README.md for further provenance notes.
-title: "tml-smlm: multi-scale topological machine learning for single-molecule localization microscopy"
+title: "tml-smlm: multiscale topological machine learning for single-molecule localization microscopy"
 type: software
-version: 0.2.1
+version: 0.3.0
+date-released: 2026-12-02
 license: GPL-3.0-or-later
 repository-code: "https://github.com/renatoiiibolo/tml-smlm"
 authors:
@@ -28,7 +29,7 @@ authors:
     affiliation: "Kirchhoff-Institute for Physics, Heidelberg University, Im Neuenheimer Feld 227, 69120 Heidelberg, Germany"
 preferred-citation:
   type: unpublished
-  title: "Multi-scale topological machine learning disentangles chromatin damage nano-architecture in irradiated cells"
+  title: "Multiscale topological machine learning disentangles chromatin damage nano-architecture in irradiated cells"
   authors:
     - given-names: "Renato III Fernan"
       family-names: Bolo
@@ -41,11 +42,9 @@ preferred-citation:
     - given-names: Michael
       family-names: Hausmann
   notes: >-
-    Manuscript under review at Physical Biology (IOP Publishing) as of
-    September 2026; not yet published.
+    Manuscript under review as of December 2026; not yet published.
     This entry has no volume, page, or DOI information because none
-    exists yet — update it once the manuscript is accepted and formally
-    published.
+    exists yet. Update it once the manuscript is published.
 references:
   - type: article
     title: "Advanced image-free analysis of the nano-organization of chromatin and other biomolecules by single molecule localization microscopy (SMLM)"

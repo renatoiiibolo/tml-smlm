@@ -1,0 +1,654 @@
+{
+  "kuentzelmann": {
+    "53BP1": {
+      "source": "kuentzelmann",
+      "marker": "53BP1",
+      "n_meaningful": 21,
+      "n_flagged": 4,
+      "n_closed_by_quadratic": 2,
+      "n_still_open_after_quadratic": 2,
+      "per_feature": {
+        "scaleB_h0_betti_var": {
+          "covariate": "n_clusters",
+          "n": 217,
+          "raw_spearman_vs_covariate": 0.9858,
+          "linear_residual_spearman_vs_covariate": -0.7468,
+          "linear_residual_p": 5.947061349936583e-40,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.1695,
+          "quadratic_residual_p": 0.012393058694772176,
+          "closed_by_quadratic_term": true
+        },
+        "scaleB_h1_betti_mean": {
+          "covariate": "n_clusters",
+          "n": 217,
+          "raw_spearman_vs_covariate": 0.5888,
+          "linear_residual_spearman_vs_covariate": -0.5197,
+          "linear_residual_p": 2.0615631410661338e-16,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.4807,
+          "quadratic_residual_p": 6.051537835343534e-14,
+          "closed_by_quadratic_term": false
+        },
+        "scaleB_h1_betti_var": {
+          "covariate": "n_clusters",
+          "n": 217,
+          "raw_spearman_vs_covariate": 0.5896,
+          "linear_residual_spearman_vs_covariate": -0.6075,
+          "linear_residual_p": 2.817280156561508e-23,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.4982,
+          "quadratic_residual_p": 5.139423569043893e-15,
+          "closed_by_quadratic_term": false
+        },
+        "scaleC_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.0997,
+          "linear_residual_spearman_vs_covariate": 0.0982,
+          "linear_residual_p": 0.07661146466836452,
+          "flagged": false
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.0929,
+          "linear_residual_spearman_vs_covariate": 0.01,
+          "linear_residual_p": 0.8576242538506892,
+          "flagged": false
+        },
+        "scaleC_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.7895,
+          "linear_residual_spearman_vs_covariate": -0.2482,
+          "linear_residual_p": 5.726685545950192e-06,
+          "flagged": false
+        },
+        "scaleC_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.5867,
+          "linear_residual_spearman_vs_covariate": -0.0548,
+          "linear_residual_p": 0.32400645887519974,
+          "flagged": false
+        },
+        "scaleC_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.6963,
+          "linear_residual_spearman_vs_covariate": -0.0978,
+          "linear_residual_p": 0.07784783998703007,
+          "flagged": false
+        },
+        "scaleC_h1_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.0741,
+          "linear_residual_spearman_vs_covariate": 0.0057,
+          "linear_residual_p": 0.9180937839921351,
+          "flagged": false
+        },
+        "scaleC_h1_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.7794,
+          "linear_residual_spearman_vs_covariate": -0.1568,
+          "linear_residual_p": 0.004544691183042257,
+          "flagged": false
+        },
+        "scaleC_h1_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.6308,
+          "linear_residual_spearman_vs_covariate": 0.0774,
+          "linear_residual_p": 0.16324507444600703,
+          "flagged": false
+        },
+        "scaleC_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.6693,
+          "linear_residual_spearman_vs_covariate": 0.1465,
+          "linear_residual_p": 0.00805130865188295,
+          "flagged": false
+        },
+        "noise_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.3589,
+          "linear_residual_spearman_vs_covariate": 0.1717,
+          "linear_residual_p": 0.0018625943920889646,
+          "flagged": false
+        },
+        "noise_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.3484,
+          "linear_residual_spearman_vs_covariate": 0.0153,
+          "linear_residual_p": 0.7833737067266061,
+          "flagged": false
+        },
+        "noise_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8985,
+          "linear_residual_spearman_vs_covariate": 0.0462,
+          "linear_residual_p": 0.40530846046602054,
+          "flagged": false
+        },
+        "noise_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8429,
+          "linear_residual_spearman_vs_covariate": 0.2384,
+          "linear_residual_p": 1.3559017597520768e-05,
+          "flagged": false
+        },
+        "noise_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8865,
+          "linear_residual_spearman_vs_covariate": 0.3225,
+          "linear_residual_p": 2.5061314549118365e-09,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.0383,
+          "quadratic_residual_p": 0.49059535572200397,
+          "closed_by_quadratic_term": true
+        },
+        "noise_h1_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.1183,
+          "linear_residual_spearman_vs_covariate": 0.0393,
+          "linear_residual_p": 0.47928367508689157,
+          "flagged": false
+        },
+        "noise_h1_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8557,
+          "linear_residual_spearman_vs_covariate": 0.0347,
+          "linear_residual_p": 0.532482358991529,
+          "flagged": false
+        },
+        "noise_h1_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.804,
+          "linear_residual_spearman_vs_covariate": 0.1932,
+          "linear_residual_p": 0.00045134686524426977,
+          "flagged": false
+        },
+        "noise_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8524,
+          "linear_residual_spearman_vs_covariate": 0.173,
+          "linear_residual_p": 0.0017123585798040515,
+          "flagged": false
+        }
+      },
+      "_interpretation": "linear_residual_spearman_vs_covariate near zero confirms the existing linear removal already works -- no nonlinear structure to find. A flagged, nonzero value means monotonic structure the linear term missed; closed_by_quadratic_term=true means one interpretable quadratic term (still closed-form OLS, not a blackbox model) resolves it. still_open after the quadratic term would mean the remaining structure isn't well described by a low-order polynomial at all."
+    },
+    "yH2AX": {
+      "source": "kuentzelmann",
+      "marker": "yH2AX",
+      "n_meaningful": 19,
+      "n_flagged": 5,
+      "n_closed_by_quadratic": 5,
+      "n_still_open_after_quadratic": 0,
+      "per_feature": {
+        "scaleA_h0_betti_mean_mean": {
+          "covariate": "n_clusters",
+          "n": 196,
+          "raw_spearman_vs_covariate": 0.5562,
+          "linear_residual_spearman_vs_covariate": 0.1803,
+          "linear_residual_p": 0.011421870963891472,
+          "flagged": false
+        },
+        "scaleA_h0_betti_var_mean": {
+          "covariate": "n_clusters",
+          "n": 196,
+          "raw_spearman_vs_covariate": 0.6333,
+          "linear_residual_spearman_vs_covariate": -0.1233,
+          "linear_residual_p": 0.08517777861088585,
+          "flagged": false
+        },
+        "scaleB_h0_betti_var": {
+          "covariate": "n_clusters",
+          "n": 196,
+          "raw_spearman_vs_covariate": 0.9924,
+          "linear_residual_spearman_vs_covariate": -0.844,
+          "linear_residual_p": 2.1684497092514116e-54,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.0618,
+          "quadratic_residual_p": 0.38984225391677996,
+          "closed_by_quadratic_term": true
+        },
+        "scaleC_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.2995,
+          "linear_residual_spearman_vs_covariate": -0.0305,
+          "linear_residual_p": 0.583741917516899,
+          "flagged": false
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.2951,
+          "linear_residual_spearman_vs_covariate": -0.0765,
+          "linear_residual_p": 0.16808572128557642,
+          "flagged": false
+        },
+        "scaleC_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8889,
+          "linear_residual_spearman_vs_covariate": 0.248,
+          "linear_residual_p": 5.87847643135517e-06,
+          "flagged": false
+        },
+        "scaleC_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8124,
+          "linear_residual_spearman_vs_covariate": 0.3147,
+          "linear_residual_p": 6.328032471029859e-09,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.1119,
+          "quadratic_residual_p": 0.0435469715770682,
+          "closed_by_quadratic_term": true
+        },
+        "scaleC_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.887,
+          "linear_residual_spearman_vs_covariate": 0.3325,
+          "linear_residual_p": 7.465775335881288e-10,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.2186,
+          "quadratic_residual_p": 6.893155896009251e-05,
+          "closed_by_quadratic_term": true
+        },
+        "scaleC_h1_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.1675,
+          "linear_residual_spearman_vs_covariate": -0.019,
+          "linear_residual_p": 0.7323554130313845,
+          "flagged": false
+        },
+        "scaleC_h1_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.4629,
+          "linear_residual_spearman_vs_covariate": -0.1316,
+          "linear_residual_p": 0.017400470692706962,
+          "flagged": false
+        },
+        "scaleC_h1_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.7898,
+          "linear_residual_spearman_vs_covariate": 0.2965,
+          "linear_residual_p": 4.877356162909215e-08,
+          "flagged": false
+        },
+        "scaleC_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.8227,
+          "linear_residual_spearman_vs_covariate": 0.2144,
+          "linear_residual_p": 9.572514784866802e-05,
+          "flagged": false
+        },
+        "noise_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.4652,
+          "linear_residual_spearman_vs_covariate": -0.0748,
+          "linear_residual_p": 0.17770210433559866,
+          "flagged": false
+        },
+        "noise_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.4627,
+          "linear_residual_spearman_vs_covariate": -0.1349,
+          "linear_residual_p": 0.014768818768272874,
+          "flagged": false
+        },
+        "noise_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.977,
+          "linear_residual_spearman_vs_covariate": 0.6157,
+          "linear_residual_p": 2.113273012455552e-35,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.2381,
+          "quadratic_residual_p": 1.3975730752055163e-05,
+          "closed_by_quadratic_term": true
+        },
+        "noise_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.988,
+          "linear_residual_spearman_vs_covariate": 0.5924,
+          "linear_residual_p": 2.869160108005816e-32,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.0222,
+          "quadratic_residual_p": 0.6900341864621693,
+          "closed_by_quadratic_term": true
+        },
+        "noise_h1_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.334,
+          "linear_residual_spearman_vs_covariate": -0.0239,
+          "linear_residual_p": 0.6675372633237753,
+          "flagged": false
+        },
+        "noise_h1_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": -0.6534,
+          "linear_residual_spearman_vs_covariate": -0.1882,
+          "linear_residual_p": 0.0006373762921352431,
+          "flagged": false
+        },
+        "noise_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 326,
+          "raw_spearman_vs_covariate": 0.9144,
+          "linear_residual_spearman_vs_covariate": -0.0084,
+          "linear_residual_p": 0.879347338791545,
+          "flagged": false
+        }
+      },
+      "_interpretation": "linear_residual_spearman_vs_covariate near zero confirms the existing linear removal already works -- no nonlinear structure to find. A flagged, nonzero value means monotonic structure the linear term missed; closed_by_quadratic_term=true means one interpretable quadratic term (still closed-form OLS, not a blackbox model) resolves it. still_open after the quadratic term would mean the remaining structure isn't well described by a low-order polynomial at all."
+    }
+  },
+  "hahn": {
+    "Mre11": {
+      "source": "hahn",
+      "marker": "Mre11",
+      "n_meaningful": 14,
+      "n_flagged": 1,
+      "n_closed_by_quadratic": 1,
+      "n_still_open_after_quadratic": 0,
+      "per_feature": {
+        "scaleC_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.2207,
+          "linear_residual_spearman_vs_covariate": 0.1514,
+          "linear_residual_p": 0.0003664117312157032,
+          "flagged": false
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.2213,
+          "linear_residual_spearman_vs_covariate": 0.0323,
+          "linear_residual_p": 0.4501138333849175,
+          "flagged": false
+        },
+        "scaleC_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.8825,
+          "linear_residual_spearman_vs_covariate": 0.0448,
+          "linear_residual_p": 0.2945682480565021,
+          "flagged": false
+        },
+        "scaleC_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.7575,
+          "linear_residual_spearman_vs_covariate": -0.0115,
+          "linear_residual_p": 0.787483357682244,
+          "flagged": false
+        },
+        "scaleC_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.8343,
+          "linear_residual_spearman_vs_covariate": -0.0709,
+          "linear_residual_p": 0.09673691724050561,
+          "flagged": false
+        },
+        "scaleC_h1_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.1542,
+          "linear_residual_spearman_vs_covariate": -0.0192,
+          "linear_residual_p": 0.6536395571496588,
+          "flagged": false
+        },
+        "scaleC_h1_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.8542,
+          "linear_residual_spearman_vs_covariate": 0.1495,
+          "linear_residual_p": 0.0004331301935456576,
+          "flagged": false
+        },
+        "scaleC_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.819,
+          "linear_residual_spearman_vs_covariate": 0.282,
+          "linear_residual_p": 1.6262374519909537e-11,
+          "flagged": false
+        },
+        "noise_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.4236,
+          "linear_residual_spearman_vs_covariate": 0.1334,
+          "linear_residual_p": 0.0017143573724873336,
+          "flagged": false
+        },
+        "noise_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.4249,
+          "linear_residual_spearman_vs_covariate": -0.0185,
+          "linear_residual_p": 0.6647568739874379,
+          "flagged": false
+        },
+        "noise_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.9235,
+          "linear_residual_spearman_vs_covariate": 0.1969,
+          "linear_residual_p": 3.2890206742721682e-06,
+          "flagged": false
+        },
+        "noise_h1_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.4141,
+          "linear_residual_spearman_vs_covariate": -0.0652,
+          "linear_residual_p": 0.12684273002041305,
+          "flagged": false
+        },
+        "noise_h1_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.8978,
+          "linear_residual_spearman_vs_covariate": 0.2599,
+          "linear_residual_p": 6.1338865634671e-10,
+          "flagged": false
+        },
+        "noise_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.8944,
+          "linear_residual_spearman_vs_covariate": 0.3846,
+          "linear_residual_p": 7.76569107755792e-21,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": 0.118,
+          "quadratic_residual_p": 0.005613313854653174,
+          "closed_by_quadratic_term": true
+        }
+      },
+      "_interpretation": "linear_residual_spearman_vs_covariate near zero confirms the existing linear removal already works -- no nonlinear structure to find. A flagged, nonzero value means monotonic structure the linear term missed; closed_by_quadratic_term=true means one interpretable quadratic term (still closed-form OLS, not a blackbox model) resolves it. still_open after the quadratic term would mean the remaining structure isn't well described by a low-order polynomial at all."
+    },
+    "yH2AX": {
+      "source": "hahn",
+      "marker": "yH2AX",
+      "n_meaningful": 17,
+      "n_flagged": 2,
+      "n_closed_by_quadratic": 0,
+      "n_still_open_after_quadratic": 2,
+      "per_feature": {
+        "scaleA_h0_landscape_integral_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.3748,
+          "linear_residual_spearman_vs_covariate": 0.1299,
+          "linear_residual_p": 0.005667991152101822,
+          "flagged": false
+        },
+        "scaleA_h0_betti_mean_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.4281,
+          "linear_residual_spearman_vs_covariate": 0.1266,
+          "linear_residual_p": 0.007041452105569306,
+          "flagged": false
+        },
+        "scaleA_h0_betti_var_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.5085,
+          "linear_residual_spearman_vs_covariate": -0.0318,
+          "linear_residual_p": 0.4994442381847066,
+          "flagged": false
+        },
+        "scaleA_h1_landscape_integral_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.3319,
+          "linear_residual_spearman_vs_covariate": 0.1027,
+          "linear_residual_p": 0.028984151495494315,
+          "flagged": false
+        },
+        "scaleA_h1_landscape_peak_t_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.1336,
+          "linear_residual_spearman_vs_covariate": 0.0052,
+          "linear_residual_p": 0.9125318706721415,
+          "flagged": false
+        },
+        "scaleA_h1_betti_mean_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.4206,
+          "linear_residual_spearman_vs_covariate": 0.1102,
+          "linear_residual_p": 0.019147600791961775,
+          "flagged": false
+        },
+        "scaleA_h1_betti_var_mean": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.5118,
+          "linear_residual_spearman_vs_covariate": -0.1033,
+          "linear_residual_p": 0.02812260473023753,
+          "flagged": false
+        },
+        "scaleB_h0_betti_var": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.9962,
+          "linear_residual_spearman_vs_covariate": -0.8378,
+          "linear_residual_p": 2.5327915009497456e-120,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.4016,
+          "quadratic_residual_p": 5.987265504794585e-19,
+          "closed_by_quadratic_term": false
+        },
+        "scaleB_h1_betti_var": {
+          "covariate": "n_clusters",
+          "n": 452,
+          "raw_spearman_vs_covariate": 0.8688,
+          "linear_residual_spearman_vs_covariate": -0.7412,
+          "linear_residual_p": 6.6572272958114525e-80,
+          "flagged": true,
+          "quadratic_residual_spearman_vs_covariate": -0.3825,
+          "quadratic_residual_p": 3.3893192758522685e-17,
+          "closed_by_quadratic_term": false
+        },
+        "scaleC_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.1324,
+          "linear_residual_spearman_vs_covariate": 0.1842,
+          "linear_residual_p": 1.3732780961962562e-05,
+          "flagged": false
+        },
+        "scaleC_h0_landscape_peak_t": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.1281,
+          "linear_residual_spearman_vs_covariate": 0.1024,
+          "linear_residual_p": 0.016288576884447757,
+          "flagged": false
+        },
+        "scaleC_h0_betti_mean": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.2895,
+          "linear_residual_spearman_vs_covariate": -0.0441,
+          "linear_residual_p": 0.30159191835117705,
+          "flagged": false
+        },
+        "scaleC_h0_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.3994,
+          "linear_residual_spearman_vs_covariate": -0.0721,
+          "linear_residual_p": 0.0912685769764912,
+          "flagged": false
+        },
+        "scaleC_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.3398,
+          "linear_residual_spearman_vs_covariate": 0.1578,
+          "linear_residual_p": 0.00020191627886882344,
+          "flagged": false
+        },
+        "noise_h0_landscape_integral": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": -0.2212,
+          "linear_residual_spearman_vs_covariate": 0.2125,
+          "linear_residual_p": 4.885963580743823e-07,
+          "flagged": false
+        },
+        "noise_h0_persistent_entropy": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.7174,
+          "linear_residual_spearman_vs_covariate": 0.1039,
+          "linear_residual_p": 0.014780675957776167,
+          "flagged": false
+        },
+        "noise_h1_betti_var": {
+          "covariate": "n_localisations",
+          "n": 550,
+          "raw_spearman_vs_covariate": 0.6132,
+          "linear_residual_spearman_vs_covariate": 0.2915,
+          "linear_residual_p": 3.0975024635658116e-12,
+          "flagged": false
+        }
+      },
+      "_interpretation": "linear_residual_spearman_vs_covariate near zero confirms the existing linear removal already works -- no nonlinear structure to find. A flagged, nonzero value means monotonic structure the linear term missed; closed_by_quadratic_term=true means one interpretable quadratic term (still closed-form OLS, not a blackbox model) resolves it. still_open after the quadratic term would mean the remaining structure isn't well described by a low-order polynomial at all."
+    }
+  }
+}

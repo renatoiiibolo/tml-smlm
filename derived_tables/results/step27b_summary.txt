@@ -1,0 +1,63 @@
+step27b_stratified_permutation: summary
+==============================================================================
+
+Stratified = labels permuted within five bins of m = min(n_localisations, 2000), raw matrix, 1000 permutations;
+called only where the free share is at least 0.5; Holm over the timepoints of a stratum (section B).
+
+Section B (each timepoint against the unirradiated nuclei): Holm survivors
+  hahn/HGF/Mre11: free share 1.00 to 1.00, identified at 7 of 7 timepoints
+      declared []; capped []; unadjusted []; stratified []
+      stratified called []; not identified []; robust []; declared only []; stratified only []
+  hahn/HGF/yH2AX: free share 0.00 to 1.00, identified at 6 of 7 timepoints
+      declared ['0.16h']; capped ['1h']; unadjusted ['0.16h', '0.5h', '1h', '2h', '48h']; stratified ['0.5h', '1h', '2h', '48h']
+      stratified called ['0.5h', '1h', '2h', '48h']; not identified []; robust []; declared only ['0.16h']; stratified only ['0.5h', '1h', '2h', '48h']
+  hahn/MCF7/Mre11: free share 0.88 to 1.00, identified at 7 of 7 timepoints
+      declared []; capped []; unadjusted ['1h']; stratified ['1h']
+      stratified called ['1h']; not identified []; robust []; declared only []; stratified only ['1h']
+  hahn/MCF7/yH2AX: free share 0.94 to 1.00, identified at 7 of 7 timepoints
+      declared []; capped []; unadjusted ['24h', '2h', '48h']; stratified ['24h', '2h', '48h']
+      stratified called ['24h', '2h', '48h']; not identified []; robust []; declared only []; stratified only ['24h', '2h', '48h']
+  kuentzelmann/NHDF/53BP1: free share 0.90 to 1.00, identified at 6 of 6 timepoints
+      declared []; capped []; unadjusted ['0.08h', '0.5h', '1h', '8h']; stratified ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      stratified called ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; not identified []; robust []; declared only []; stratified only ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/NHDF/yH2AX: free share 0.80 to 1.00, identified at 6 of 6 timepoints
+      declared []; capped []; unadjusted []; stratified []
+      stratified called []; not identified []; robust []; declared only []; stratified only []
+  kuentzelmann/U87/53BP1: free share 0.00 to 0.39, identified at 0 of 6 timepoints
+      declared ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; capped ['4h']; unadjusted ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; stratified []
+      stratified called []; not identified []; robust []; declared only ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; stratified only []
+  kuentzelmann/U87/yH2AX: free share 0.29 to 0.59, identified at 3 of 6 timepoints
+      declared ['4h']; capped []; unadjusted ['1h', '24h', '8h']; stratified []
+      stratified called []; not identified []; robust []; declared only ['4h']; stratified only []
+
+Section A (two cell lines): p-values; timepoints with p < 0.05 and T1
+  hahn/Mre11 pooled: declared 0.000999000999000999, capped 0.11588411588411589, unadjusted 0.002997, stratified 0.001998, free share 1.0 (called), median m 2000 and 2000
+  hahn/Mre11 0.16h: declared 0.32967032967032966, capped 0.8151848151848152, unadjusted 0.02398, stratified 0.005994, free share 0.95 (called), median m 2000 and 2000
+  hahn/Mre11 0.5h: declared 0.015984015984015984, capped 0.2727272727272727, unadjusted 0.1598, stratified 0.1469, free share 1.0 (called), median m 2000 and 2000
+  hahn/Mre11 1h: declared 0.002997002997002997, capped 0.06993006993006994, unadjusted 0.000999, stratified 0.001998, free share 0.975 (called), median m 2000 and 2000
+  hahn/Mre11 24h: declared 0.02097902097902098, capped 0.007992007992007992, unadjusted 0.002997, stratified 0.002997, free share 1.0 (called), median m 2000 and 2000
+  hahn/Mre11 2h: declared 0.027972027972027972, capped 0.055944055944055944, unadjusted 0.01099, stratified 0.004995, free share 0.95 (called), median m 2000 and 2000
+  hahn/Mre11 3h: declared 0.3626373626373626, capped 0.03596403596403597, unadjusted 0.01798, stratified 0.02198, free share 0.951 (called), median m 2000 and 2000
+  hahn/Mre11 48h: declared 0.2097902097902098, capped 0.6293706293706294, unadjusted 0.01099, stratified 0.01898, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX pooled: declared 0.11588411588411589, capped 0.5604395604395604, unadjusted 0.000999, stratified 0.000999, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX 0.16h: declared 0.012987012987012988, capped 0.5054945054945055, unadjusted 0.003996, stratified 1, free share 0.0 (not identified), median m 410 and 2000
+  hahn/yH2AX 0.5h: declared 0.000999000999000999, capped 0.2707292707292707, unadjusted 0.000999, stratified 0.000999, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX 1h: declared 0.000999000999000999, capped 0.000999000999000999, unadjusted 0.000999, stratified 0.000999, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX 24h: declared 0.6953046953046953, capped 0.6273726273726273, unadjusted 0.001998, stratified 0.000999, free share 0.95 (called), median m 2000 and 2000
+  hahn/yH2AX 2h: declared 0.999000999000999, capped 0.35764235764235763, unadjusted 0.6054, stratified 0.6094, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX 3h: declared 0.2997002997002997, capped 0.014985014985014986, unadjusted 0.003996, stratified 0.000999, free share 1.0 (called), median m 2000 and 2000
+  hahn/yH2AX 48h: declared 1.0, capped 1.0, unadjusted 0.01299, stratified 0.00999, free share 0.95 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 pooled: declared 0.8461538461538461, capped 0.996003996003996, unadjusted 0.1119, stratified 0.09491, free share 1.0 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 0.08h: declared 0.4975024975024975, capped 0.8931068931068931, unadjusted 0.000999, stratified 0.000999, free share 1.0 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 0.5h: declared 0.08691308691308691, capped 0.5554445554445554, unadjusted 0.1039, stratified 0.09291, free share 1.0 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 1h: declared 0.9300699300699301, capped 0.7392607392607392, unadjusted 0.1618, stratified 0.1718, free share 0.882 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 24h: declared 0.8071928071928072, capped 0.4095904095904096, unadjusted 0.3546, stratified 0.3966, free share 0.933 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 4h: declared 0.6133866133866134, capped 0.99000999000999, unadjusted 0.1309, stratified 0.2507, free share 1.0 (called), median m 2000 and 2000
+  kuentzelmann/53BP1 8h: declared 0.26873126873126874, capped 0.6563436563436563, unadjusted 0.05794, stratified 0.06593, free share 0.94 (called), median m 2000 and 2000
+  kuentzelmann/yH2AX pooled: declared 0.13586413586413587, capped 0.8231768231768232, unadjusted 0.7722, stratified 0.8701, free share 1.0 (called), median m 2000 and 2000
+  kuentzelmann/yH2AX 0.08h: declared 0.6753246753246753, capped 0.8801198801198801, unadjusted 0.1049, stratified 0.1718, free share 0.98 (called), median m 2000 and 1526
+  kuentzelmann/yH2AX 0.5h: declared 0.5974025974025974, capped 0.945054945054945, unadjusted 0.3576, stratified 0.6154, free share 0.894 (called), median m 2000 and 1942
+  kuentzelmann/yH2AX 1h: declared 0.9020979020979021, capped 0.44455544455544455, unadjusted 0.004995, stratified 0.02697, free share 0.824 (called), median m 2000 and 2000
+  kuentzelmann/yH2AX 24h: declared 0.7292707292707292, capped 0.5824175824175825, unadjusted 0.4316, stratified 0.5105, free share 0.8 (called), median m 2000 and 1412
+  kuentzelmann/yH2AX 4h: declared 0.7042957042957043, capped 0.6543456543456544, unadjusted 0.7782, stratified 0.7832, free share 0.976 (called), median m 2000 and 2000
+  kuentzelmann/yH2AX 8h: declared 0.36563436563436563, capped 0.7422577422577422, unadjusted 0.07592, stratified 0.4535, free share 0.92 (called), median m 1947 and 2000

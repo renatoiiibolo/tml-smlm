@@ -1,0 +1,114 @@
+{
+  "rule": "raw near negative type if max share <= 0.01; squared and residual not negative type if median share > 0.01",
+  "summary": {
+    "raw": {
+      "n_matrices": 12,
+      "min": 5.07151109945126e-19,
+      "median": 0.001256456203643275,
+      "max": 0.0035381463084617464
+    },
+    "squared": {
+      "n_matrices": 12,
+      "min": 0.029570019354820815,
+      "median": 0.05015592848330401,
+      "max": 0.07437303301041646
+    },
+    "residual": {
+      "n_matrices": 4,
+      "min": 0.4999999999999999,
+      "median": 0.5000000000000002,
+      "max": 0.5000000000000002
+    }
+  },
+  "verdict": {
+    "raw": "near negative type",
+    "squared": "not negative type",
+    "residual": "not negative type"
+  },
+  "matrices": [
+    {
+      "matrix": "A_hahn_Mre11",
+      "n": 284,
+      "raw": 0.002631796539151339,
+      "squared": 0.054037965579500004,
+      "residual": 0.5000000000000002
+    },
+    {
+      "matrix": "A_hahn_yH2AX",
+      "n": 284,
+      "raw": 0.0010344707385446152,
+      "squared": 0.04352273224260092,
+      "residual": 0.5000000000000002
+    },
+    {
+      "matrix": "A_kuentzelmann_53BP1",
+      "n": 284,
+      "raw": 0.0018249677378637246,
+      "squared": 0.05602491536231123,
+      "residual": 0.4999999999999999
+    },
+    {
+      "matrix": "A_kuentzelmann_yH2AX",
+      "n": 284,
+      "raw": 0.0032822078888413188,
+      "squared": 0.07437303301041646,
+      "residual": 0.5000000000000001
+    },
+    {
+      "matrix": "B_hahn_HGF_Mre11",
+      "n": 263,
+      "raw": 0.0025146894888770327,
+      "squared": 0.05198061923374561,
+      "residual": null
+    },
+    {
+      "matrix": "B_hahn_HGF_yH2AX",
+      "n": 263,
+      "raw": 0.00023469234187937517,
+      "squared": 0.03384021798025057,
+      "residual": null
+    },
+    {
+      "matrix": "B_hahn_MCF7_Mre11",
+      "n": 287,
+      "raw": 0.0035381463084617464,
+      "squared": 0.06647683124073687,
+      "residual": null
+    },
+    {
+      "matrix": "B_hahn_MCF7_yH2AX",
+      "n": 287,
+      "raw": 0.0014170390000200377,
+      "squared": 0.048773895537968535,
+      "residual": null
+    },
+    {
+      "matrix": "B_kuentzelmann_NHDF_53BP1",
+      "n": 165,
+      "raw": 4.9211940646196785e-05,
+      "squared": 0.03725059617637989,
+      "residual": null
+    },
+    {
+      "matrix": "B_kuentzelmann_NHDF_yH2AX",
+      "n": 165,
+      "raw": 0.00013732026752821043,
+      "squared": 0.04368507551806117,
+      "residual": null
+    },
+    {
+      "matrix": "B_kuentzelmann_U87_53BP1",
+      "n": 161,
+      "raw": 5.07151109945126e-19,
+      "squared": 0.029570019354820815,
+      "residual": null
+    },
+    {
+      "matrix": "B_kuentzelmann_U87_yH2AX",
+      "n": 161,
+      "raw": 0.0010958734072665122,
+      "squared": 0.051537961428639485,
+      "residual": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+step32_line_separation_trajectories: separation of the two lines at each timepoint, interval with the count removal refit
+====================================================================================================
+
+Energy statistic in W2 units between the nuclei of the two lines at a timepoint, on the cached matrix of the published draw; 95% percentile bootstrap over
+nuclei, every group resampled and the removal refit; pair = removal fitted on the two compared groups only.
+
+hahn/Mre11 (HGF against MCF7; nuclei 284)
+    0.16h  n  21/ 19  declared    324.5 [147.9, 544.99]   raw    323.7 [147.61, 546.09]   capped    332.7   pair    327.7 [144.31, 546.21]
+     0.5h  n  20/ 23  declared    173.7 [29.33, 348.84]   raw    177.5 [34.38, 354.26]   capped    177.6   pair    165.1 [9.19, 347.22]
+       1h  n  20/ 20  declared    634.0 [413.85, 902.21]   raw    635.2 [411.16, 900.37]   capped    635.2   pair    633.0 [416.07, 899.51]
+       2h  n  21/ 19  declared     88.4 [-15.11, 226.08]   raw     96.9 [-6.47, 237.49]   capped     94.9   pair     77.8 [-24.43, 211.92]
+       3h  n  20/ 21  declared    562.4 [305.33, 838.48]   raw    572.9 [313.61, 845.4]   capped    570.8   pair    549.1 [291.98, 826.07]
+      24h  n  20/ 20  declared    276.1 [84.75, 490.7]   raw    333.5 [142.39, 544.41]   capped    336.2   pair    265.3 [70.19, 464.19]
+      48h  n  20/ 20  declared    162.6 [0.25, 347.48]   raw    302.3 [102.91, 531.55]   capped    303.2   pair    173.9 [22.81, 331.64]
+
+hahn/yH2AX (HGF against MCF7; nuclei 284)
+    0.16h  n  21/ 19  declared   1727.8 [1516.13, 1963.78]   raw   1817.5 [1600.01, 2058.49]   capped    240.5   pair    879.0 [576.06, 1149.69]
+     0.5h  n  20/ 23  declared    464.5 [243.5, 710.25]   raw    476.3 [250.78, 730.47]   capped    476.3   pair    446.7 [238.14, 692.11]
+       1h  n  20/ 20  declared    914.8 [693.61, 1157.6]   raw    972.2 [735.18, 1240.64]   capped    972.2   pair    848.7 [463.85, 1083.94]
+       2h  n  21/ 19  declared    -15.7 [-128.65, 107.26]   raw     53.2 [-23.88, 153.97]   capped     53.2   pair     36.0 [-61.65, 163.0]
+       3h  n  20/ 21  declared    303.4 [19.99, 600.37]   raw    579.6 [320.3, 888.96]   capped    579.6   pair      5.4 [-316.5, 268.91]
+      24h  n  20/ 20  declared    348.8 [159.53, 563.75]   raw    475.5 [294.84, 688.74]   capped    475.2   pair    107.2 [-41.99, 263.1]
+      48h  n  20/ 20  declared    412.0 [223.03, 622.89]   raw    457.6 [254.41, 678.58]   capped    456.9   pair    344.6 [107.56, 523.2]
+
+kuentzelmann/53BP1 (NHDF against U87; nuclei 284)
+    0.08h  n  28/ 22  declared    196.2 [64.62, 344.94]   raw    230.3 [102.73, 382.83]   capped    222.9   pair    196.5 [69.3, 347.62]
+     0.5h  n  24/ 23  declared    -58.7 [-116.89, 7.13]   raw      8.8 [-36.97, 74.16]   capped      8.8   pair    -71.6 [-140.65, -4.97]
+       1h  n  25/ 26  declared    -43.2 [-127.02, 59.94]   raw     58.0 [-14.04, 164.03]   capped     53.9   pair    -69.5 [-175.4, 36.34]
+       4h  n  21/ 20  declared     76.0 [-46.95, 255.42]   raw    105.3 [-1.52, 272.38]   capped     87.4   pair     66.6 [-63.68, 246.42]
+       8h  n  24/ 26  declared    253.4 [69.57, 493.02]   raw    258.3 [68.62, 498.98]   capped    257.8   pair    253.9 [71.27, 484.44]
+      24h  n  23/ 22  declared     13.2 [-73.56, 172.72]   raw     22.9 [-60.58, 179.16]   capped     21.4   pair     12.8 [-71.92, 173.85]
+
+kuentzelmann/yH2AX (NHDF against U87; nuclei 284)
+    0.08h  n  28/ 22  declared    269.2 [127.8, 471.16]   raw    282.9 [144.08, 476.77]   capped    236.3   pair    276.1 [136.57, 472.88]
+     0.5h  n  24/ 23  declared      8.9 [-80.41, 126.97]   raw     66.4 [-28.78, 215.78]   capped     51.7   pair     -9.1 [-97.95, 100.13]
+       1h  n  25/ 26  declared    -30.7 [-120.37, 57.02]   raw     75.9 [-4.45, 183.92]   capped     60.5   pair    -38.1 [-170.63, 63.3]
+       4h  n  21/ 20  declared   -125.8 [-225.02, -15.12]   raw    -24.4 [-81.88, 71.82]   capped    -37.9   pair    -85.0 [-157.28, 12.06]
+       8h  n  24/ 26  declared    182.2 [22.79, 396.98]   raw    199.8 [29.71, 421.76]   capped    175.8   pair    155.5 [3.26, 352.41]
+      24h  n  23/ 22  declared      4.2 [-72.54, 145.11]   raw     47.6 [-46.17, 219.97]   capped     22.4   pair     -3.1 [-85.35, 126.47]
+

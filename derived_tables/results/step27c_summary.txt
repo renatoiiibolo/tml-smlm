@@ -1,0 +1,7 @@
+step27c_residual_medoid_diagnostic: rejection rate at p < 0.05 (Monte Carlo SE in brackets)
+==============================================================================
+
+scenario         studies                   A_raw_raw                 B_res_res     C_medoid_raw_read_res     D_medoid_res_read_raw
+shape_equal          100                0.83 (0.038)              0.28 (0.045)              0.83 (0.038)              0.24 (0.043)
+count_null           100                0.92 (0.027)              0.12 (0.032)              0.64 (0.048)              0.12 (0.032)
+straddle_null        100                   1.0 (0.0)               0.47 (0.05)              0.88 (0.032)              0.74 (0.044)

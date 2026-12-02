@@ -1,0 +1,36 @@
+step11_sparse_localization_temporal — summary
+======================================================================
+
+hahn/Mre11/scaleC_h0/lambda1: 7 tested, 0 skipped, 0 no-signal ([])
+  stable across signal-bearing timepoints: []
+  union across signal-bearing timepoints: [299]
+    0.16h: n=79 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6771
+    0.5h: n=83 core=[] [contested, 6/6 informative] resid_ba_mean=0.5683
+    1h: n=78 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6955
+    24h: n=80 core=[299] [stable, 6/6 informative] resid_ba_mean=0.7354
+    2h: n=75 core=[299] [stable, 6/6 informative] resid_ba_mean=0.536
+    3h: n=75 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6908
+    48h: n=80 core=[] [contested, 6/6 informative] resid_ba_mean=0.6083
+
+kuentzelmann/yH2AX/scaleC_h1/lambda1: 7 tested, 0 skipped, 1 no-signal (['4h'])
+  stable across signal-bearing timepoints: []
+  union across signal-bearing timepoints: [153, 171, 230, 274, 278, 293, 299]
+    0.08h: n=50 core=[274, 293] [stable, 6/6 informative] resid_ba_mean=0.6058
+    0.5h: n=47 core=[278] [stable, 4/6 informative] resid_ba_mean=0.5275
+    1h: n=51 core=[153] [stable, 6/6 informative] resid_ba_mean=0.6483
+    24h: n=45 core=[299] [stable, 1/6 informative] resid_ba_mean=0.5008
+    4h: n=41 core=[] [NO SIGNAL, 0/6 informative] resid_ba_mean=0.5
+    8h: n=50 core=[230] [stable, 6/6 informative] resid_ba_mean=0.6539
+    control: n=42 core=[171] [stable, 6/6 informative] resid_ba_mean=0.6758
+
+hahn/yH2AX/noise_h1/lambda2: 7 tested, 0 skipped, 0 no-signal ([])
+  stable across signal-bearing timepoints: []
+  union across signal-bearing timepoints: [182, 249, 269, 275]
+    0.16h: n=79 core=[] [contested, 6/6 informative] resid_ba_mean=0.7655
+    0.5h: n=83 core=[] [contested, 6/6 informative] resid_ba_mean=0.6454
+    1h: n=78 core=[] [contested, 6/6 informative] resid_ba_mean=0.5392
+    24h: n=80 core=[269] [stable, 6/6 informative] resid_ba_mean=0.8563
+    2h: n=75 core=[249] [stable, 6/6 informative] resid_ba_mean=0.8062
+    3h: n=75 core=[182] [stable, 6/6 informative] resid_ba_mean=0.6488
+    48h: n=80 core=[275] [stable, 6/6 informative] resid_ba_mean=0.6208
+

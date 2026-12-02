@@ -1,0 +1,1534 @@
+{
+ "tolerance": 0.0001,
+ "max_iter": 100,
+ "objective_gap": 0.05,
+ "rho_min": 0.95,
+ "coef_tol": 0.05,
+ "groups": {
+  "hahn/HGF/Mre11": {
+   "control_diagrams": 121,
+   "starts": 12,
+   "all_converged": true,
+   "iterations_min_max": [
+    11,
+    35
+   ],
+   "cardinality_min_max": [
+    36,
+    422
+   ],
+   "declared_cardinality": 274,
+   "V_declared": 1259688.5523837619,
+   "V_stored_step7": 1259688.552384,
+   "V_min": 1248534.8081693468,
+   "V_max": 2624098.9421621873,
+   "declared_gap_to_lowest": 0.008933466765551507,
+   "highest_over_lowest": 2.101742718739055,
+   "share_of_starts_below_declared": 0.25,
+   "spearman_displacement_lowest_V": 0.9954582395516419,
+   "spearman_displacement_highest_V": 0.5271377607966583,
+   "cardinality_lowest_V": 322,
+   "cardinality_highest_V": 36,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 24,
+     "cardinality": 274,
+     "iterations": 19,
+     "converged": true,
+     "V": 1259688.5523837619
+    },
+    {
+     "start": 20,
+     "cardinality": 285,
+     "iterations": 26,
+     "converged": true,
+     "V": 1275294.4114179322
+    },
+    {
+     "start": 25,
+     "cardinality": 297,
+     "iterations": 11,
+     "converged": true,
+     "V": 1266150.8367035598
+    },
+    {
+     "start": 69,
+     "cardinality": 305,
+     "iterations": 16,
+     "converged": true,
+     "V": 1254580.7449528913
+    },
+    {
+     "start": 101,
+     "cardinality": 387,
+     "iterations": 16,
+     "converged": true,
+     "V": 1262959.0006486776
+    },
+    {
+     "start": 100,
+     "cardinality": 385,
+     "iterations": 26,
+     "converged": true,
+     "V": 1252532.6976780747
+    },
+    {
+     "start": 50,
+     "cardinality": 333,
+     "iterations": 23,
+     "converged": true,
+     "V": 1268502.5237553068
+    },
+    {
+     "start": 13,
+     "cardinality": 322,
+     "iterations": 16,
+     "converged": true,
+     "V": 1248534.8081693468
+    },
+    {
+     "start": 39,
+     "cardinality": 259,
+     "iterations": 20,
+     "converged": true,
+     "V": 1271067.6515786806
+    },
+    {
+     "start": 52,
+     "cardinality": 146,
+     "iterations": 35,
+     "converged": true,
+     "V": 1416896.919161203
+    },
+    {
+     "start": 90,
+     "cardinality": 422,
+     "iterations": 13,
+     "converged": true,
+     "V": 1278396.3952029366
+    },
+    {
+     "start": 64,
+     "cardinality": 36,
+     "iterations": 34,
+     "converged": true,
+     "V": 2624098.9421621873
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.014109361163941,
+   "cardinality_at_quantile_0.5": 297,
+   "V_over_lowest_at_quantile_0.75": 1.0214328051356625,
+   "cardinality_at_quantile_0.75": 285
+  },
+  "hahn/HGF/yH2AX": {
+   "control_diagrams": 121,
+   "starts": 12,
+   "all_converged": true,
+   "iterations_min_max": [
+    9,
+    46
+   ],
+   "cardinality_min_max": [
+    242,
+    376
+   ],
+   "declared_cardinality": 267,
+   "V_declared": 889096.0294580506,
+   "V_stored_step7": 889096.0294579999,
+   "V_min": 872540.940597909,
+   "V_max": 912974.5907126496,
+   "declared_gap_to_lowest": 0.01897342358376582,
+   "highest_over_lowest": 1.04634011796287,
+   "share_of_starts_below_declared": 0.5833333333333334,
+   "spearman_displacement_lowest_V": 0.9972881369349019,
+   "spearman_displacement_highest_V": 0.9983660216949044,
+   "cardinality_lowest_V": 298,
+   "cardinality_highest_V": 242,
+   "R1": true,
+   "R2": true,
+   "starts_detail": [
+    {
+     "start": 79,
+     "cardinality": 267,
+     "iterations": 9,
+     "converged": true,
+     "V": 889096.0294580506
+    },
+    {
+     "start": 23,
+     "cardinality": 295,
+     "iterations": 27,
+     "converged": true,
+     "V": 884074.8386891424
+    },
+    {
+     "start": 28,
+     "cardinality": 313,
+     "iterations": 27,
+     "converged": true,
+     "V": 887699.1722044385
+    },
+    {
+     "start": 98,
+     "cardinality": 311,
+     "iterations": 23,
+     "converged": true,
+     "V": 883760.830887874
+    },
+    {
+     "start": 108,
+     "cardinality": 264,
+     "iterations": 10,
+     "converged": true,
+     "V": 881375.3872701075
+    },
+    {
+     "start": 69,
+     "cardinality": 312,
+     "iterations": 16,
+     "converged": true,
+     "V": 879588.0027563701
+    },
+    {
+     "start": 112,
+     "cardinality": 262,
+     "iterations": 17,
+     "converged": true,
+     "V": 876714.8388316003
+    },
+    {
+     "start": 67,
+     "cardinality": 318,
+     "iterations": 33,
+     "converged": true,
+     "V": 895728.1489508677
+    },
+    {
+     "start": 47,
+     "cardinality": 376,
+     "iterations": 34,
+     "converged": true,
+     "V": 894052.7536359464
+    },
+    {
+     "start": 93,
+     "cardinality": 242,
+     "iterations": 46,
+     "converged": true,
+     "V": 912974.5907126496
+    },
+    {
+     "start": 34,
+     "cardinality": 298,
+     "iterations": 14,
+     "converged": true,
+     "V": 872540.940597909
+    },
+    {
+     "start": 11,
+     "cardinality": 295,
+     "iterations": 26,
+     "converged": true,
+     "V": 894183.2939646033
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0173725161780285,
+   "cardinality_at_quantile_0.5": 313,
+   "V_over_lowest_at_quantile_0.75": 1.0246542162517858,
+   "cardinality_at_quantile_0.75": 376
+  },
+  "hahn/MCF7/Mre11": {
+   "control_diagrams": 145,
+   "starts": 12,
+   "all_converged": true,
+   "iterations_min_max": [
+    10,
+    49
+   ],
+   "cardinality_min_max": [
+    103,
+    409
+   ],
+   "declared_cardinality": 252,
+   "V_declared": 769306.3830871857,
+   "V_stored_step7": 769306.383087,
+   "V_min": 767374.3990843222,
+   "V_max": 869403.7783744816,
+   "declared_gap_to_lowest": 0.0025176550132098275,
+   "highest_over_lowest": 1.132959060677431,
+   "share_of_starts_below_declared": 0.3333333333333333,
+   "spearman_displacement_lowest_V": 0.9949303745035453,
+   "spearman_displacement_highest_V": 0.9498768507914849,
+   "cardinality_lowest_V": 294,
+   "cardinality_highest_V": 103,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 47,
+     "cardinality": 252,
+     "iterations": 25,
+     "converged": true,
+     "V": 769306.3830871857
+    },
+    {
+     "start": 127,
+     "cardinality": 234,
+     "iterations": 10,
+     "converged": true,
+     "V": 780293.3568425963
+    },
+    {
+     "start": 14,
+     "cardinality": 257,
+     "iterations": 15,
+     "converged": true,
+     "V": 769825.7927218343
+    },
+    {
+     "start": 121,
+     "cardinality": 317,
+     "iterations": 11,
+     "converged": true,
+     "V": 768053.2889800628
+    },
+    {
+     "start": 130,
+     "cardinality": 268,
+     "iterations": 16,
+     "converged": true,
+     "V": 768017.7361367997
+    },
+    {
+     "start": 13,
+     "cardinality": 247,
+     "iterations": 22,
+     "converged": true,
+     "V": 770931.901732311
+    },
+    {
+     "start": 117,
+     "cardinality": 285,
+     "iterations": 12,
+     "converged": true,
+     "V": 768154.5743778968
+    },
+    {
+     "start": 132,
+     "cardinality": 235,
+     "iterations": 21,
+     "converged": true,
+     "V": 771374.5347595124
+    },
+    {
+     "start": 0,
+     "cardinality": 184,
+     "iterations": 49,
+     "converged": true,
+     "V": 796994.7688102362
+    },
+    {
+     "start": 38,
+     "cardinality": 409,
+     "iterations": 15,
+     "converged": true,
+     "V": 784880.0740421296
+    },
+    {
+     "start": 76,
+     "cardinality": 103,
+     "iterations": 48,
+     "converged": true,
+     "V": 869403.7783744816
+    },
+    {
+     "start": 80,
+     "cardinality": 294,
+     "iterations": 21,
+     "converged": true,
+     "V": 767374.3990843222
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0031945210062223,
+   "cardinality_at_quantile_0.5": 257,
+   "V_over_lowest_at_quantile_0.75": 1.0168352733342287,
+   "cardinality_at_quantile_0.75": 234
+  },
+  "hahn/MCF7/yH2AX": {
+   "control_diagrams": 145,
+   "starts": 12,
+   "all_converged": true,
+   "iterations_min_max": [
+    11,
+    81
+   ],
+   "cardinality_min_max": [
+    114,
+    315
+   ],
+   "declared_cardinality": 303,
+   "V_declared": 851907.2284624402,
+   "V_stored_step7": 851907.2284620001,
+   "V_min": 845394.0901128624,
+   "V_max": 1025605.1031306743,
+   "declared_gap_to_lowest": 0.007704262929858267,
+   "highest_over_lowest": 1.213168053959016,
+   "share_of_starts_below_declared": 0.16666666666666666,
+   "spearman_displacement_lowest_V": 0.9966298944957481,
+   "spearman_displacement_highest_V": 0.9060197932149152,
+   "cardinality_lowest_V": 299,
+   "cardinality_highest_V": 114,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 31,
+     "cardinality": 303,
+     "iterations": 25,
+     "converged": true,
+     "V": 851907.2284624402
+    },
+    {
+     "start": 121,
+     "cardinality": 243,
+     "iterations": 11,
+     "converged": true,
+     "V": 847916.6931578609
+    },
+    {
+     "start": 12,
+     "cardinality": 299,
+     "iterations": 14,
+     "converged": true,
+     "V": 845394.0901128624
+    },
+    {
+     "start": 100,
+     "cardinality": 279,
+     "iterations": 29,
+     "converged": true,
+     "V": 862244.1655792409
+    },
+    {
+     "start": 3,
+     "cardinality": 298,
+     "iterations": 33,
+     "converged": true,
+     "V": 861684.2445941058
+    },
+    {
+     "start": 22,
+     "cardinality": 315,
+     "iterations": 18,
+     "converged": true,
+     "V": 864115.3599129341
+    },
+    {
+     "start": 21,
+     "cardinality": 295,
+     "iterations": 54,
+     "converged": true,
+     "V": 870494.9258502543
+    },
+    {
+     "start": 141,
+     "cardinality": 195,
+     "iterations": 44,
+     "converged": true,
+     "V": 878122.4660871422
+    },
+    {
+     "start": 108,
+     "cardinality": 230,
+     "iterations": 21,
+     "converged": true,
+     "V": 869597.0237410126
+    },
+    {
+     "start": 89,
+     "cardinality": 257,
+     "iterations": 75,
+     "converged": true,
+     "V": 870561.9984220543
+    },
+    {
+     "start": 57,
+     "cardinality": 305,
+     "iterations": 81,
+     "converged": true,
+     "V": 879848.1414257591
+    },
+    {
+     "start": 63,
+     "cardinality": 114,
+     "iterations": 69,
+     "converged": true,
+     "V": 1025605.1031306743
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0221450209068441,
+   "cardinality_at_quantile_0.5": 315,
+   "V_over_lowest_at_quantile_0.75": 1.0297706224866463,
+   "cardinality_at_quantile_0.75": 257
+  },
+  "kuentzelmann/NHDF/53BP1": {
+   "control_diagrams": 20,
+   "starts": 20,
+   "all_converged": true,
+   "iterations_min_max": [
+    7,
+    46
+   ],
+   "cardinality_min_max": [
+    257,
+    423
+   ],
+   "declared_cardinality": 294,
+   "V_declared": 611763.7802396796,
+   "V_stored_step7": 611763.7802399999,
+   "V_min": 602087.0532133433,
+   "V_max": 652983.6559087192,
+   "declared_gap_to_lowest": 0.01607197327145899,
+   "highest_over_lowest": 1.084533627527349,
+   "share_of_starts_below_declared": 0.3,
+   "spearman_displacement_lowest_V": 0.9917746373520692,
+   "spearman_displacement_highest_V": 0.9956722677851094,
+   "cardinality_lowest_V": 347,
+   "cardinality_highest_V": 354,
+   "R1": true,
+   "R2": true,
+   "starts_detail": [
+    {
+     "start": 13,
+     "cardinality": 294,
+     "iterations": 15,
+     "converged": true,
+     "V": 611763.7802396796
+    },
+    {
+     "start": 0,
+     "cardinality": 383,
+     "iterations": 17,
+     "converged": true,
+     "V": 612599.4734294706
+    },
+    {
+     "start": 1,
+     "cardinality": 367,
+     "iterations": 13,
+     "converged": true,
+     "V": 607603.4966618643
+    },
+    {
+     "start": 2,
+     "cardinality": 347,
+     "iterations": 13,
+     "converged": true,
+     "V": 602087.0532133433
+    },
+    {
+     "start": 3,
+     "cardinality": 339,
+     "iterations": 28,
+     "converged": true,
+     "V": 648345.660865704
+    },
+    {
+     "start": 4,
+     "cardinality": 329,
+     "iterations": 15,
+     "converged": true,
+     "V": 610243.0527223903
+    },
+    {
+     "start": 5,
+     "cardinality": 324,
+     "iterations": 7,
+     "converged": true,
+     "V": 623788.0415521741
+    },
+    {
+     "start": 6,
+     "cardinality": 356,
+     "iterations": 13,
+     "converged": true,
+     "V": 619746.6958222074
+    },
+    {
+     "start": 7,
+     "cardinality": 398,
+     "iterations": 19,
+     "converged": true,
+     "V": 642110.6026806376
+    },
+    {
+     "start": 8,
+     "cardinality": 392,
+     "iterations": 16,
+     "converged": true,
+     "V": 638468.1598386562
+    },
+    {
+     "start": 9,
+     "cardinality": 387,
+     "iterations": 9,
+     "converged": true,
+     "V": 607003.9603982121
+    },
+    {
+     "start": 10,
+     "cardinality": 354,
+     "iterations": 22,
+     "converged": true,
+     "V": 652983.6559087192
+    },
+    {
+     "start": 11,
+     "cardinality": 375,
+     "iterations": 13,
+     "converged": true,
+     "V": 607645.6555315033
+    },
+    {
+     "start": 12,
+     "cardinality": 347,
+     "iterations": 34,
+     "converged": true,
+     "V": 639593.1109867807
+    },
+    {
+     "start": 14,
+     "cardinality": 257,
+     "iterations": 19,
+     "converged": true,
+     "V": 627797.2479762101
+    },
+    {
+     "start": 15,
+     "cardinality": 413,
+     "iterations": 8,
+     "converged": true,
+     "V": 609101.2866928539
+    },
+    {
+     "start": 16,
+     "cardinality": 303,
+     "iterations": 12,
+     "converged": true,
+     "V": 637496.514175696
+    },
+    {
+     "start": 17,
+     "cardinality": 423,
+     "iterations": 15,
+     "converged": true,
+     "V": 615430.8653571977
+    },
+    {
+     "start": 18,
+     "cardinality": 271,
+     "iterations": 46,
+     "converged": true,
+     "V": 650814.3306640061
+    },
+    {
+     "start": 19,
+     "cardinality": 273,
+     "iterations": 24,
+     "converged": true,
+     "V": 628694.3796234529
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0360429413371581,
+   "cardinality_at_quantile_0.5": 324,
+   "V_over_lowest_at_quantile_0.75": 1.0604249940787578,
+   "cardinality_at_quantile_0.75": 392
+  },
+  "kuentzelmann/NHDF/yH2AX": {
+   "control_diagrams": 20,
+   "starts": 20,
+   "all_converged": true,
+   "iterations_min_max": [
+    7,
+    22
+   ],
+   "cardinality_min_max": [
+    94,
+    244
+   ],
+   "declared_cardinality": 203,
+   "V_declared": 856302.3111322809,
+   "V_stored_step7": 856302.311132,
+   "V_min": 848521.3329138579,
+   "V_max": 1002151.3511560401,
+   "declared_gap_to_lowest": 0.009170044307198222,
+   "highest_over_lowest": 1.1810561647455702,
+   "share_of_starts_below_declared": 0.1,
+   "spearman_displacement_lowest_V": 0.9898191435364518,
+   "spearman_displacement_highest_V": 0.9150802767611469,
+   "cardinality_lowest_V": 220,
+   "cardinality_highest_V": 111,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 4,
+     "cardinality": 203,
+     "iterations": 12,
+     "converged": true,
+     "V": 856302.3111322809
+    },
+    {
+     "start": 0,
+     "cardinality": 188,
+     "iterations": 10,
+     "converged": true,
+     "V": 930018.8462773252
+    },
+    {
+     "start": 1,
+     "cardinality": 200,
+     "iterations": 12,
+     "converged": true,
+     "V": 895753.6622396053
+    },
+    {
+     "start": 2,
+     "cardinality": 202,
+     "iterations": 19,
+     "converged": true,
+     "V": 856329.9201591152
+    },
+    {
+     "start": 3,
+     "cardinality": 117,
+     "iterations": 12,
+     "converged": true,
+     "V": 900242.3408900002
+    },
+    {
+     "start": 5,
+     "cardinality": 231,
+     "iterations": 13,
+     "converged": true,
+     "V": 865953.0366960531
+    },
+    {
+     "start": 6,
+     "cardinality": 244,
+     "iterations": 10,
+     "converged": true,
+     "V": 878507.7912083941
+    },
+    {
+     "start": 7,
+     "cardinality": 230,
+     "iterations": 12,
+     "converged": true,
+     "V": 886349.4056021726
+    },
+    {
+     "start": 8,
+     "cardinality": 203,
+     "iterations": 11,
+     "converged": true,
+     "V": 861932.0289560615
+    },
+    {
+     "start": 9,
+     "cardinality": 193,
+     "iterations": 10,
+     "converged": true,
+     "V": 863477.4271822637
+    },
+    {
+     "start": 10,
+     "cardinality": 243,
+     "iterations": 19,
+     "converged": true,
+     "V": 917208.8703562232
+    },
+    {
+     "start": 11,
+     "cardinality": 187,
+     "iterations": 14,
+     "converged": true,
+     "V": 859574.5876569832
+    },
+    {
+     "start": 12,
+     "cardinality": 94,
+     "iterations": 22,
+     "converged": true,
+     "V": 890516.4400809059
+    },
+    {
+     "start": 13,
+     "cardinality": 141,
+     "iterations": 16,
+     "converged": true,
+     "V": 883336.0816502974
+    },
+    {
+     "start": 14,
+     "cardinality": 111,
+     "iterations": 16,
+     "converged": true,
+     "V": 1002151.3511560401
+    },
+    {
+     "start": 15,
+     "cardinality": 232,
+     "iterations": 15,
+     "converged": true,
+     "V": 879062.1639424495
+    },
+    {
+     "start": 16,
+     "cardinality": 94,
+     "iterations": 18,
+     "converged": true,
+     "V": 922176.4711603433
+    },
+    {
+     "start": 17,
+     "cardinality": 220,
+     "iterations": 16,
+     "converged": true,
+     "V": 848521.3329138579
+    },
+    {
+     "start": 18,
+     "cardinality": 145,
+     "iterations": 10,
+     "converged": true,
+     "V": 866496.6244146663
+    },
+    {
+     "start": 19,
+     "cardinality": 222,
+     "iterations": 7,
+     "converged": true,
+     "V": 851285.3783056
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.035339663401934,
+   "cardinality_at_quantile_0.5": 244,
+   "V_over_lowest_at_quantile_0.75": 1.0556642803116683,
+   "cardinality_at_quantile_0.75": 200
+  },
+  "kuentzelmann/U87/53BP1": {
+   "control_diagrams": 22,
+   "starts": 22,
+   "all_converged": true,
+   "iterations_min_max": [
+    3,
+    17
+   ],
+   "cardinality_min_max": [
+    1,
+    137
+   ],
+   "declared_cardinality": 22,
+   "V_declared": 1012694.6394565519,
+   "V_stored_step7": 1012694.639457,
+   "V_min": 1000356.3199389123,
+   "V_max": 1325157.5943449961,
+   "declared_gap_to_lowest": 0.012333924694345943,
+   "highest_over_lowest": 1.3246855824591763,
+   "share_of_starts_below_declared": 0.09090909090909091,
+   "spearman_displacement_lowest_V": 0.9966097308488613,
+   "spearman_displacement_highest_V": 0.9169944789510008,
+   "cardinality_lowest_V": 64,
+   "cardinality_highest_V": 1,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 14,
+     "cardinality": 22,
+     "iterations": 11,
+     "converged": true,
+     "V": 1012694.6394565519
+    },
+    {
+     "start": 0,
+     "cardinality": 57,
+     "iterations": 12,
+     "converged": true,
+     "V": 1036138.7895447464
+    },
+    {
+     "start": 1,
+     "cardinality": 5,
+     "iterations": 16,
+     "converged": true,
+     "V": 1183443.3634522506
+    },
+    {
+     "start": 2,
+     "cardinality": 63,
+     "iterations": 17,
+     "converged": true,
+     "V": 1012645.9886475495
+    },
+    {
+     "start": 3,
+     "cardinality": 126,
+     "iterations": 9,
+     "converged": true,
+     "V": 1025461.0987585373
+    },
+    {
+     "start": 4,
+     "cardinality": 16,
+     "iterations": 9,
+     "converged": true,
+     "V": 1085254.2319740744
+    },
+    {
+     "start": 5,
+     "cardinality": 11,
+     "iterations": 13,
+     "converged": true,
+     "V": 1118828.2662284076
+    },
+    {
+     "start": 6,
+     "cardinality": 67,
+     "iterations": 11,
+     "converged": true,
+     "V": 1028830.9940449845
+    },
+    {
+     "start": 7,
+     "cardinality": 117,
+     "iterations": 17,
+     "converged": true,
+     "V": 1034734.2152272944
+    },
+    {
+     "start": 8,
+     "cardinality": 76,
+     "iterations": 12,
+     "converged": true,
+     "V": 1048994.40325506
+    },
+    {
+     "start": 9,
+     "cardinality": 18,
+     "iterations": 13,
+     "converged": true,
+     "V": 1138335.673280549
+    },
+    {
+     "start": 10,
+     "cardinality": 77,
+     "iterations": 16,
+     "converged": true,
+     "V": 1088483.8028618298
+    },
+    {
+     "start": 11,
+     "cardinality": 129,
+     "iterations": 9,
+     "converged": true,
+     "V": 1081640.3216787959
+    },
+    {
+     "start": 12,
+     "cardinality": 14,
+     "iterations": 14,
+     "converged": true,
+     "V": 1078119.8015999978
+    },
+    {
+     "start": 13,
+     "cardinality": 28,
+     "iterations": 14,
+     "converged": true,
+     "V": 1018344.1362400389
+    },
+    {
+     "start": 15,
+     "cardinality": 21,
+     "iterations": 8,
+     "converged": true,
+     "V": 1067990.4336254427
+    },
+    {
+     "start": 16,
+     "cardinality": 1,
+     "iterations": 3,
+     "converged": true,
+     "V": 1325157.5943449961
+    },
+    {
+     "start": 17,
+     "cardinality": 55,
+     "iterations": 6,
+     "converged": true,
+     "V": 1052867.2694913438
+    },
+    {
+     "start": 18,
+     "cardinality": 137,
+     "iterations": 11,
+     "converged": true,
+     "V": 1057010.268340674
+    },
+    {
+     "start": 19,
+     "cardinality": 12,
+     "iterations": 10,
+     "converged": true,
+     "V": 1075161.2066690277
+    },
+    {
+     "start": 20,
+     "cardinality": 12,
+     "iterations": 11,
+     "converged": true,
+     "V": 1147084.2284744906
+    },
+    {
+     "start": 21,
+     "cardinality": 64,
+     "iterations": 6,
+     "converged": true,
+     "V": 1000356.3199389123
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0676100228873053,
+   "cardinality_at_quantile_0.5": 21,
+   "V_over_lowest_at_quantile_0.75": 1.0880960925286092,
+   "cardinality_at_quantile_0.75": 77
+  },
+  "kuentzelmann/U87/yH2AX": {
+   "control_diagrams": 22,
+   "starts": 22,
+   "all_converged": true,
+   "iterations_min_max": [
+    6,
+    20
+   ],
+   "cardinality_min_max": [
+    5,
+    210
+   ],
+   "declared_cardinality": 21,
+   "V_declared": 1091980.013441147,
+   "V_stored_step7": 1091980.013441,
+   "V_min": 1056873.9712762253,
+   "V_max": 1267650.5521387607,
+   "declared_gap_to_lowest": 0.033216867023917296,
+   "highest_over_lowest": 1.1994339784979402,
+   "share_of_starts_below_declared": 0.2727272727272727,
+   "spearman_displacement_lowest_V": 0.993616287094548,
+   "spearman_displacement_highest_V": 0.9165660225442834,
+   "cardinality_lowest_V": 51,
+   "cardinality_highest_V": 8,
+   "R1": true,
+   "R2": false,
+   "starts_detail": [
+    {
+     "start": 13,
+     "cardinality": 21,
+     "iterations": 14,
+     "converged": true,
+     "V": 1091980.013441147
+    },
+    {
+     "start": 0,
+     "cardinality": 46,
+     "iterations": 15,
+     "converged": true,
+     "V": 1107725.993033736
+    },
+    {
+     "start": 1,
+     "cardinality": 5,
+     "iterations": 11,
+     "converged": true,
+     "V": 1158802.6351134356
+    },
+    {
+     "start": 2,
+     "cardinality": 47,
+     "iterations": 9,
+     "converged": true,
+     "V": 1077787.8221009823
+    },
+    {
+     "start": 3,
+     "cardinality": 139,
+     "iterations": 12,
+     "converged": true,
+     "V": 1064017.9991253735
+    },
+    {
+     "start": 4,
+     "cardinality": 8,
+     "iterations": 7,
+     "converged": true,
+     "V": 1267650.5521387607
+    },
+    {
+     "start": 5,
+     "cardinality": 10,
+     "iterations": 11,
+     "converged": true,
+     "V": 1203144.7195800454
+    },
+    {
+     "start": 6,
+     "cardinality": 47,
+     "iterations": 10,
+     "converged": true,
+     "V": 1087441.257499019
+    },
+    {
+     "start": 7,
+     "cardinality": 94,
+     "iterations": 11,
+     "converged": true,
+     "V": 1060917.515157461
+    },
+    {
+     "start": 8,
+     "cardinality": 51,
+     "iterations": 10,
+     "converged": true,
+     "V": 1056873.9712762253
+    },
+    {
+     "start": 9,
+     "cardinality": 104,
+     "iterations": 11,
+     "converged": true,
+     "V": 1201467.8644420365
+    },
+    {
+     "start": 10,
+     "cardinality": 39,
+     "iterations": 14,
+     "converged": true,
+     "V": 1098768.4278209226
+    },
+    {
+     "start": 11,
+     "cardinality": 210,
+     "iterations": 9,
+     "converged": true,
+     "V": 1099576.1506287064
+    },
+    {
+     "start": 12,
+     "cardinality": 11,
+     "iterations": 9,
+     "converged": true,
+     "V": 1185218.8689189276
+    },
+    {
+     "start": 14,
+     "cardinality": 23,
+     "iterations": 16,
+     "converged": true,
+     "V": 1090786.574065257
+    },
+    {
+     "start": 15,
+     "cardinality": 27,
+     "iterations": 12,
+     "converged": true,
+     "V": 1105251.602545168
+    },
+    {
+     "start": 16,
+     "cardinality": 10,
+     "iterations": 13,
+     "converged": true,
+     "V": 1200023.6991688523
+    },
+    {
+     "start": 17,
+     "cardinality": 177,
+     "iterations": 11,
+     "converged": true,
+     "V": 1120238.7145025856
+    },
+    {
+     "start": 18,
+     "cardinality": 176,
+     "iterations": 6,
+     "converged": true,
+     "V": 1105879.245336929
+    },
+    {
+     "start": 19,
+     "cardinality": 22,
+     "iterations": 20,
+     "converged": true,
+     "V": 1093829.822922141
+    },
+    {
+     "start": 20,
+     "cardinality": 53,
+     "iterations": 8,
+     "converged": true,
+     "V": 1164427.1354808314
+    },
+    {
+     "start": 21,
+     "cardinality": 92,
+     "iterations": 11,
+     "converged": true,
+     "V": 1099896.454902116
+    }
+   ],
+   "V_over_lowest_at_quantile_0.5": 1.0457742669265706,
+   "cardinality_at_quantile_0.5": 27,
+   "V_over_lowest_at_quantile_0.75": 1.101765363825481,
+   "cardinality_at_quantile_0.75": 53
+  }
+ },
+ "R1_all_groups": true,
+ "R2_all_groups": false,
+ "coupling": {
+  "lowest_V": {
+   "coefficients": [
+    {
+     "archive": "hahn",
+     "line": "HGF",
+     "n": 263,
+     "rho_declared": 0.1488,
+     "rho_new": 0.1364,
+     "ci_new": [
+      0.0086,
+      0.2642
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "hahn",
+     "line": "MCF7",
+     "n": 287,
+     "rho_declared": 0.2952,
+     "rho_new": 0.2999,
+     "ci_new": [
+      0.1808,
+      0.4203
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "NHDF",
+     "n": 165,
+     "rho_declared": 0.1598,
+     "rho_new": 0.1803,
+     "ci_new": [
+      0.0142,
+      0.3644
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "U87",
+     "n": 161,
+     "rho_declared": 0.5339,
+     "rho_new": 0.5229,
+     "ci_new": [
+      0.3749,
+      0.6386
+     ],
+     "within_tol": true
+    }
+   ],
+   "differences": [
+    {
+     "archive": "hahn",
+     "difference_declared": 0.1464,
+     "difference_new": 0.1635,
+     "boot_ci_new": [
+      -0.0168,
+      0.3402
+     ],
+     "boot_ci_declared": [
+      -0.0328,
+      0.3158
+     ],
+     "same_sign": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "difference_declared": 0.3741,
+     "difference_new": 0.3426,
+     "boot_ci_new": [
+      0.1051,
+      0.538
+     ],
+     "boot_ci_declared": [
+      0.1506,
+      0.5865
+     ],
+     "same_sign": true
+    }
+   ],
+   "replicates": true
+  },
+  "highest_V": {
+   "coefficients": [
+    {
+     "archive": "hahn",
+     "line": "HGF",
+     "n": 263,
+     "rho_declared": 0.1488,
+     "rho_new": 0.099,
+     "ci_new": [
+      -0.0201,
+      0.2357
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "hahn",
+     "line": "MCF7",
+     "n": 287,
+     "rho_declared": 0.2952,
+     "rho_new": 0.3086,
+     "ci_new": [
+      0.1877,
+      0.419
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "NHDF",
+     "n": 165,
+     "rho_declared": 0.1598,
+     "rho_new": 0.2143,
+     "ci_new": [
+      0.0467,
+      0.3883
+     ],
+     "within_tol": false
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "U87",
+     "n": 161,
+     "rho_declared": 0.5339,
+     "rho_new": 0.6474,
+     "ci_new": [
+      0.5198,
+      0.7515
+     ],
+     "within_tol": false
+    }
+   ],
+   "differences": [
+    {
+     "archive": "hahn",
+     "difference_declared": 0.1464,
+     "difference_new": 0.2096,
+     "boot_ci_new": [
+      0.0215,
+      0.364
+     ],
+     "boot_ci_declared": [
+      -0.0328,
+      0.3158
+     ],
+     "same_sign": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "difference_declared": 0.3741,
+     "difference_new": 0.4331,
+     "boot_ci_new": [
+      0.2229,
+      0.6252
+     ],
+     "boot_ci_declared": [
+      0.1506,
+      0.5865
+     ],
+     "same_sign": true
+    }
+   ],
+   "replicates": false
+  },
+  "median_V": {
+   "coefficients": [
+    {
+     "archive": "hahn",
+     "line": "HGF",
+     "n": 263,
+     "rho_declared": 0.1488,
+     "rho_new": 0.1441,
+     "ci_new": [
+      0.021,
+      0.2728
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "hahn",
+     "line": "MCF7",
+     "n": 287,
+     "rho_declared": 0.2952,
+     "rho_new": 0.3013,
+     "ci_new": [
+      0.1834,
+      0.4224
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "NHDF",
+     "n": 165,
+     "rho_declared": 0.1598,
+     "rho_new": 0.2104,
+     "ci_new": [
+      0.0459,
+      0.3879
+     ],
+     "within_tol": false
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "U87",
+     "n": 161,
+     "rho_declared": 0.5339,
+     "rho_new": 0.5144,
+     "ci_new": [
+      0.3732,
+      0.6412
+     ],
+     "within_tol": true
+    }
+   ],
+   "differences": [
+    {
+     "archive": "hahn",
+     "difference_declared": 0.1464,
+     "difference_new": 0.1572,
+     "boot_ci_new": [
+      -0.0228,
+      0.3264
+     ],
+     "boot_ci_declared": [
+      -0.0328,
+      0.3158
+     ],
+     "same_sign": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "difference_declared": 0.3741,
+     "difference_new": 0.304,
+     "boot_ci_new": [
+      0.0781,
+      0.5077
+     ],
+     "boot_ci_declared": [
+      0.1506,
+      0.5865
+     ],
+     "same_sign": true
+    }
+   ],
+   "replicates": false
+  },
+  "upper_quartile_V": {
+   "coefficients": [
+    {
+     "archive": "hahn",
+     "line": "HGF",
+     "n": 263,
+     "rho_declared": 0.1488,
+     "rho_new": 0.1344,
+     "ci_new": [
+      0.0128,
+      0.269
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "hahn",
+     "line": "MCF7",
+     "n": 287,
+     "rho_declared": 0.2952,
+     "rho_new": 0.3042,
+     "ci_new": [
+      0.1849,
+      0.4236
+     ],
+     "within_tol": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "NHDF",
+     "n": 165,
+     "rho_declared": 0.1598,
+     "rho_new": 0.2238,
+     "ci_new": [
+      0.0547,
+      0.3902
+     ],
+     "within_tol": false
+    },
+    {
+     "archive": "kuentzelmann",
+     "line": "U87",
+     "n": 161,
+     "rho_declared": 0.5339,
+     "rho_new": 0.5322,
+     "ci_new": [
+      0.3905,
+      0.6515
+     ],
+     "within_tol": true
+    }
+   ],
+   "differences": [
+    {
+     "archive": "hahn",
+     "difference_declared": 0.1464,
+     "difference_new": 0.1698,
+     "boot_ci_new": [
+      -0.0152,
+      0.3378
+     ],
+     "boot_ci_declared": [
+      -0.0328,
+      0.3158
+     ],
+     "same_sign": true
+    },
+    {
+     "archive": "kuentzelmann",
+     "difference_declared": 0.3741,
+     "difference_new": 0.3084,
+     "boot_ci_new": [
+      0.09,
+      0.5139
+     ],
+     "boot_ci_declared": [
+      0.1506,
+      0.5865
+     ],
+     "same_sign": true
+    }
+   ],
+   "replicates": false
+  }
+ },
+ "R3_both_scenarios": false
+}

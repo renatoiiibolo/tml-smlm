@@ -1,0 +1,50 @@
+{
+ "hahn/Mre11/scaleC_h0/lambda1": {
+  "n_nuclei": 550,
+  "ba_selected_on_same_folds": 0.6493314262584542,
+  "ba_nested_by_outer_seed": {
+   "1": 0.6460095204479342,
+   "2": 0.6406085781492419,
+   "3": 0.6474862961919087
+  },
+  "ba_nested": 0.6447014649296948,
+  "selection_advantage": 0.004629961328759369,
+  "permuted_mean": 0.5008,
+  "permuted_sd": 0.0252,
+  "nested_margin_in_permuted_sd": 5.710375592448206,
+  "n_permutations": 1000,
+  "permutations_reaching_selected": 0.0
+ },
+ "kuentzelmann/yH2AX/scaleC_h1/lambda1": {
+  "n_nuclei": 326,
+  "ba_selected_on_same_folds": 0.5921401515151515,
+  "ba_nested_by_outer_seed": {
+   "1": 0.5613636363636363,
+   "2": 0.5570075757575758,
+   "3": 0.5669507575757576
+  },
+  "ba_nested": 0.5617739898989899,
+  "selection_advantage": 0.03036616161616168,
+  "permuted_mean": 0.4991,
+  "permuted_sd": 0.0169,
+  "nested_margin_in_permuted_sd": 3.7085201123662648,
+  "n_permutations": 1000,
+  "permutations_reaching_selected": 0.0
+ },
+ "hahn/yH2AX/noise_h1/lambda2": {
+  "n_nuclei": 550,
+  "ba_selected_on_same_folds": 0.6314957542999183,
+  "ba_nested_by_outer_seed": {
+   "1": 0.6349876681092652,
+   "2": 0.6256613080672253,
+   "3": 0.6384366683436984
+  },
+  "ba_nested": 0.6330285481733963,
+  "selection_advantage": -0.0015327938734779334,
+  "permuted_mean": 0.4985,
+  "permuted_sd": 0.0248,
+  "nested_margin_in_permuted_sd": 5.424538232798237,
+  "n_permutations": 1000,
+  "permutations_reaching_selected": 0.0
+ }
+}

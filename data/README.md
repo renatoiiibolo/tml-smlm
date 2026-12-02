@@ -1,6 +1,6 @@
 # Data
 
-This repository ships one small dataset for demonstration purposes, and cannot ship the datasets the accompanying paper's actual results are based on. This split is deliberate, not an oversight.
+This folder holds one small dataset for demonstration purposes. The repository cannot ship the localization archives that the accompanying paper's results are based on; the tables derived from them are in `../derived_tables/`. This split is deliberate, not an oversight.
 
 ## What's here: `weidner_sample/`
 
@@ -18,4 +18,4 @@ The files are copied unmodified, including their original `LICENSE` (GPLv3, pres
 
 ## What's not here: the Küntzelmann and Hahn archives
 
-The two archives the paper's own findings are based on — Küntzelmann et al. (2026)'s heavy-ion dataset and Hahn et al. (2021)'s X-ray dataset — are not included, per the data-sharing agreement with the originating lab (Kirchhoff-Institute for Physics, Heidelberg University). This matches the manuscript's own Data Availability Statement: the underlying localization data are available within the frame of collaboration, or upon reasonable request to the corresponding authors. `src/tml_smlm/io/kip_archive_loader.py` is included so a reader with access to those archives (or a structurally similar one) can see exactly how the paper's numbers were produced, but it will not run against the sample data in this folder — the two datasets use related but not identical file conventions (see that module's own docstring).
+The two archives the paper's own findings are based on — Küntzelmann et al. (2026)'s heavy-ion dataset and Hahn et al. (2021)'s X-ray dataset — are not included, per the data-sharing agreement with the originating lab (Kirchhoff-Institute for Physics, Heidelberg University). This matches the manuscript's own Data Availability Statement: the underlying localization data are available within the frame of collaboration, or upon reasonable request to the corresponding authors. The derived tables (`../derived_tables/`, see its README) hold per-nucleus summaries and the result file of every step, and no localization coordinates. `src/tml_smlm/io/kip_archive_loader.py` is included so a reader with access to those archives (or a structurally similar one) can see exactly how the paper's numbers were produced, but it will not run against the sample data in this folder — the two datasets use related but not identical file conventions (see that module's own docstring).

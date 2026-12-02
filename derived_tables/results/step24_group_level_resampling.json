@@ -1,0 +1,176 @@
+{
+  "level": "timepoint_count",
+  "bootstrap_draws": 2000,
+  "estimates": [
+    {
+      "view": "view3",
+      "archive": "kuentzelmann",
+      "panel": "",
+      "cancer": "U87",
+      "normal": "NHDF",
+      "n_cancer": 161,
+      "n_normal": 165,
+      "groups_cancer": 7,
+      "groups_normal": 7,
+      "rho_cancer": 0.5339,
+      "rho_normal": 0.1598,
+      "difference": 0.3741,
+      "group_bootstrap_difference_ci": [
+        0.1807,
+        0.6151
+      ],
+      "group_bootstrap_cancer_ci": [
+        0.4334,
+        0.6074
+      ],
+      "group_bootstrap_normal_ci": [
+        -0.0702,
+        0.3249
+      ],
+      "group_bootstrap_share_nonpositive": 0.0005,
+      "group_bootstrap_draws": 2000,
+      "group_bootstrap_failed": 0,
+      "largest_difference_to_step20": 0.0,
+      "nucleus_bootstrap_difference_ci_step20": [
+        0.1506,
+        0.5865
+      ]
+    },
+    {
+      "view": "view3",
+      "archive": "hahn",
+      "panel": "",
+      "cancer": "MCF7",
+      "normal": "HGF",
+      "n_cancer": 287,
+      "n_normal": 263,
+      "groups_cancer": 14,
+      "groups_normal": 14,
+      "rho_cancer": 0.2952,
+      "rho_normal": 0.1488,
+      "difference": 0.1464,
+      "group_bootstrap_difference_ci": [
+        -0.1112,
+        0.318
+      ],
+      "group_bootstrap_cancer_ci": [
+        0.2212,
+        0.451
+      ],
+      "group_bootstrap_normal_ci": [
+        0.0463,
+        0.4118
+      ],
+      "group_bootstrap_share_nonpositive": 0.1799,
+      "group_bootstrap_draws": 2000,
+      "group_bootstrap_failed": 0,
+      "largest_difference_to_step20": 0.0,
+      "nucleus_bootstrap_difference_ci_step20": [
+        -0.0328,
+        0.3158
+      ]
+    },
+    {
+      "view": "view2",
+      "archive": "hahn",
+      "panel": "hahn/Mre11-yH2AX/scaleC_h0",
+      "cancer": "MCF7",
+      "normal": "HGF",
+      "n_cancer": 287,
+      "n_normal": 263,
+      "groups_cancer": 14,
+      "groups_normal": 14,
+      "rho_cancer": 0.3263,
+      "rho_normal": 0.1776,
+      "difference": 0.1486,
+      "group_bootstrap_difference_ci": [
+        -0.0944,
+        0.2934
+      ],
+      "group_bootstrap_cancer_ci": [
+        0.228,
+        0.4117
+      ],
+      "group_bootstrap_normal_ci": [
+        0.0539,
+        0.3847
+      ],
+      "group_bootstrap_share_nonpositive": 0.2429,
+      "group_bootstrap_draws": 2000,
+      "group_bootstrap_failed": 0,
+      "largest_difference_to_step20": 0.0,
+      "nucleus_bootstrap_difference_ci_step20": [
+        -0.0174,
+        0.3012
+      ]
+    },
+    {
+      "view": "view2",
+      "archive": "kuentzelmann",
+      "panel": "kuentzelmann/yH2AX-53BP1/scaleC_h1",
+      "cancer": "U87",
+      "normal": "NHDF",
+      "n_cancer": 161,
+      "n_normal": 165,
+      "groups_cancer": 7,
+      "groups_normal": 7,
+      "rho_cancer": 0.38,
+      "rho_normal": 0.2246,
+      "difference": 0.1554,
+      "group_bootstrap_difference_ci": [
+        -0.068,
+        0.3998
+      ],
+      "group_bootstrap_cancer_ci": [
+        0.2234,
+        0.5438
+      ],
+      "group_bootstrap_normal_ci": [
+        0.032,
+        0.387
+      ],
+      "group_bootstrap_share_nonpositive": 0.0965,
+      "group_bootstrap_draws": 2000,
+      "group_bootstrap_failed": 0,
+      "largest_difference_to_step20": 0.0,
+      "nucleus_bootstrap_difference_ci_step20": [
+        -0.0533,
+        0.369
+      ]
+    },
+    {
+      "view": "view2",
+      "archive": "hahn",
+      "panel": "hahn/yH2AX-Mre11/noise_h1",
+      "cancer": "MCF7",
+      "normal": "HGF",
+      "n_cancer": 287,
+      "n_normal": 263,
+      "groups_cancer": 14,
+      "groups_normal": 14,
+      "rho_cancer": 0.1943,
+      "rho_normal": 0.0041,
+      "difference": 0.1902,
+      "group_bootstrap_difference_ci": [
+        -0.0088,
+        0.3398
+      ],
+      "group_bootstrap_cancer_ci": [
+        0.0502,
+        0.2969
+      ],
+      "group_bootstrap_normal_ci": [
+        -0.121,
+        0.1275
+      ],
+      "group_bootstrap_share_nonpositive": 0.0325,
+      "group_bootstrap_draws": 2000,
+      "group_bootstrap_failed": 0,
+      "largest_difference_to_step20": 0.0,
+      "nucleus_bootstrap_difference_ci_step20": [
+        0.0215,
+        0.3509
+      ]
+    }
+  ]
+}

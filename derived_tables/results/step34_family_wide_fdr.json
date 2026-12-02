@@ -1,0 +1,149 @@
+{
+  "q": 0.05,
+  "summary": {
+    "C1": {
+      "tests": 5,
+      "raw_p_below_0.05": 1,
+      "bh_within_component": 0,
+      "bh_over_C": 0,
+      "by_over_C": 0
+    },
+    "C2": {
+      "tests": 64,
+      "raw_p_below_0.05": 44,
+      "bh_within_component": 42,
+      "bh_over_C": 42,
+      "by_over_C": 30
+    },
+    "C3": {
+      "tests": 52,
+      "raw_p_below_0.05": 12,
+      "bh_within_component": 8,
+      "bh_over_C": 9,
+      "by_over_C": 8
+    },
+    "C4": {
+      "tests": 3,
+      "raw_p_below_0.05": 3,
+      "bh_within_component": 3,
+      "bh_over_C": 3,
+      "by_over_C": 2
+    },
+    "C5": {
+      "tests": 20,
+      "raw_p_below_0.05": 15,
+      "bh_within_component": 15,
+      "bh_over_C": 13,
+      "by_over_C": 11
+    },
+    "C": {
+      "tests": 144,
+      "raw_p_below_0.05": 75,
+      "bh_over_C": 67,
+      "by_over_C": 51
+    },
+    "global_inventory": {
+      "tests": 506,
+      "raw_p_below_0.05": 301,
+      "bh": 288
+    }
+  },
+  "lost_under_bh_over_C": [
+    {
+      "component": "C1",
+      "test": "coupling view2 hahn MCF7 vs HGF",
+      "p": 0.025416,
+      "q_bh": 0.053822117647058826,
+      "q_by": 0.2987395115727174,
+      "q_bh_within": 0.09050000000000001,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C2",
+      "test": "A/kuentzelmann/53BP1/1h",
+      "p": 0.034,
+      "q_bh": 0.06706849315068494,
+      "q_by": 0.37226348129110914,
+      "q_bh_within": 0.0506046511627907,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C2",
+      "test": "A/kuentzelmann/yH2AX/1h",
+      "p": 0.047,
+      "q_bh": 0.09024,
+      "q_by": 0.5008768644352138,
+      "q_bh_within": 0.06836363636363636,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C3",
+      "test": "/kuentzelmann/U87/yH2AX/residualized_holm/<tp> #20",
+      "p": 0.037962,
+      "q_bh": 0.07387200000000001,
+      "q_by": 0.41002632679031603,
+      "q_bh_within": 0.164502,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C3",
+      "test": "/hahn/MCF7/Mre11/residualized_holm/<tp> #38",
+      "p": 0.025974,
+      "q_bh": 0.05420660869565217,
+      "q_by": 0.3008736280490343,
+      "q_bh_within": 0.13223127272727273,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C3",
+      "test": "/hahn/MCF7/yH2AX/residualized_holm/<tp> #45",
+      "p": 0.027972,
+      "q_bh": 0.05754240000000001,
+      "q_by": 0.3193889282366672,
+      "q_bh_within": 0.13223127272727273,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": false,
+      "raw_pass": true
+    },
+    {
+      "component": "C5",
+      "test": "/probe1_leading_feature_temporal/kuentzelmann/yH2AX/*/interaction_f_test #8",
+      "p": 0.030979,
+      "q_bh": 0.06283064788732394,
+      "q_by": 0.3487413331586415,
+      "q_bh_within": 0.043221333333333334,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": true,
+      "raw_pass": true
+    },
+    {
+      "component": "C5",
+      "test": "/probe1_leading_feature_temporal/kuentzelmann/yH2AX/*/interaction_f_test #9",
+      "p": 0.032416,
+      "q_bh": 0.064832,
+      "q_by": 0.35984983239210755,
+      "q_bh_within": 0.043221333333333334,
+      "bh_pass": false,
+      "by_pass": false,
+      "within_pass": true,
+      "raw_pass": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+step30_pvalue_inventory: tests that produce a p-value, by family
+======================================================================
+
+cluster-presence           View 1, T1 baseline            tests   12 in   2 families (6-6 each); none stored; B None; below 0.05: 7, after correction None
+rf-existence               View 1, T1                     tests   32 in   5 families (4-16 each); none stored; B 1000; below 0.05: 32, after correction None
+rf-wilcoxon                View 1, T1 (descriptive)       tests   16 in   4 families (4-4 each); none stored; B None; below 0.05: 10, after correction None
+interaction                View 1, T3                     tests   20 in   4 families (5-5 each); Holm; B None; below 0.05: 15, after correction 12
+lasso-existence            View 2, T1 and T3              tests   36 in  36 families (1-1 each); none stored; B 1000; below 0.05: 30, after correction None
+lasso-selection-adjusted   View 2, T1 (headline panels)   tests    3 in   1 families (3-3 each); Holm; B 1000; below 0.05: 3, after correction 3
+medoid-existence           View 3, T1                     tests    8 in   8 families (1-1 each); none stored; B 1000; below 0.05: 3, after correction None
+medoid-timepoints          View 3, T3                     tests   52 in   8 families (6-7 each); none stored; B 1000; below 0.05: 21, after correction None
+baseline-return            View 3, T4a                    tests  104 in  16 families (6-7 each); Holm; B 1000; below 0.05: 38, after correction 30
+cross-marker-shift         View 3, T4b                    tests    8 in   8 families (1-1 each); none stored; B None; below 0.05: 0, after correction None
+coupling                   View 3, T5                     tests   12 in   4 families (3-3 each); none stored; B None; below 0.05: 12, after correction None
+coupling-timepoints        View 3, T5 (descriptive)       tests   28 in   6 families (1-7 each); none stored; B None; below 0.05: 16, after correction None
+coupling-landscape         View 2, T5                     tests    9 in   3 families (3-3 each); none stored; B None; below 0.05: 9, after correction None
+size-audit                 audit                          tests   71 in   4 families (14-21 each); Holm; B None; below 0.05: 49, after correction 17
+count-nonlinearity         audit                          tests   83 in   4 families (15-25 each); none stored; B None; below 0.05: 52, after correction None
+hole-size                  View 1, T1                     tests   12 in   2 families (6-6 each); Holm; B None; below 0.05: 4, after correction 4
+
+Re-analyses of the same hypotheses (not new hypotheses)
+  coupling at five levels of control, inference by bootstrap interval (20): 185 stored p-values
+  count and area adjustments of the medoid tests (26, 26c, 26d): 782 stored p-values
+  stratified permutation on the real matrices (27b): 328 stored p-values
+  area-conditional energy test (27e): 164 stored p-values
+  energy permutation test on draw-averaged matrices (28d): 939 stored p-values
+
+tests in the inventory: 506

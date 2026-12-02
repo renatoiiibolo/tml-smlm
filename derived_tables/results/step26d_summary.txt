@@ -1,0 +1,56 @@
+step26d_area_adjustment_sensitivity: summary
+======================================================================
+
+Rank correlation of the distances with the difference in count, log count, area and sqrt area, at the cap
+  A hahn/Mre11: {'n_at_cap': 257, 'count': 0.152, 'log_count': 0.159, 'area': 0.645, 'sqrt_area': 0.617}
+  A hahn/yH2AX: {'n_at_cap': 259, 'count': 0.131, 'log_count': 0.071, 'area': 0.643, 'sqrt_area': 0.626}
+  A kuentzelmann/53BP1: {'n_at_cap': 242, 'count': 0.125, 'log_count': 0.066, 'area': 0.188, 'sqrt_area': 0.175}
+  A kuentzelmann/yH2AX: {'n_at_cap': 193, 'count': 0.135, 'log_count': 0.127, 'area': 0.216, 'sqrt_area': 0.203}
+  B hahn/HGF/Mre11: {'n_at_cap': 232, 'count': 0.146, 'log_count': 0.189, 'area': 0.476, 'sqrt_area': 0.453}
+  B hahn/HGF/yH2AX: {'n_at_cap': 242, 'count': 0.079, 'log_count': 0.025, 'area': 0.486, 'sqrt_area': 0.482}
+  B hahn/MCF7/Mre11: {'n_at_cap': 254, 'count': 0.146, 'log_count': 0.143, 'area': 0.59, 'sqrt_area': 0.578}
+  B hahn/MCF7/yH2AX: {'n_at_cap': 274, 'count': 0.083, 'log_count': 0.064, 'area': 0.449, 'sqrt_area': 0.441}
+  B kuentzelmann/NHDF/53BP1: {'n_at_cap': 149, 'count': 0.108, 'log_count': 0.06, 'area': 0.253, 'sqrt_area': 0.238}
+  B kuentzelmann/NHDF/yH2AX: {'n_at_cap': 127, 'count': 0.181, 'log_count': 0.173, 'area': 0.281, 'sqrt_area': 0.273}
+  B kuentzelmann/U87/53BP1: {'n_at_cap': 113, 'count': 0.103, 'log_count': 0.092, 'area': 0.105, 'sqrt_area': 0.098}
+  B kuentzelmann/U87/yH2AX: {'n_at_cap': 77, 'count': 0.01, 'log_count': 0.018, 'area': 0.094, 'sqrt_area': 0.075}
+
+Section A: T1 p and timepoints with p < 0.05, by adjustment
+  hahn/Mre11 area: T1 p 0.973; T3 ['0.5h', '3h']
+  hahn/Mre11 sqrt_area: T1 p 0.5634; T3 ['0.5h', '3h']
+  hahn/Mre11 count_and_sqrt_area: T1 p 0.4236; T3 ['0.5h', '3h']
+  hahn/yH2AX area: T1 p 0.02298; T3 ['0.16h', '0.5h', '1h', '3h']
+  hahn/yH2AX sqrt_area: T1 p 0.01199; T3 ['0.16h', '0.5h', '1h', '3h', '48h']
+  hahn/yH2AX count_and_sqrt_area: T1 p 0.006993; T3 ['0.16h', '0.5h', '1h', '3h', '48h']
+  kuentzelmann/53BP1 area: T1 p 0.8452; T3 []
+  kuentzelmann/53BP1 sqrt_area: T1 p 0.8501; T3 []
+  kuentzelmann/53BP1 count_and_sqrt_area: T1 p 0.7762; T3 []
+  kuentzelmann/yH2AX area: T1 p 0.3247; T3 []
+  kuentzelmann/yH2AX sqrt_area: T1 p 0.3526; T3 []
+  kuentzelmann/yH2AX count_and_sqrt_area: T1 p 0.3586; T3 []
+
+Section B: timepoints surviving Holm correction, by adjustment
+  hahn/HGF/Mre11 area: []
+  hahn/HGF/Mre11 sqrt_area: []
+  hahn/HGF/Mre11 count_and_sqrt_area: []
+  hahn/HGF/yH2AX area: ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']
+  hahn/HGF/yH2AX sqrt_area: ['0.16h', '1h']
+  hahn/HGF/yH2AX count_and_sqrt_area: ['0.16h', '1h']
+  hahn/MCF7/Mre11 area: []
+  hahn/MCF7/Mre11 sqrt_area: []
+  hahn/MCF7/Mre11 count_and_sqrt_area: []
+  hahn/MCF7/yH2AX area: ['1h', '2h', '48h']
+  hahn/MCF7/yH2AX sqrt_area: ['48h']
+  hahn/MCF7/yH2AX count_and_sqrt_area: ['48h']
+  kuentzelmann/NHDF/53BP1 area: []
+  kuentzelmann/NHDF/53BP1 sqrt_area: []
+  kuentzelmann/NHDF/53BP1 count_and_sqrt_area: []
+  kuentzelmann/NHDF/yH2AX area: []
+  kuentzelmann/NHDF/yH2AX sqrt_area: []
+  kuentzelmann/NHDF/yH2AX count_and_sqrt_area: []
+  kuentzelmann/U87/53BP1 area: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/53BP1 sqrt_area: ['0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/53BP1 count_and_sqrt_area: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/yH2AX area: ['4h', '8h']
+  kuentzelmann/U87/yH2AX sqrt_area: ['24h', '4h', '8h']
+  kuentzelmann/U87/yH2AX count_and_sqrt_area: ['0.5h', '24h', '4h', '8h']

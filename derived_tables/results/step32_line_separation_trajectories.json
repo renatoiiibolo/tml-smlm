@@ -1,0 +1,977 @@
+{
+ "n_boot": 1000,
+ "strata": {
+  "hahn/Mre11": {
+   "lines": [
+    "HGF",
+    "MCF7"
+   ],
+   "nuclei": 284,
+   "timepoints": {
+    "0.16h": {
+     "n_first": 21,
+     "n_second": 19,
+     "declared": {
+      "effect": 324.54,
+      "interval": [
+       147.9,
+       544.99
+      ],
+      "bootstrap_sd": 104.08
+     },
+     "raw": {
+      "effect": 323.7,
+      "interval": [
+       147.61,
+       546.09
+      ],
+      "bootstrap_sd": 104.07
+     },
+     "capped": {
+      "effect": 332.66,
+      "interval": [
+       123.2,
+       555.12
+      ],
+      "bootstrap_sd": 111.99
+     },
+     "pair": {
+      "effect": 327.69,
+      "interval": [
+       144.31,
+       546.21
+      ],
+      "bootstrap_sd": 104.13
+     }
+    },
+    "0.5h": {
+     "n_first": 20,
+     "n_second": 23,
+     "declared": {
+      "effect": 173.66,
+      "interval": [
+       29.33,
+       348.84
+      ],
+      "bootstrap_sd": 83.29
+     },
+     "raw": {
+      "effect": 177.52,
+      "interval": [
+       34.38,
+       354.26
+      ],
+      "bootstrap_sd": 82.1
+     },
+     "capped": {
+      "effect": 177.62,
+      "interval": [
+       36.13,
+       350.69
+      ],
+      "bootstrap_sd": 82.0
+     },
+     "pair": {
+      "effect": 165.06,
+      "interval": [
+       9.19,
+       347.22
+      ],
+      "bootstrap_sd": 88.33
+     }
+    },
+    "1h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 633.98,
+      "interval": [
+       413.85,
+       902.21
+      ],
+      "bootstrap_sd": 124.12
+     },
+     "raw": {
+      "effect": 635.17,
+      "interval": [
+       411.16,
+       900.37
+      ],
+      "bootstrap_sd": 125.83
+     },
+     "capped": {
+      "effect": 635.17,
+      "interval": [
+       411.07,
+       900.47
+      ],
+      "bootstrap_sd": 126.5
+     },
+     "pair": {
+      "effect": 632.97,
+      "interval": [
+       416.07,
+       899.51
+      ],
+      "bootstrap_sd": 123.1
+     }
+    },
+    "2h": {
+     "n_first": 21,
+     "n_second": 19,
+     "declared": {
+      "effect": 88.37,
+      "interval": [
+       -15.11,
+       226.08
+      ],
+      "bootstrap_sd": 63.0
+     },
+     "raw": {
+      "effect": 96.87,
+      "interval": [
+       -6.47,
+       237.49
+      ],
+      "bootstrap_sd": 63.91
+     },
+     "capped": {
+      "effect": 94.92,
+      "interval": [
+       -6.39,
+       236.38
+      ],
+      "bootstrap_sd": 62.43
+     },
+     "pair": {
+      "effect": 77.84,
+      "interval": [
+       -24.43,
+       211.92
+      ],
+      "bootstrap_sd": 62.04
+     }
+    },
+    "3h": {
+     "n_first": 20,
+     "n_second": 21,
+     "declared": {
+      "effect": 562.4,
+      "interval": [
+       305.33,
+       838.48
+      ],
+      "bootstrap_sd": 133.75
+     },
+     "raw": {
+      "effect": 572.92,
+      "interval": [
+       313.61,
+       845.4
+      ],
+      "bootstrap_sd": 133.98
+     },
+     "capped": {
+      "effect": 570.83,
+      "interval": [
+       306.57,
+       842.72
+      ],
+      "bootstrap_sd": 134.29
+     },
+     "pair": {
+      "effect": 549.14,
+      "interval": [
+       291.98,
+       826.07
+      ],
+      "bootstrap_sd": 132.85
+     }
+    },
+    "24h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 276.11,
+      "interval": [
+       84.75,
+       490.7
+      ],
+      "bootstrap_sd": 104.4
+     },
+     "raw": {
+      "effect": 333.53,
+      "interval": [
+       142.39,
+       544.41
+      ],
+      "bootstrap_sd": 103.91
+     },
+     "capped": {
+      "effect": 336.16,
+      "interval": [
+       139.04,
+       547.26
+      ],
+      "bootstrap_sd": 104.77
+     },
+     "pair": {
+      "effect": 265.29,
+      "interval": [
+       70.19,
+       464.19
+      ],
+      "bootstrap_sd": 103.35
+     }
+    },
+    "48h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 162.57,
+      "interval": [
+       0.25,
+       347.48
+      ],
+      "bootstrap_sd": 89.29
+     },
+     "raw": {
+      "effect": 302.3,
+      "interval": [
+       102.91,
+       531.55
+      ],
+      "bootstrap_sd": 110.34
+     },
+     "capped": {
+      "effect": 303.16,
+      "interval": [
+       113.2,
+       510.44
+      ],
+      "bootstrap_sd": 104.34
+     },
+     "pair": {
+      "effect": 173.93,
+      "interval": [
+       22.81,
+       331.64
+      ],
+      "bootstrap_sd": 78.88
+     }
+    }
+   }
+  },
+  "hahn/yH2AX": {
+   "lines": [
+    "HGF",
+    "MCF7"
+   ],
+   "nuclei": 284,
+   "timepoints": {
+    "0.16h": {
+     "n_first": 21,
+     "n_second": 19,
+     "declared": {
+      "effect": 1727.8,
+      "interval": [
+       1516.13,
+       1963.78
+      ],
+      "bootstrap_sd": 113.56
+     },
+     "raw": {
+      "effect": 1817.55,
+      "interval": [
+       1600.01,
+       2058.49
+      ],
+      "bootstrap_sd": 113.15
+     },
+     "capped": {
+      "effect": 240.49,
+      "interval": [
+       -5.7,
+       510.16
+      ],
+      "bootstrap_sd": 128.89
+     },
+     "pair": {
+      "effect": 879.04,
+      "interval": [
+       576.06,
+       1149.69
+      ],
+      "bootstrap_sd": 150.08
+     }
+    },
+    "0.5h": {
+     "n_first": 20,
+     "n_second": 23,
+     "declared": {
+      "effect": 464.47,
+      "interval": [
+       243.5,
+       710.25
+      ],
+      "bootstrap_sd": 120.96
+     },
+     "raw": {
+      "effect": 476.34,
+      "interval": [
+       250.78,
+       730.47
+      ],
+      "bootstrap_sd": 124.39
+     },
+     "capped": {
+      "effect": 476.34,
+      "interval": [
+       250.78,
+       730.47
+      ],
+      "bootstrap_sd": 124.39
+     },
+     "pair": {
+      "effect": 446.71,
+      "interval": [
+       238.14,
+       692.11
+      ],
+      "bootstrap_sd": 117.77
+     }
+    },
+    "1h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 914.83,
+      "interval": [
+       693.61,
+       1157.6
+      ],
+      "bootstrap_sd": 120.64
+     },
+     "raw": {
+      "effect": 972.17,
+      "interval": [
+       735.18,
+       1240.64
+      ],
+      "bootstrap_sd": 129.0
+     },
+     "capped": {
+      "effect": 972.17,
+      "interval": [
+       735.18,
+       1240.64
+      ],
+      "bootstrap_sd": 129.0
+     },
+     "pair": {
+      "effect": 848.74,
+      "interval": [
+       463.85,
+       1083.94
+      ],
+      "bootstrap_sd": 155.85
+     }
+    },
+    "2h": {
+     "n_first": 21,
+     "n_second": 19,
+     "declared": {
+      "effect": -15.7,
+      "interval": [
+       -128.65,
+       107.26
+      ],
+      "bootstrap_sd": 60.0
+     },
+     "raw": {
+      "effect": 53.18,
+      "interval": [
+       -23.88,
+       153.97
+      ],
+      "bootstrap_sd": 47.24
+     },
+     "capped": {
+      "effect": 53.18,
+      "interval": [
+       -23.88,
+       153.97
+      ],
+      "bootstrap_sd": 47.24
+     },
+     "pair": {
+      "effect": 36.05,
+      "interval": [
+       -61.65,
+       163.0
+      ],
+      "bootstrap_sd": 58.04
+     }
+    },
+    "3h": {
+     "n_first": 20,
+     "n_second": 21,
+     "declared": {
+      "effect": 303.4,
+      "interval": [
+       19.99,
+       600.37
+      ],
+      "bootstrap_sd": 146.55
+     },
+     "raw": {
+      "effect": 579.61,
+      "interval": [
+       320.3,
+       888.96
+      ],
+      "bootstrap_sd": 146.65
+     },
+     "capped": {
+      "effect": 579.61,
+      "interval": [
+       320.3,
+       888.96
+      ],
+      "bootstrap_sd": 146.65
+     },
+     "pair": {
+      "effect": 5.4,
+      "interval": [
+       -316.5,
+       268.91
+      ],
+      "bootstrap_sd": 152.11
+     }
+    },
+    "24h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 348.77,
+      "interval": [
+       159.53,
+       563.75
+      ],
+      "bootstrap_sd": 101.07
+     },
+     "raw": {
+      "effect": 475.48,
+      "interval": [
+       294.84,
+       688.74
+      ],
+      "bootstrap_sd": 100.55
+     },
+     "capped": {
+      "effect": 475.18,
+      "interval": [
+       293.65,
+       686.29
+      ],
+      "bootstrap_sd": 99.93
+     },
+     "pair": {
+      "effect": 107.2,
+      "interval": [
+       -41.99,
+       263.1
+      ],
+      "bootstrap_sd": 80.94
+     }
+    },
+    "48h": {
+     "n_first": 20,
+     "n_second": 20,
+     "declared": {
+      "effect": 412.0,
+      "interval": [
+       223.03,
+       622.89
+      ],
+      "bootstrap_sd": 100.26
+     },
+     "raw": {
+      "effect": 457.59,
+      "interval": [
+       254.41,
+       678.58
+      ],
+      "bootstrap_sd": 105.78
+     },
+     "capped": {
+      "effect": 456.85,
+      "interval": [
+       255.04,
+       678.94
+      ],
+      "bootstrap_sd": 105.06
+     },
+     "pair": {
+      "effect": 344.6,
+      "interval": [
+       107.56,
+       523.2
+      ],
+      "bootstrap_sd": 107.4
+     }
+    }
+   }
+  },
+  "kuentzelmann/53BP1": {
+   "lines": [
+    "NHDF",
+    "U87"
+   ],
+   "nuclei": 284,
+   "timepoints": {
+    "0.08h": {
+     "n_first": 28,
+     "n_second": 22,
+     "declared": {
+      "effect": 196.25,
+      "interval": [
+       64.62,
+       344.94
+      ],
+      "bootstrap_sd": 70.51
+     },
+     "raw": {
+      "effect": 230.28,
+      "interval": [
+       102.73,
+       382.83
+      ],
+      "bootstrap_sd": 71.45
+     },
+     "capped": {
+      "effect": 222.94,
+      "interval": [
+       99.93,
+       366.65
+      ],
+      "bootstrap_sd": 67.24
+     },
+     "pair": {
+      "effect": 196.47,
+      "interval": [
+       69.3,
+       347.62
+      ],
+      "bootstrap_sd": 71.2
+     }
+    },
+    "0.5h": {
+     "n_first": 24,
+     "n_second": 23,
+     "declared": {
+      "effect": -58.73,
+      "interval": [
+       -116.89,
+       7.13
+      ],
+      "bootstrap_sd": 31.46
+     },
+     "raw": {
+      "effect": 8.8,
+      "interval": [
+       -36.97,
+       74.16
+      ],
+      "bootstrap_sd": 29.33
+     },
+     "capped": {
+      "effect": 8.8,
+      "interval": [
+       -36.47,
+       74.53
+      ],
+      "bootstrap_sd": 29.18
+     },
+     "pair": {
+      "effect": -71.6,
+      "interval": [
+       -140.65,
+       -4.97
+      ],
+      "bootstrap_sd": 34.34
+     }
+    },
+    "1h": {
+     "n_first": 25,
+     "n_second": 26,
+     "declared": {
+      "effect": -43.24,
+      "interval": [
+       -127.02,
+       59.94
+      ],
+      "bootstrap_sd": 50.06
+     },
+     "raw": {
+      "effect": 58.04,
+      "interval": [
+       -14.04,
+       164.03
+      ],
+      "bootstrap_sd": 47.65
+     },
+     "capped": {
+      "effect": 53.93,
+      "interval": [
+       -18.95,
+       161.02
+      ],
+      "bootstrap_sd": 47.68
+     },
+     "pair": {
+      "effect": -69.45,
+      "interval": [
+       -175.4,
+       36.34
+      ],
+      "bootstrap_sd": 54.8
+     }
+    },
+    "4h": {
+     "n_first": 21,
+     "n_second": 20,
+     "declared": {
+      "effect": 76.03,
+      "interval": [
+       -46.95,
+       255.42
+      ],
+      "bootstrap_sd": 75.85
+     },
+     "raw": {
+      "effect": 105.33,
+      "interval": [
+       -1.52,
+       272.38
+      ],
+      "bootstrap_sd": 68.98
+     },
+     "capped": {
+      "effect": 87.42,
+      "interval": [
+       -47.48,
+       271.31
+      ],
+      "bootstrap_sd": 80.01
+     },
+     "pair": {
+      "effect": 66.56,
+      "interval": [
+       -63.68,
+       246.42
+      ],
+      "bootstrap_sd": 76.89
+     }
+    },
+    "8h": {
+     "n_first": 24,
+     "n_second": 26,
+     "declared": {
+      "effect": 253.42,
+      "interval": [
+       69.57,
+       493.02
+      ],
+      "bootstrap_sd": 105.01
+     },
+     "raw": {
+      "effect": 258.26,
+      "interval": [
+       68.62,
+       498.98
+      ],
+      "bootstrap_sd": 108.03
+     },
+     "capped": {
+      "effect": 257.82,
+      "interval": [
+       68.8,
+       498.98
+      ],
+      "bootstrap_sd": 107.96
+     },
+     "pair": {
+      "effect": 253.91,
+      "interval": [
+       71.27,
+       484.44
+      ],
+      "bootstrap_sd": 103.97
+     }
+    },
+    "24h": {
+     "n_first": 23,
+     "n_second": 22,
+     "declared": {
+      "effect": 13.19,
+      "interval": [
+       -73.56,
+       172.72
+      ],
+      "bootstrap_sd": 65.73
+     },
+     "raw": {
+      "effect": 22.95,
+      "interval": [
+       -60.58,
+       179.16
+      ],
+      "bootstrap_sd": 63.82
+     },
+     "capped": {
+      "effect": 21.36,
+      "interval": [
+       -60.02,
+       177.6
+      ],
+      "bootstrap_sd": 63.19
+     },
+     "pair": {
+      "effect": 12.8,
+      "interval": [
+       -71.92,
+       173.85
+      ],
+      "bootstrap_sd": 65.45
+     }
+    }
+   }
+  },
+  "kuentzelmann/yH2AX": {
+   "lines": [
+    "NHDF",
+    "U87"
+   ],
+   "nuclei": 284,
+   "timepoints": {
+    "0.08h": {
+     "n_first": 28,
+     "n_second": 22,
+     "declared": {
+      "effect": 269.22,
+      "interval": [
+       127.8,
+       471.16
+      ],
+      "bootstrap_sd": 86.76
+     },
+     "raw": {
+      "effect": 282.9,
+      "interval": [
+       144.08,
+       476.77
+      ],
+      "bootstrap_sd": 86.17
+     },
+     "capped": {
+      "effect": 236.26,
+      "interval": [
+       80.73,
+       450.68
+      ],
+      "bootstrap_sd": 91.68
+     },
+     "pair": {
+      "effect": 276.09,
+      "interval": [
+       136.57,
+       472.88
+      ],
+      "bootstrap_sd": 85.55
+     }
+    },
+    "0.5h": {
+     "n_first": 24,
+     "n_second": 23,
+     "declared": {
+      "effect": 8.88,
+      "interval": [
+       -80.41,
+       126.97
+      ],
+      "bootstrap_sd": 53.23
+     },
+     "raw": {
+      "effect": 66.42,
+      "interval": [
+       -28.78,
+       215.78
+      ],
+      "bootstrap_sd": 63.3
+     },
+     "capped": {
+      "effect": 51.71,
+      "interval": [
+       -29.22,
+       171.84
+      ],
+      "bootstrap_sd": 52.64
+     },
+     "pair": {
+      "effect": -9.13,
+      "interval": [
+       -97.95,
+       100.13
+      ],
+      "bootstrap_sd": 48.97
+     }
+    },
+    "1h": {
+     "n_first": 25,
+     "n_second": 26,
+     "declared": {
+      "effect": -30.67,
+      "interval": [
+       -120.37,
+       57.02
+      ],
+      "bootstrap_sd": 43.4
+     },
+     "raw": {
+      "effect": 75.91,
+      "interval": [
+       -4.45,
+       183.92
+      ],
+      "bootstrap_sd": 46.95
+     },
+     "capped": {
+      "effect": 60.45,
+      "interval": [
+       -13.49,
+       159.43
+      ],
+      "bootstrap_sd": 43.56
+     },
+     "pair": {
+      "effect": -38.14,
+      "interval": [
+       -170.63,
+       63.3
+      ],
+      "bootstrap_sd": 57.15
+     }
+    },
+    "4h": {
+     "n_first": 21,
+     "n_second": 20,
+     "declared": {
+      "effect": -125.77,
+      "interval": [
+       -225.02,
+       -15.12
+      ],
+      "bootstrap_sd": 54.94
+     },
+     "raw": {
+      "effect": -24.36,
+      "interval": [
+       -81.88,
+       71.82
+      ],
+      "bootstrap_sd": 41.94
+     },
+     "capped": {
+      "effect": -37.85,
+      "interval": [
+       -99.17,
+       51.38
+      ],
+      "bootstrap_sd": 38.87
+     },
+     "pair": {
+      "effect": -84.98,
+      "interval": [
+       -157.28,
+       12.06
+      ],
+      "bootstrap_sd": 42.22
+     }
+    },
+    "8h": {
+     "n_first": 24,
+     "n_second": 26,
+     "declared": {
+      "effect": 182.16,
+      "interval": [
+       22.79,
+       396.98
+      ],
+      "bootstrap_sd": 97.61
+     },
+     "raw": {
+      "effect": 199.81,
+      "interval": [
+       29.71,
+       421.76
+      ],
+      "bootstrap_sd": 104.49
+     },
+     "capped": {
+      "effect": 175.81,
+      "interval": [
+       12.02,
+       391.41
+      ],
+      "bootstrap_sd": 98.22
+     },
+     "pair": {
+      "effect": 155.53,
+      "interval": [
+       3.26,
+       352.41
+      ],
+      "bootstrap_sd": 89.8
+     }
+    },
+    "24h": {
+     "n_first": 23,
+     "n_second": 22,
+     "declared": {
+      "effect": 4.25,
+      "interval": [
+       -72.54,
+       145.11
+      ],
+      "bootstrap_sd": 55.17
+     },
+     "raw": {
+      "effect": 47.56,
+      "interval": [
+       -46.17,
+       219.97
+      ],
+      "bootstrap_sd": 69.13
+     },
+     "capped": {
+      "effect": 22.4,
+      "interval": [
+       -60.89,
+       179.7
+      ],
+      "bootstrap_sd": 60.88
+     },
+     "pair": {
+      "effect": -3.13,
+      "interval": [
+       -85.35,
+       126.47
+      ],
+      "bootstrap_sd": 54.51
+     }
+    }
+   }
+  }
+ }
+}

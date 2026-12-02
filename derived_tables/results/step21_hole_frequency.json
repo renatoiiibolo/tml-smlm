@@ -1,0 +1,504 @@
+{
+ "hole_size_tests": {
+  "share born at or beyond 40 nm": {
+   "raw": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": 0.5491977225672878,
+     "median_normal": 0.48863636363636365,
+     "auc_cancer_higher": 0.6525745257452574,
+     "p": 0.0001663787205146379,
+     "holm_p": 0.0003327574410292758
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": 0.2857142857142857,
+     "median_normal": 0.3333333333333333,
+     "auc_cancer_higher": 0.43787433940105697,
+     "p": 0.15739573036358956,
+     "holm_p": 0.15739573036358956
+    }
+   },
+   "count removed": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": 0.03946336256238209,
+     "median_normal": -0.004465587937424409,
+     "auc_cancer_higher": 0.6154471544715447,
+     "p": 0.004389575565962567,
+     "holm_p": 0.008779151131925135
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": -0.016588378745679366,
+     "median_normal": -0.00327338684309747,
+     "auc_cancer_higher": 0.49365825014679976,
+     "p": 0.8862164930744969,
+     "holm_p": 0.8862164930744969
+    }
+   }
+  },
+  "share born at or beyond 80 nm": {
+   "raw": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": 0.0783861931869522,
+     "median_normal": 0.07622090369694204,
+     "auc_cancer_higher": 0.4920505871725384,
+     "p": 0.8452979982204283,
+     "holm_p": 0.8452979982204283
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": 0.06293706293706294,
+     "median_normal": 0.08588957055214724,
+     "auc_cancer_higher": 0.42043452730475633,
+     "p": 0.06950936167382185,
+     "holm_p": 0.1390187233476437
+    }
+   },
+   "count removed": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": -0.006134103787553198,
+     "median_normal": 0.0021602904965048325,
+     "auc_cancer_higher": 0.45546522131887984,
+     "p": 0.2721022754263165,
+     "holm_p": 0.544204550852633
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": -0.0036259284007759685,
+     "median_normal": -0.008040945603447439,
+     "auc_cancer_higher": 0.47938931297709925,
+     "p": 0.6397397028035163,
+     "holm_p": 0.6397397028035163
+    }
+   }
+  },
+  "median birth scale": {
+   "raw": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": 42.392921447753906,
+     "median_normal": 39.62592697143555,
+     "auc_cancer_higher": 0.6514001806684734,
+     "p": 0.0001868036874104134,
+     "holm_p": 0.0003736073748208268
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": 25.155155181884766,
+     "median_normal": 29.189095497131348,
+     "auc_cancer_higher": 0.44227833235466824,
+     "p": 0.18909946792477694,
+     "holm_p": 0.18909946792477694
+    }
+   },
+   "count removed": {
+    "53BP1": {
+     "n_cancer": 82,
+     "n_normal": 135,
+     "median_cancer": 1.9203094544959853,
+     "median_normal": -0.31095588428971155,
+     "auc_cancer_higher": 0.6069557362240289,
+     "p": 0.008312499412670428,
+     "holm_p": 0.016624998825340857
+    },
+    "yH2AX": {
+     "n_cancer": 65,
+     "n_normal": 131,
+     "median_cancer": -0.3250375510640495,
+     "median_normal": -0.47395546390602306,
+     "auc_cancer_higher": 0.507809747504404,
+     "p": 0.8598805842018675,
+     "holm_p": 0.8598805842018675
+    }
+   }
+  }
+ },
+ "birth_range_scan": {
+  "53BP1": {
+   "0-40": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.45080227743271223,
+    "median_normal": 0.5113636363636364,
+    "auc_cancer_higher": 0.3474254742547426,
+    "p": 0.0001663787205146379,
+    "holm_p": 0.0008318936025731895
+   },
+   "40-80": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.46127770534550194,
+    "median_normal": 0.41688424717145345,
+    "auc_cancer_higher": 0.660252935862692,
+    "p": 7.660256503995032e-05,
+    "holm_p": 0.0004596153902397019
+   },
+   "80-120": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.05975129488144214,
+    "median_normal": 0.059245960502693,
+    "auc_cancer_higher": 0.5024390243902439,
+    "p": 0.9528774334995912,
+    "holm_p": 1.0
+   },
+   "120-160": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.00967993754879001,
+    "median_normal": 0.009573542210617928,
+    "auc_cancer_higher": 0.48495934959349596,
+    "p": 0.7106777886100989,
+    "holm_p": 1.0
+   },
+   "160-200": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.0,
+    "median_normal": 0.0009514747859181732,
+    "auc_cancer_higher": 0.41300813008130083,
+    "p": 0.020556755415657137,
+    "holm_p": 0.06167026624697141
+   },
+   ">200": {
+    "n_cancer": 82,
+    "n_normal": 135,
+    "median_cancer": 0.0,
+    "median_normal": 0.0,
+    "auc_cancer_higher": 0.4268292682926829,
+    "p": 0.0019421753977223503,
+    "holm_p": 0.007768701590889401
+   }
+  },
+  "yH2AX": {
+   "0-40": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.7142857142857143,
+    "median_normal": 0.6666666666666666,
+    "auc_cancer_higher": 0.5621256605989431,
+    "p": 0.15739573036358956,
+    "holm_p": 0.18391567200222309
+   },
+   "40-80": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.2,
+    "median_normal": 0.24663677130044842,
+    "auc_cancer_higher": 0.4237815619495009,
+    "p": 0.08275528751214509,
+    "holm_p": 0.18391567200222309
+   },
+   "80-120": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.046511627906976744,
+    "median_normal": 0.06333333333333334,
+    "auc_cancer_higher": 0.41233118027011156,
+    "p": 0.04486050790717113,
+    "holm_p": 0.17944203162868452
+   },
+   "120-160": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.0,
+    "median_normal": 0.015151515151515152,
+    "auc_cancer_higher": 0.42072812683499705,
+    "p": 0.06130522400074103,
+    "holm_p": 0.18391567200222309
+   },
+   "160-200": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.0,
+    "median_normal": 0.0,
+    "auc_cancer_higher": 0.40669406928948915,
+    "p": 0.01201643693541874,
+    "holm_p": 0.060082184677093704
+   },
+   ">200": {
+    "n_cancer": 65,
+    "n_normal": 131,
+    "median_cancer": 0.0,
+    "median_normal": 0.0,
+    "auc_cancer_higher": 0.4428655314151497,
+    "p": 0.00946920441313451,
+    "holm_p": 0.05681522647880706
+   }
+  }
+ },
+ "pooled_shares": [
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "0.08h",
+   "n_nuclei": 28,
+   "n_bars": 4655,
+   "birth_share_large": 0.41245972073039744,
+   "birth_share_tail": 0.07089151450053706
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "0.5h",
+   "n_nuclei": 24,
+   "n_bars": 18299,
+   "birth_share_large": 0.47171976610743754,
+   "birth_share_tail": 0.06841903929176457
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "1h",
+   "n_nuclei": 25,
+   "n_bars": 23700,
+   "birth_share_large": 0.48375527426160336,
+   "birth_share_tail": 0.07240506329113924
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "24h",
+   "n_nuclei": 23,
+   "n_bars": 9497,
+   "birth_share_large": 0.4739391386753712,
+   "birth_share_tail": 0.058860692850373805
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "4h",
+   "n_nuclei": 21,
+   "n_bars": 14752,
+   "birth_share_large": 0.48888286334056397,
+   "birth_share_tail": 0.06439804772234273
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "8h",
+   "n_nuclei": 24,
+   "n_bars": 13827,
+   "birth_share_large": 0.49135748897085413,
+   "birth_share_tail": 0.07333477977869386
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "53BP1",
+   "timepoint": "control",
+   "n_nuclei": 20,
+   "n_bars": 4012,
+   "birth_share_large": 0.4314556331006979,
+   "birth_share_tail": 0.10942173479561317
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "0.08h",
+   "n_nuclei": 28,
+   "n_bars": 2695,
+   "birth_share_large": 0.288682745825603,
+   "birth_share_tail": 0.07161410018552876
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "0.5h",
+   "n_nuclei": 24,
+   "n_bars": 4620,
+   "birth_share_large": 0.4002164502164502,
+   "birth_share_tail": 0.11103896103896103
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "1h",
+   "n_nuclei": 25,
+   "n_bars": 9810,
+   "birth_share_large": 0.42507645259938837,
+   "birth_share_tail": 0.11284403669724771
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "24h",
+   "n_nuclei": 23,
+   "n_bars": 5370,
+   "birth_share_large": 0.3039106145251397,
+   "birth_share_tail": 0.0750465549348231
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "4h",
+   "n_nuclei": 21,
+   "n_bars": 6073,
+   "birth_share_large": 0.4124814753828421,
+   "birth_share_tail": 0.10851309072945826
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "8h",
+   "n_nuclei": 24,
+   "n_bars": 796,
+   "birth_share_large": 0.3241206030150754,
+   "birth_share_tail": 0.08919597989949749
+  },
+  {
+   "cell_type": "NHDF",
+   "marker": "yH2AX",
+   "timepoint": "control",
+   "n_nuclei": 20,
+   "n_bars": 482,
+   "birth_share_large": 0.22821576763485477,
+   "birth_share_tail": 0.07676348547717843
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "0.08h",
+   "n_nuclei": 22,
+   "n_bars": 1140,
+   "birth_share_large": 0.5342105263157895,
+   "birth_share_tail": 0.0912280701754386
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "0.5h",
+   "n_nuclei": 23,
+   "n_bars": 1815,
+   "birth_share_large": 0.634159779614325,
+   "birth_share_tail": 0.09531680440771349
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "1h",
+   "n_nuclei": 26,
+   "n_bars": 2252,
+   "birth_share_large": 0.5799289520426287,
+   "birth_share_tail": 0.09103019538188277
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "24h",
+   "n_nuclei": 22,
+   "n_bars": 6426,
+   "birth_share_large": 0.4733893557422969,
+   "birth_share_tail": 0.07329598506069095
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "4h",
+   "n_nuclei": 20,
+   "n_bars": 522,
+   "birth_share_large": 0.5402298850574713,
+   "birth_share_tail": 0.06513409961685823
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "8h",
+   "n_nuclei": 26,
+   "n_bars": 14491,
+   "birth_share_large": 0.43661583051549235,
+   "birth_share_tail": 0.05513767165827065
+  },
+  {
+   "cell_type": "U87",
+   "marker": "53BP1",
+   "timepoint": "control",
+   "n_nuclei": 22,
+   "n_bars": 0,
+   "birth_share_large": null,
+   "birth_share_tail": null
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "0.08h",
+   "n_nuclei": 22,
+   "n_bars": 510,
+   "birth_share_large": 0.24313725490196078,
+   "birth_share_tail": 0.058823529411764705
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "0.5h",
+   "n_nuclei": 23,
+   "n_bars": 494,
+   "birth_share_large": 0.32388663967611336,
+   "birth_share_tail": 0.0951417004048583
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "1h",
+   "n_nuclei": 26,
+   "n_bars": 1113,
+   "birth_share_large": 0.4025157232704403,
+   "birth_share_tail": 0.11141060197663971
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "24h",
+   "n_nuclei": 22,
+   "n_bars": 463,
+   "birth_share_large": 0.2224622030237581,
+   "birth_share_tail": 0.0367170626349892
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "4h",
+   "n_nuclei": 20,
+   "n_bars": 14,
+   "birth_share_large": 0.9285714285714286,
+   "birth_share_tail": 0.21428571428571427
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "8h",
+   "n_nuclei": 26,
+   "n_bars": 1909,
+   "birth_share_large": 0.2598218962807753,
+   "birth_share_tail": 0.07228915662650602
+  },
+  {
+   "cell_type": "U87",
+   "marker": "yH2AX",
+   "timepoint": "control",
+   "n_nuclei": 22,
+   "n_bars": 104,
+   "birth_share_large": 0.1346153846153846,
+   "birth_share_tail": 0.019230769230769232
+  }
+ ],
+ "excluded": {
+  "NHDF/53BP1": 30,
+  "NHDF/yH2AX": 34,
+  "U87/53BP1": 79,
+  "U87/yH2AX": 96
+ }
+}

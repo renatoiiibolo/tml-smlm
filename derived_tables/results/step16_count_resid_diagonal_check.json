@@ -1,0 +1,162 @@
+[
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h1_landscape_peak_t",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.5031,
+    "count_residualized_spearman_vs_diagonal": 0.5776,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h0_landscape_integral",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4272,
+    "count_residualized_spearman_vs_diagonal": 0.6019,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h1_persistent_entropy",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4211,
+    "count_residualized_spearman_vs_diagonal": 0.0374,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "noise_h1_persistent_entropy",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4152,
+    "count_residualized_spearman_vs_diagonal": 0.0677,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h0_landscape_peak_t",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4128,
+    "count_residualized_spearman_vs_diagonal": 0.5504,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "noise_h1_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3882,
+    "count_residualized_spearman_vs_diagonal": 0.1432,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h0_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3562,
+    "count_residualized_spearman_vs_diagonal": -0.1672,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h1_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3318,
+    "count_residualized_spearman_vs_diagonal": 0.0117,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "noise_h1_landscape_peak_t",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3174,
+    "count_residualized_spearman_vs_diagonal": 0.5188,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "Mre11",
+    "feature": "scaleC_h0_betti_mean",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3159,
+    "count_residualized_spearman_vs_diagonal": -0.1378,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "scaleC_h0_landscape_peak_t",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4832,
+    "count_residualized_spearman_vs_diagonal": 0.4688,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "scaleC_h0_landscape_integral",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4821,
+    "count_residualized_spearman_vs_diagonal": 0.5116,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "noise_h1_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.4222,
+    "count_residualized_spearman_vs_diagonal": 0.2391,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "scaleB_h0_betti_var",
+    "covariate": "n_localisations",
+    "n": 452,
+    "raw_spearman_vs_diagonal": 0.3247,
+    "count_residualized_spearman_vs_diagonal": -0.5871,
+    "increased_after_residualization": true
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "scaleC_h1_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3085,
+    "count_residualized_spearman_vs_diagonal": 0.1956,
+    "increased_after_residualization": false
+  },
+  {
+    "source": "hahn",
+    "marker": "yH2AX",
+    "feature": "scaleC_h0_betti_var",
+    "covariate": "n_localisations",
+    "n": 550,
+    "raw_spearman_vs_diagonal": 0.3042,
+    "count_residualized_spearman_vs_diagonal": -0.011,
+    "increased_after_residualization": false
+  }
+]

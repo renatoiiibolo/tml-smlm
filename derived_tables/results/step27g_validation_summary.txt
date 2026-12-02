@@ -1,0 +1,22 @@
+step27g_count_stratified_energy (validation): rejection rate of the count-stratified energy test at p < 0.05 on simulated nuclei
+====================================================================================================
+Raw matrix; labels permuted within quantile bins of m = min(count, cap); 499 permutations; rate over the studies called (free share at least 0.5), Monte Carlo SE in brackets.
+
+scenario             studies          ten bins   five bins (27f)   called 10/5  free share 10/5  state 10 bins  state 5 bins
+equal_null              1000     0.042 (0.006)     0.047 (0.007)       1.0/1.0        0.999/1.0             IN            IN
+above_cap_null          1000     0.045 (0.007)     0.042 (0.006)       1.0/1.0      0.941/0.941             IN            IN
+count_null              1000     0.065 (0.008)     0.180 (0.012)   0.918/0.987       0.63/0.782            IN*       LIBERAL
+disjoint_null           1000                 -                 -       0.0/0.0        0.0/0.084     not called    not called
+shape_equal             1000     1.000 (0.000)     1.000 (0.000)       1.0/1.0        0.999/1.0          power         power
+area_overlap_null       1000     1.000 (0.000)     1.000 (0.000)       1.0/1.0      0.999/0.999          power         power
+area_overlap_shape      1000     1.000 (0.000)     1.000 (0.000)       1.0/1.0      0.999/0.999          power         power
+
+States against the zone 0.025 to 0.075 (IN = inside with the upper 95% limit at or below 0.075; IN* = inside, upper limit above 0.075); 'power' = a scenario in which the populations differ.
+Share remaining (excess over the within-bin null mean divided by the observed departure; median and quartiles over the studies called), ten bins:
+  equal_null: 0.872, quartiles [0.284, 1.292]; non-empty bins on average 10.0
+  above_cap_null: 0.73, quartiles [0.237, 0.917]; non-empty bins on average 2.04
+  count_null: 0.019, quartiles [-0.032, 0.067]; non-empty bins on average 10.0
+  disjoint_null: None, quartiles None; non-empty bins on average 6.7
+  shape_equal: 0.999, quartiles [0.985, 1.007]; non-empty bins on average 10.0
+  area_overlap_null: 1.0, quartiles [0.999, 1.001]; non-empty bins on average 1.08
+  area_overlap_shape: 1.0, quartiles [1.0, 1.001]; non-empty bins on average 1.08

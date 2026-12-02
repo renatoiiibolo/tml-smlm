@@ -1,0 +1,13 @@
+18:20:01 [INFO]   A hahn/Mre11: 8 tests, free share 0.95 to 1.00 (1 s)
+18:20:01 [INFO]   A hahn/yH2AX: 8 tests, free share 0.00 to 1.00 (1 s)
+18:20:02 [INFO]   A kuentzelmann/53BP1: 7 tests, free share 0.88 to 1.00 (2 s)
+18:20:02 [INFO]   A kuentzelmann/yH2AX: 7 tests, free share 0.80 to 1.00 (2 s)
+18:20:03 [INFO]   B hahn/HGF/Mre11: 7 tests, free share 1.00 to 1.00 (3 s)
+18:20:05 [INFO]   B hahn/HGF/yH2AX: 7 tests, free share 0.00 to 1.00 (5 s)
+18:20:08 [INFO]   B hahn/MCF7/Mre11: 7 tests, free share 0.88 to 1.00 (8 s)
+18:20:09 [INFO]   B hahn/MCF7/yH2AX: 7 tests, free share 0.94 to 1.00 (9 s)
+18:20:10 [INFO]   B kuentzelmann/NHDF/53BP1: 6 tests, free share 0.90 to 1.00 (10 s)
+18:20:10 [INFO]   B kuentzelmann/NHDF/yH2AX: 6 tests, free share 0.80 to 1.00 (10 s)
+18:20:10 [INFO]   B kuentzelmann/U87/53BP1: 6 tests, free share 0.00 to 0.39 (10 s)
+18:20:11 [INFO]   B kuentzelmann/U87/yH2AX: 6 tests, free share 0.29 to 0.59 (10 s)
+18:20:11 [INFO] wrote step27b_stratified_permutation.json and step27b_summary.txt

@@ -1,0 +1,101 @@
+step37_depth_matched_test (real tests): the line contrasts of the Kuentzelmann archive at one common depth
+====================================================================================================
+Nuclei thinned to m* points; 5 thinning draws averaged; labels permuted without restriction; 999 permutations. State of disjoint_null in the validation: IN.
+p(27g) is the ten-bin p of the count-stratified test with its free share; NOT = not identified.
+
+53BP1, depth 20th percentile of the U87 unirradiated counts, m* = 114; retained {'NHDF/irradiated': 145, 'NHDF/sham': 20, 'U87/irradiated': 139, 'U87/sham': 18}; excluded 4
+  A (U87 against NHDF): p < 0.05 at ['0.08h', '0.5h', '4h', '8h']; Holm survivors ['0.08h', '0.5h', '4h', '8h']
+     pooled n 145/139  observed     13.2  null mean    -0.1  excess     13.3  p 0.0030   p(27g) 0.080 free 1.00 ID
+      0.08h n  28/ 22  observed    114.4  null mean     0.1  excess    114.3  p 0.0010   p(27g) 0.001 free 1.00 ID
+       0.5h n  24/ 23  observed     38.0  null mean    -0.1  excess     38.1  p 0.0090   p(27g) 0.245 free 1.00 ID
+         1h n  25/ 26  observed     22.2  null mean     0.6  excess     21.7  p 0.0620   p(27g) 0.034 free 0.88 ID
+        24h n  23/ 22  observed     19.5  null mean    -0.5  excess     20.0  p 0.0750   p(27g) 0.281 free 0.93 ID
+         4h n  21/ 20  observed     60.6  null mean     0.2  excess     60.4  p 0.0040   p(27g) 0.135 free 0.90 ID
+         8h n  24/ 26  observed     52.7  null mean    -0.0  excess     52.8  p 0.0040   p(27g) 0.001 free 0.94 ID
+  B (NHDF, against the unirradiated nuclei): Holm survivors ['0.5h', '1h', '4h', '8h']
+      0.08h n  28/ 20  observed     16.1  null mean    -0.1  excess     16.3  p 0.0990   p(27g) 0.006 free 0.90 ID
+       0.5h n  24/ 20  observed    129.7  null mean     0.5  excess    129.2  p 0.0010   p(27g) 0.001 free 0.95 ID
+         1h n  25/ 20  observed    144.5  null mean     0.9  excess    143.6  p 0.0010   p(27g) 0.001 free 1.00 ID
+        24h n  23/ 20  observed     39.1  null mean    -0.4  excess     39.5  p 0.0280   p(27g) 0.015 free 0.93 ID
+         4h n  21/ 20  observed     66.8  null mean     0.4  excess     66.5  p 0.0050   p(27g) 0.001 free 0.93 ID
+         8h n  24/ 20  observed    185.4  null mean     0.0  excess    185.4  p 0.0010   p(27g) 0.001 free 0.93 ID
+  B (U87, against the unirradiated nuclei): Holm survivors ['0.08h', '24h', '4h', '8h']
+      0.08h n  22/ 18  observed     57.0  null mean     0.5  excess     56.5  p 0.0080   p(27g) 0.664 free 0.18 NOT
+       0.5h n  23/ 18  observed     33.4  null mean    -0.5  excess     33.8  p 0.0290   p(27g) 1.000 free 0.00 NOT
+         1h n  26/ 18  observed     11.0  null mean     0.0  excess     11.0  p 0.1830   p(27g) 0.530 free 0.10 NOT
+        24h n  22/ 18  observed     51.6  null mean    -1.1  excess     52.7  p 0.0110   p(27g) 1.000 free 0.00 NOT
+         4h n  20/ 18  observed     70.0  null mean    -1.8  excess     71.8  p 0.0060   p(27g) 0.478 free 0.10 NOT
+         8h n  26/ 18  observed     49.3  null mean    -0.3  excess     49.6  p 0.0100   p(27g) 1.000 free 0.00 NOT
+53BP1, depth 50th percentile of the U87 unirradiated counts, m* = 154; retained {'NHDF/irradiated': 145, 'NHDF/sham': 20, 'U87/irradiated': 139, 'U87/sham': 12}; excluded 10
+  A (U87 against NHDF): p < 0.05 at ['0.08h', '1h', '4h', '8h']; Holm survivors ['0.08h', '4h']
+     pooled n 145/139  observed      9.9  null mean    -0.1  excess     10.0  p 0.0020   p(27g) 0.080 free 1.00 ID
+      0.08h n  28/ 22  observed    117.7  null mean    -0.5  excess    118.2  p 0.0010   p(27g) 0.001 free 1.00 ID
+       0.5h n  24/ 23  observed     20.9  null mean     0.3  excess     20.6  p 0.0730   p(27g) 0.245 free 1.00 ID
+         1h n  25/ 26  observed     25.7  null mean    -0.2  excess     25.9  p 0.0490   p(27g) 0.034 free 0.88 ID
+        24h n  23/ 22  observed     26.2  null mean    -1.0  excess     27.2  p 0.0600   p(27g) 0.281 free 0.93 ID
+         4h n  21/ 20  observed    106.0  null mean    -0.3  excess    106.2  p 0.0010   p(27g) 0.135 free 0.90 ID
+         8h n  24/ 26  observed     29.4  null mean    -0.4  excess     29.8  p 0.0340   p(27g) 0.001 free 0.94 ID
+  B (NHDF, against the unirradiated nuclei): Holm survivors ['0.5h', '1h', '24h', '4h', '8h']
+      0.08h n  28/ 20  observed     14.3  null mean     1.5  excess     12.8  p 0.1350   p(27g) 0.006 free 0.90 ID
+       0.5h n  24/ 20  observed    131.6  null mean    -0.3  excess    131.9  p 0.0010   p(27g) 0.001 free 0.95 ID
+         1h n  25/ 20  observed    156.3  null mean    -0.8  excess    157.1  p 0.0010   p(27g) 0.001 free 1.00 ID
+        24h n  23/ 20  observed     56.2  null mean     0.1  excess     56.1  p 0.0170   p(27g) 0.015 free 0.93 ID
+         4h n  21/ 20  observed     62.0  null mean     0.6  excess     61.4  p 0.0020   p(27g) 0.001 free 0.93 ID
+         8h n  24/ 20  observed    176.0  null mean    -0.4  excess    176.5  p 0.0010   p(27g) 0.001 free 0.93 ID
+  B (U87, against the unirradiated nuclei): Holm survivors ['0.08h', '4h', '8h']
+      0.08h n  22/ 12  observed    114.1  null mean    -0.4  excess    114.5  p 0.0020   p(27g) 0.664 free 0.18 NOT
+       0.5h n  23/ 12  observed     45.7  null mean     0.1  excess     45.6  p 0.0430   p(27g) 1.000 free 0.00 NOT
+         1h n  26/ 12  observed     35.8  null mean    -0.0  excess     35.9  p 0.0590   p(27g) 0.530 free 0.10 NOT
+        24h n  22/ 12  observed     70.3  null mean     1.3  excess     69.0  p 0.0250   p(27g) 1.000 free 0.00 NOT
+         4h n  20/ 12  observed    120.2  null mean    -0.2  excess    120.4  p 0.0020   p(27g) 0.478 free 0.10 NOT
+         8h n  26/ 12  observed     64.7  null mean    -0.2  excess     64.9  p 0.0100   p(27g) 1.000 free 0.00 NOT
+53BP1: calls that stand at both depths: {'A': ['0.08h', '4h', '8h'], 'A_holm': ['0.08h', '4h'], 'B_NHDF': ['0.5h', '1h', '4h', '8h'], 'B_U87': ['0.08h', '4h', '8h']}
+
+yH2AX, depth 20th percentile of the U87 unirradiated counts, m* = 147; retained {'NHDF/irradiated': 145, 'NHDF/sham': 20, 'U87/irradiated': 139, 'U87/sham': 18}; excluded 4
+  A (U87 against NHDF): p < 0.05 at ['0.08h', '1h', '8h']; Holm survivors ['0.08h']
+     pooled n 145/139  observed     16.3  null mean    -0.1  excess     16.3  p 0.0010   p(27g) 0.271 free 1.00 ID
+      0.08h n  28/ 22  observed    209.2  null mean     0.1  excess    209.1  p 0.0010   p(27g) 0.001 free 0.78 ID
+       0.5h n  24/ 23  observed      1.2  null mean     0.1  excess      1.1  p 0.3690   p(27g) 0.022 free 0.89 ID
+         1h n  25/ 26  observed     22.7  null mean    -0.1  excess     22.9  p 0.0420   p(27g) 0.047 free 0.82 ID
+        24h n  23/ 22  observed     12.4  null mean    -0.2  excess     12.7  p 0.1540   p(27g) 0.110 free 0.78 ID
+         4h n  21/ 20  observed     -5.8  null mean    -0.2  excess     -5.6  p 0.6540   p(27g) 0.961 free 0.88 ID
+         8h n  24/ 26  observed     31.5  null mean    -0.5  excess     32.0  p 0.0220   p(27g) 0.006 free 0.92 ID
+  B (NHDF, against the unirradiated nuclei): Holm survivors ['0.08h', '8h']
+      0.08h n  28/ 20  observed     46.6  null mean    -0.4  excess     47.0  p 0.0090   p(27g) 0.132 free 0.90 ID
+       0.5h n  24/ 20  observed     23.7  null mean     0.1  excess     23.7  p 0.0620   p(27g) 0.308 free 0.93 ID
+         1h n  25/ 20  observed     46.3  null mean     0.5  excess     45.8  p 0.0190   p(27g) 0.196 free 0.80 ID
+        24h n  23/ 20  observed     24.2  null mean     0.0  excess     24.2  p 0.0730   p(27g) 0.376 free 1.00 ID
+         4h n  21/ 20  observed     21.0  null mean    -0.1  excess     21.1  p 0.0570   p(27g) 0.005 free 0.85 ID
+         8h n  24/ 20  observed     69.9  null mean    -0.1  excess     69.9  p 0.0040   p(27g) 0.009 free 1.00 ID
+  B (U87, against the unirradiated nuclei): Holm survivors ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      0.08h n  22/ 18  observed    130.1  null mean    -0.2  excess    130.3  p 0.0010   p(27g) 0.034 free 0.48 NOT
+       0.5h n  23/ 18  observed    110.4  null mean     1.3  excess    109.1  p 0.0010   p(27g) 0.075 free 0.40 NOT
+         1h n  26/ 18  observed     99.5  null mean    -0.2  excess     99.7  p 0.0010   p(27g) 0.216 free 0.31 NOT
+        24h n  22/ 18  observed     74.6  null mean     0.1  excess     74.5  p 0.0050   p(27g) 0.153 free 0.41 NOT
+         4h n  20/ 18  observed    187.6  null mean    -0.6  excess    188.2  p 0.0010   p(27g) 0.015 free 0.29 NOT
+         8h n  26/ 18  observed    148.6  null mean    -0.0  excess    148.6  p 0.0010   p(27g) 0.711 free 0.19 NOT
+yH2AX, depth 50th percentile of the U87 unirradiated counts, m* = 353; retained {'NHDF/irradiated': 145, 'NHDF/sham': 20, 'U87/irradiated': 138, 'U87/sham': 12}; excluded 11
+  A (U87 against NHDF): p < 0.05 at ['0.08h', '1h', '8h']; Holm survivors ['0.08h']
+     pooled n 145/138  observed     13.1  null mean     0.1  excess     13.0  p 0.0070   p(27g) 0.271 free 1.00 ID
+      0.08h n  28/ 21  observed    233.4  null mean    -0.2  excess    233.7  p 0.0010   p(27g) 0.001 free 0.78 ID
+       0.5h n  24/ 23  observed     10.1  null mean    -0.6  excess     10.6  p 0.1770   p(27g) 0.022 free 0.89 ID
+         1h n  25/ 26  observed     35.5  null mean    -0.2  excess     35.7  p 0.0250   p(27g) 0.047 free 0.82 ID
+        24h n  23/ 22  observed     18.3  null mean     0.3  excess     18.0  p 0.1330   p(27g) 0.110 free 0.78 ID
+         4h n  21/ 20  observed     10.4  null mean    -1.2  excess     11.6  p 0.1810   p(27g) 0.961 free 0.88 ID
+         8h n  24/ 26  observed     56.7  null mean    -0.6  excess     57.4  p 0.0120   p(27g) 0.006 free 0.92 ID
+  B (NHDF, against the unirradiated nuclei): Holm survivors ['0.08h', '8h']
+      0.08h n  28/ 20  observed     57.6  null mean     0.1  excess     57.5  p 0.0050   p(27g) 0.132 free 0.90 ID
+       0.5h n  24/ 20  observed     23.5  null mean     0.2  excess     23.2  p 0.0930   p(27g) 0.308 free 0.93 ID
+         1h n  25/ 20  observed     47.5  null mean    -0.1  excess     47.6  p 0.0250   p(27g) 0.196 free 0.80 ID
+        24h n  23/ 20  observed      4.3  null mean    -0.6  excess      4.9  p 0.2890   p(27g) 0.376 free 1.00 ID
+         4h n  21/ 20  observed     57.6  null mean     0.8  excess     56.8  p 0.0150   p(27g) 0.005 free 0.85 ID
+         8h n  24/ 20  observed     75.4  null mean    -0.1  excess     75.6  p 0.0050   p(27g) 0.009 free 1.00 ID
+  B (U87, against the unirradiated nuclei): Holm survivors ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      0.08h n  21/ 12  observed    209.8  null mean    -0.9  excess    210.7  p 0.0010   p(27g) 0.034 free 0.48 NOT
+       0.5h n  23/ 12  observed    174.6  null mean    -0.8  excess    175.4  p 0.0010   p(27g) 0.075 free 0.40 NOT
+         1h n  26/ 12  observed    190.4  null mean    -0.3  excess    190.7  p 0.0010   p(27g) 0.216 free 0.31 NOT
+        24h n  22/ 12  observed    136.9  null mean     0.5  excess    136.4  p 0.0030   p(27g) 0.153 free 0.41 NOT
+         4h n  20/ 12  observed    275.0  null mean    -1.8  excess    276.8  p 0.0010   p(27g) 0.015 free 0.29 NOT
+         8h n  26/ 12  observed    283.7  null mean    -0.1  excess    283.8  p 0.0010   p(27g) 0.711 free 0.19 NOT
+yH2AX: calls that stand at both depths: {'A': ['0.08h', '1h', '8h'], 'A_holm': ['0.08h'], 'B_NHDF': ['0.08h', '8h'], 'B_U87': ['0.08h', '0.5h', '1h', '24h', '4h', '8h']}
+

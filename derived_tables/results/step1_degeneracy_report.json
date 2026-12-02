@@ -1,0 +1,40 @@
+{
+  "hahn__HGF": {
+    "source": "hahn",
+    "cell_type": "HGF",
+    "n_nuclei": 526,
+    "n_clusters_lt3": 181,
+    "frac_degenerate": 0.3441,
+    "flagged": true,
+    "threshold": 0.3
+  },
+  "hahn__MCF7": {
+    "source": "hahn",
+    "cell_type": "MCF7",
+    "n_nuclei": 574,
+    "n_clusters_lt3": 388,
+    "frac_degenerate": 0.676,
+    "flagged": true,
+    "threshold": 0.3
+  },
+  "kuentzelmann__NHDF": {
+    "source": "kuentzelmann",
+    "cell_type": "NHDF",
+    "n_nuclei": 330,
+    "n_clusters_lt3": 124,
+    "frac_degenerate": 0.3758,
+    "flagged": true,
+    "threshold": 0.3
+  },
+  "kuentzelmann__U87": {
+    "source": "kuentzelmann",
+    "cell_type": "U87",
+    "n_nuclei": 322,
+    "n_clusters_lt3": 242,
+    "frac_degenerate": 0.7516,
+    "flagged": true,
+    "threshold": 0.3
+  },
+  "_any_flag": true,
+  "_interpretation": "flagged strata have >30% of nuclei with fewer than 3 clusters -- treat Scale A _sd features from those strata as uninformative; _mean features are unaffected."
+}

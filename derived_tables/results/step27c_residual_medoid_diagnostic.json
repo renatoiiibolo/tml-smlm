@@ -1,0 +1,65 @@
+{
+ "shape_equal": {
+  "studies": 100,
+  "variants": {
+   "A_raw_raw": {
+    "rejection": 0.83,
+    "mc_se": 0.038
+   },
+   "B_res_res": {
+    "rejection": 0.28,
+    "mc_se": 0.045
+   },
+   "C_medoid_raw_read_res": {
+    "rejection": 0.83,
+    "mc_se": 0.038
+   },
+   "D_medoid_res_read_raw": {
+    "rejection": 0.24,
+    "mc_se": 0.043
+   }
+  }
+ },
+ "count_null": {
+  "studies": 100,
+  "variants": {
+   "A_raw_raw": {
+    "rejection": 0.92,
+    "mc_se": 0.027
+   },
+   "B_res_res": {
+    "rejection": 0.12,
+    "mc_se": 0.032
+   },
+   "C_medoid_raw_read_res": {
+    "rejection": 0.64,
+    "mc_se": 0.048
+   },
+   "D_medoid_res_read_raw": {
+    "rejection": 0.12,
+    "mc_se": 0.032
+   }
+  }
+ },
+ "straddle_null": {
+  "studies": 100,
+  "variants": {
+   "A_raw_raw": {
+    "rejection": 1.0,
+    "mc_se": 0.0
+   },
+   "B_res_res": {
+    "rejection": 0.47,
+    "mc_se": 0.05
+   },
+   "C_medoid_raw_read_res": {
+    "rejection": 0.88,
+    "mc_se": 0.032
+   },
+   "D_medoid_res_read_raw": {
+    "rejection": 0.74,
+    "mc_se": 0.044
+   }
+  }
+ }
+}

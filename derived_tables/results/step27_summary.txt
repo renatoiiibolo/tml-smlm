@@ -1,0 +1,50 @@
+step27_count_adjustment_simulation: rejection rate at p < 0.05 (Monte Carlo SE in brackets)
+==============================================================================
+
+scenario         studies              none          linear             log          capped       sqrt_area      stratified
+equal_null          1000     0.033 (0.006)   0.038 (0.006)   0.038 (0.006)   0.038 (0.006)               -   0.031 (0.005)
+count_null          1000     0.953 (0.007)    0.123 (0.01)   0.056 (0.007)    0.103 (0.01)               -   0.029 (0.005)
+straddle_null       1000     0.995 (0.002)     0.5 (0.016)   0.078 (0.008)    0.04 (0.006)               -   0.011 (0.003)
+above_cap_null      1000      0.04 (0.006)   0.034 (0.006)   0.021 (0.005)   0.031 (0.005)               -   0.035 (0.006)
+shape_equal         1000     0.779 (0.013)   0.328 (0.015)    0.35 (0.015)   0.329 (0.015)               -   0.786 (0.013)
+shape_aligned       1000     0.038 (0.006)    0.03 (0.005)   0.019 (0.004)   0.032 (0.006)               -   0.033 (0.006)
+shape_opposed       1000     0.986 (0.004)   0.639 (0.015)   0.541 (0.016)   0.643 (0.015)               -   0.401 (0.015)
+area_shift          1000     0.998 (0.001)   0.914 (0.009)    0.91 (0.009)   0.996 (0.002)   0.069 (0.008)   0.998 (0.001)
+disjoint_null       1000      0.99 (0.003)   0.812 (0.012)   0.252 (0.014)    0.17 (0.012)               -   0.018 (0.004)
+disjoint_shape      1000     0.991 (0.003)   0.374 (0.015)    0.13 (0.011)    0.102 (0.01)               -   0.004 (0.002)
+
+Median count of the two groups, and share of nuclei at the cap
+  equal_null: [116.5, 113.0]; [0.0, 0.0]
+  count_null: [123.5, 243.0]; [0.0, 0.072]
+  straddle_null: [207.0, 836.0]; [0.024, 0.976]
+  above_cap_null: [572.0, 1127.0]; [0.878, 0.999]
+  shape_equal: [132.0, 127.0]; [0.0, 0.0]
+  shape_aligned: [148.5, 256.5]; [0.0, 0.074]
+  shape_opposed: [249.5, 120.5]; [0.075, 0.0]
+  area_shift: [1171.0, 1351.5]; [0.999, 0.999]
+  disjoint_null: [60.0, 836.5]; [0.0, 0.977]
+  disjoint_shape: [57.5, 795.0]; [0.0, 0.977]
+
+Share of nuclei whose label the stratified permutation can move (mean over studies; 1 = every nucleus shares a bin with the other group)
+  equal_null: 1.0
+  count_null: 0.782
+  straddle_null: 0.435
+  above_cap_null: 0.941
+  shape_equal: 1.0
+  shape_aligned: 0.782
+  shape_opposed: 0.775
+  area_shift: 0.999
+  disjoint_null: 0.084
+  disjoint_shape: 0.08
+
+Mean rank correlation of the (adjusted) distances with |c_i - c_j|
+  equal_null: {'none': 0.446, 'linear': 0.006, 'log': 0.0, 'capped': 0.004}
+  count_null: {'none': 0.648, 'linear': 0.097, 'log': 0.04, 'capped': 0.013}
+  straddle_null: {'none': 0.367, 'linear': 0.048, 'log': -0.275, 'capped': -0.124}
+  above_cap_null: {'none': 0.024, 'linear': -0.008, 'log': -0.077, 'capped': -0.003}
+  shape_equal: {'none': 0.215, 'linear': -0.001, 'log': 0.017, 'capped': -0.002}
+  shape_aligned: {'none': 0.121, 'linear': -0.01, 'log': -0.043, 'capped': -0.021}
+  shape_opposed: {'none': 0.587, 'linear': 0.104, 'log': 0.102, 'capped': 0.036}
+  area_shift: {'none': -0.001, 'linear': 0.0, 'log': -0.0, 'capped': -0.001, 'sqrt_area': -0.001}
+  disjoint_null: {'none': 0.579, 'linear': 0.075, 'log': -0.159, 'capped': -0.075}
+  disjoint_shape: {'none': 0.481, 'linear': 0.058, 'log': -0.122, 'capped': -0.037}

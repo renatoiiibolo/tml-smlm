@@ -1,0 +1,1409 @@
+{
+  "hahn/Mre11/scaleC_h0/lambda1": {
+    "label": "hahn/Mre11/scaleC_h0/lambda1",
+    "trajectory": [
+      {
+        "timepoint": "0.16h",
+        "n": 79,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6982,
+        "resid_ba_range": 0.0804,
+        "mean_pairwise_jaccard": 0.46,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6696428571428571,
+            "n_nz": 4,
+            "selected_indices": [
+              207,
+              209,
+              230,
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6964285714285714,
+            "n_nz": 3,
+            "selected_indices": [
+              210,
+              230,
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.7071428571428571,
+            "n_nz": 3,
+            "selected_indices": [
+              209,
+              230,
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.75,
+            "n_nz": 3,
+            "selected_indices": [
+              207,
+              232,
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6839285714285714,
+            "n_nz": 3,
+            "selected_indices": [
+              207,
+              232,
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.6821428571428572,
+            "n_nz": 3,
+            "selected_indices": [
+              209,
+              230,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "0.5h",
+        "n": 83,
+        "seed_stable_core": [],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6145,
+        "resid_ba_range": 0.0629,
+        "mean_pairwise_jaccard": 0.4,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6248015873015873,
+            "n_nz": 1,
+            "selected_indices": [
+              292
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6001984126984128,
+            "n_nz": 1,
+            "selected_indices": [
+              292
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5783730158730158,
+            "n_nz": 1,
+            "selected_indices": [
+              292
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.6047619047619047,
+            "n_nz": 1,
+            "selected_indices": [
+              291
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6412698412698412,
+            "n_nz": 1,
+            "selected_indices": [
+              292
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.6376984126984127,
+            "n_nz": 1,
+            "selected_indices": [
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "1h",
+        "n": 78,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6408,
+        "resid_ba_range": 0.0383,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6408730158730159,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6563492063492063,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.6180555555555556,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.6509920634920634,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6523809523809524,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.6259920634920635,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "24h",
+        "n": 80,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.7979,
+        "resid_ba_range": 0.025,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.8,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.7875,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.8,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.8,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.7875,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.8125,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "2h",
+        "n": 75,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.5313,
+        "resid_ba_range": 0.0304,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.5357142857142858,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.5482142857142858,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5178571428571429,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5196428571428571,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.5196428571428571,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.5464285714285715,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "3h",
+        "n": 75,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6928,
+        "resid_ba_range": 0.0438,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6625,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6910714285714287,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.6952380952380952,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.7063492063492063,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6976190476190477,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.7037698412698413,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "48h",
+        "n": 80,
+        "seed_stable_core": [
+          299
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6333,
+        "resid_ba_range": 0.0375,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6375,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.625,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.6375,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.6125,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.65,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.6375,
+            "n_nz": 1,
+            "selected_indices": [
+              299
+            ]
+          }
+        ]
+      }
+    ],
+    "n_timepoints_tested": 7,
+    "n_timepoints_skipped": 0,
+    "n_no_signal_timepoints": 0,
+    "no_signal_timepoint_labels": [],
+    "n_signal_bearing_timepoints": 7,
+    "position_stable_across_signal_bearing_timepoints": [],
+    "union_of_signal_bearing_timepoint_cores": [
+      299
+    ],
+    "_interpretation": "Computed only over signal-bearing timepoints (at least one of 6 seeds selected a nonzero coefficient) -- no_signal_timepoint_labels lists which timepoints were excluded and why (all 6 seeds selected zero coefficients, i.e. chance-level accuracy, not a different position). position_stable_across_signal_bearing_timepoints nonempty means that index was seed-stably selected at every timepoint that had any signal at all -- the position does not shift. Empty with a nonempty union means the position moves across signal-bearing timepoints -- a real trajectory. A signal-bearing timepoint can still have an empty OWN seed_stable_core (check all_seeds_selected_zero==False with seed_stable_core==[] in the trajectory) -- that means real signal was present (resid_ba above chance) but seeds disagreed on the exact position, itself worth reporting, not the same as no signal at all."
+  },
+  "kuentzelmann/yH2AX/scaleC_h1/lambda1": {
+    "label": "kuentzelmann/yH2AX/scaleC_h1/lambda1",
+    "trajectory": [
+      {
+        "timepoint": "0.08h",
+        "n": 50,
+        "seed_stable_core": [
+          250,
+          294
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6172,
+        "resid_ba_range": 0.0717,
+        "mean_pairwise_jaccard": 0.8889,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.5933333333333334,
+            "n_nz": 2,
+            "selected_indices": [
+              250,
+              294
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6,
+            "n_nz": 2,
+            "selected_indices": [
+              250,
+              294
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.6116666666666667,
+            "n_nz": 3,
+            "selected_indices": [
+              250,
+              251,
+              294
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.61,
+            "n_nz": 2,
+            "selected_indices": [
+              250,
+              294
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6233333333333333,
+            "n_nz": 2,
+            "selected_indices": [
+              250,
+              294
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.665,
+            "n_nz": 2,
+            "selected_indices": [
+              250,
+              294
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "0.5h",
+        "n": 47,
+        "seed_stable_core": [],
+        "n_informative_seeds": 5,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.5408,
+        "resid_ba_range": 0.11,
+        "mean_pairwise_jaccard": 0.4,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.525,
+            "n_nz": 1,
+            "selected_indices": [
+              280
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5900000000000001,
+            "n_nz": 2,
+            "selected_indices": [
+              160,
+              281
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.51,
+            "n_nz": 1,
+            "selected_indices": [
+              280
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.51,
+            "n_nz": 1,
+            "selected_indices": [
+              280
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.61,
+            "n_nz": 1,
+            "selected_indices": [
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "1h",
+        "n": 51,
+        "seed_stable_core": [
+          155,
+          164
+        ],
+        "n_informative_seeds": 5,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.5544,
+        "resid_ba_range": 0.0933,
+        "mean_pairwise_jaccard": 0.4311,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.5933333333333334,
+            "n_nz": 4,
+            "selected_indices": [
+              155,
+              164,
+              212,
+              255
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5733333333333334,
+            "n_nz": 2,
+            "selected_indices": [
+              155,
+              164
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5366666666666667,
+            "n_nz": 3,
+            "selected_indices": [
+              155,
+              156,
+              164
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.5533333333333333,
+            "n_nz": 3,
+            "selected_indices": [
+              155,
+              156,
+              164
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.5700000000000001,
+            "n_nz": 2,
+            "selected_indices": [
+              155,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "24h",
+        "n": 45,
+        "seed_stable_core": [
+          266
+        ],
+        "n_informative_seeds": 4,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.5092,
+        "resid_ba_range": 0.035,
+        "mean_pairwise_jaccard": 0.4667,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.505,
+            "n_nz": 1,
+            "selected_indices": [
+              266
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.505,
+            "n_nz": 1,
+            "selected_indices": [
+              266
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.505,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.5050000000000001,
+            "n_nz": 1,
+            "selected_indices": [
+              266
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.5349999999999999,
+            "n_nz": 1,
+            "selected_indices": [
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "4h",
+        "n": 41,
+        "seed_stable_core": [],
+        "n_informative_seeds": 0,
+        "all_seeds_selected_zero": true,
+        "resid_ba_mean": 0.5,
+        "resid_ba_range": 0.0,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.5,
+            "n_nz": 0,
+            "selected_indices": []
+          }
+        ]
+      },
+      {
+        "timepoint": "8h",
+        "n": 50,
+        "seed_stable_core": [
+          276
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6092,
+        "resid_ba_range": 0.1383,
+        "mean_pairwise_jaccard": 0.7333,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6183333333333334,
+            "n_nz": 2,
+            "selected_indices": [
+              162,
+              276
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.54,
+            "n_nz": 1,
+            "selected_indices": [
+              276
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.54,
+            "n_nz": 1,
+            "selected_indices": [
+              276
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.6433333333333333,
+            "n_nz": 2,
+            "selected_indices": [
+              162,
+              276
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6783333333333333,
+            "n_nz": 2,
+            "selected_indices": [
+              162,
+              276
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.635,
+            "n_nz": 2,
+            "selected_indices": [
+              162,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "control",
+        "n": 42,
+        "seed_stable_core": [
+          172
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.68,
+        "resid_ba_range": 0.095,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.655,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.7,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.735,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.64,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.65,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.7,
+            "n_nz": 1,
+            "selected_indices": [
+              172
+            ]
+          }
+        ]
+      }
+    ],
+    "n_timepoints_tested": 7,
+    "n_timepoints_skipped": 0,
+    "n_no_signal_timepoints": 1,
+    "no_signal_timepoint_labels": [
+      "4h"
+    ],
+    "n_signal_bearing_timepoints": 6,
+    "position_stable_across_signal_bearing_timepoints": [],
+    "union_of_signal_bearing_timepoint_cores": [
+      155,
+      164,
+      172,
+      250,
+      266,
+      276,
+      294
+    ],
+    "_interpretation": "Computed only over signal-bearing timepoints (at least one of 6 seeds selected a nonzero coefficient) -- no_signal_timepoint_labels lists which timepoints were excluded and why (all 6 seeds selected zero coefficients, i.e. chance-level accuracy, not a different position). position_stable_across_signal_bearing_timepoints nonempty means that index was seed-stably selected at every timepoint that had any signal at all -- the position does not shift. Empty with a nonempty union means the position moves across signal-bearing timepoints -- a real trajectory. A signal-bearing timepoint can still have an empty OWN seed_stable_core (check all_seeds_selected_zero==False with seed_stable_core==[] in the trajectory) -- that means real signal was present (resid_ba above chance) but seeds disagreed on the exact position, itself worth reporting, not the same as no signal at all."
+  },
+  "hahn/yH2AX/noise_h1/lambda2": {
+    "label": "hahn/yH2AX/noise_h1/lambda2",
+    "trajectory": [
+      {
+        "timepoint": "0.16h",
+        "n": 79,
+        "seed_stable_core": [
+          164,
+          271,
+          287
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.7929,
+        "resid_ba_range": 0.075,
+        "mean_pairwise_jaccard": 1.0,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.825,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.7839285714285714,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.8071428571428572,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.7910714285714285,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.8,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.75,
+            "n_nz": 3,
+            "selected_indices": [
+              164,
+              271,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "0.5h",
+        "n": 83,
+        "seed_stable_core": [],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.708,
+        "resid_ba_range": 0.0397,
+        "mean_pairwise_jaccard": 0.4444,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6974206349206349,
+            "n_nz": 3,
+            "selected_indices": [
+              244,
+              245,
+              255
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.7134920634920634,
+            "n_nz": 1,
+            "selected_indices": [
+              248
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.7134920634920634,
+            "n_nz": 1,
+            "selected_indices": [
+              248
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.7259920634920635,
+            "n_nz": 2,
+            "selected_indices": [
+              245,
+              255
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6863095238095238,
+            "n_nz": 1,
+            "selected_indices": [
+              248
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.7113095238095238,
+            "n_nz": 1,
+            "selected_indices": [
+              248
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "1h",
+        "n": 78,
+        "seed_stable_core": [
+          262
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.567,
+        "resid_ba_range": 0.0405,
+        "mean_pairwise_jaccard": 0.7333,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.5640873015873016,
+            "n_nz": 1,
+            "selected_indices": [
+              262
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.5613095238095238,
+            "n_nz": 1,
+            "selected_indices": [
+              262
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.5694444444444444,
+            "n_nz": 2,
+            "selected_indices": [
+              260,
+              262
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5652777777777779,
+            "n_nz": 1,
+            "selected_indices": [
+              262
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.5507936507936508,
+            "n_nz": 2,
+            "selected_indices": [
+              260,
+              262
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.5912698412698412,
+            "n_nz": 1,
+            "selected_indices": [
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "24h",
+        "n": 80,
+        "seed_stable_core": [
+          269
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.8354,
+        "resid_ba_range": 0.05,
+        "mean_pairwise_jaccard": 0.7,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.85,
+            "n_nz": 2,
+            "selected_indices": [
+              258,
+              269
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.8,
+            "n_nz": 1,
+            "selected_indices": [
+              269
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.8375,
+            "n_nz": 2,
+            "selected_indices": [
+              258,
+              269
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.825,
+            "n_nz": 1,
+            "selected_indices": [
+              269
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.85,
+            "n_nz": 2,
+            "selected_indices": [
+              258,
+              269
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.85,
+            "n_nz": 1,
+            "selected_indices": [
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "2h",
+        "n": 75,
+        "seed_stable_core": [
+          243
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.7747,
+        "resid_ba_range": 0.025,
+        "mean_pairwise_jaccard": 0.7333,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.7732142857142857,
+            "n_nz": 1,
+            "selected_indices": [
+              243
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.7750000000000001,
+            "n_nz": 2,
+            "selected_indices": [
+              243,
+              248
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.7625,
+            "n_nz": 2,
+            "selected_indices": [
+              243,
+              248
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.7875000000000002,
+            "n_nz": 1,
+            "selected_indices": [
+              243
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.7750000000000001,
+            "n_nz": 1,
+            "selected_indices": [
+              243
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.775,
+            "n_nz": 1,
+            "selected_indices": [
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "3h",
+        "n": 75,
+        "seed_stable_core": [
+          166,
+          182
+        ],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6318,
+        "resid_ba_range": 0.0609,
+        "mean_pairwise_jaccard": 0.7333,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6503968253968255,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              264
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.6470238095238094,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              263
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.620436507936508,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              264
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.5894841269841271,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              263
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6503968253968254,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              263
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.6333333333333333,
+            "n_nz": 3,
+            "selected_indices": [
+              166,
+              182,
+              263
+            ]
+          }
+        ]
+      },
+      {
+        "timepoint": "48h",
+        "n": 80,
+        "seed_stable_core": [],
+        "n_informative_seeds": 6,
+        "all_seeds_selected_zero": false,
+        "resid_ba_mean": 0.6229,
+        "resid_ba_range": 0.05,
+        "mean_pairwise_jaccard": 0.5333,
+        "per_seed": [
+          {
+            "seed": 42,
+            "resid_ba": 0.6125,
+            "n_nz": 1,
+            "selected_indices": [
+              281
+            ]
+          },
+          {
+            "seed": 11,
+            "resid_ba": 0.65,
+            "n_nz": 2,
+            "selected_indices": [
+              275,
+              284
+            ]
+          },
+          {
+            "seed": 22,
+            "resid_ba": 0.6375,
+            "n_nz": 1,
+            "selected_indices": [
+              281
+            ]
+          },
+          {
+            "seed": 33,
+            "resid_ba": 0.6,
+            "n_nz": 1,
+            "selected_indices": [
+              281
+            ]
+          },
+          {
+            "seed": 44,
+            "resid_ba": 0.6125,
+            "n_nz": 1,
+            "selected_indices": [
+              281
+            ]
+          },
+          {
+            "seed": 55,
+            "resid_ba": 0.625,
+            "n_nz": 2,
+            "selected_indices": [
+              279,
+              281
+            ]
+          }
+        ]
+      }
+    ],
+    "n_timepoints_tested": 7,
+    "n_timepoints_skipped": 0,
+    "n_no_signal_timepoints": 0,
+    "no_signal_timepoint_labels": [],
+    "n_signal_bearing_timepoints": 7,
+    "position_stable_across_signal_bearing_timepoints": [],
+    "union_of_signal_bearing_timepoint_cores": [
+      164,
+      166,
+      182,
+      243,
+      262,
+      269,
+      271,
+      287
+    ],
+    "_interpretation": "Computed only over signal-bearing timepoints (at least one of 6 seeds selected a nonzero coefficient) -- no_signal_timepoint_labels lists which timepoints were excluded and why (all 6 seeds selected zero coefficients, i.e. chance-level accuracy, not a different position). position_stable_across_signal_bearing_timepoints nonempty means that index was seed-stably selected at every timepoint that had any signal at all -- the position does not shift. Empty with a nonempty union means the position moves across signal-bearing timepoints -- a real trajectory. A signal-bearing timepoint can still have an empty OWN seed_stable_core (check all_seeds_selected_zero==False with seed_stable_core==[] in the trajectory) -- that means real signal was present (resid_ba above chance) but seeds disagreed on the exact position, itself worth reporting, not the same as no signal at all."
+  }
+}

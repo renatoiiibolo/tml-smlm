@@ -1,0 +1,18 @@
+step12_sparse_localization_coupling — summary
+======================================================================
+
+hahn/Mre11-yH2AX/scaleC_h0/lambda1: n_pairs=550 core=[299]
+  raw pooled: rho=0.3458 p=0.0
+  timepoint-resid: rho=0.3289 p=0.0
+  timepoint+count-resid: rho=0.3048 p=0.0
+
+kuentzelmann/yH2AX-53BP1/scaleC_h1/lambda1: n_pairs=326 core=[218]
+  raw pooled: rho=0.2857 p=0.0
+  timepoint-resid: rho=0.2758 p=0.0
+  timepoint+count-resid: rho=0.2753 p=0.0
+
+hahn/yH2AX-Mre11/noise_h1/lambda2: n_pairs=550 core=[101, 140, 157, 299]
+  raw pooled: rho=0.1301 p=0.002227
+  timepoint-resid: rho=0.1388 p=0.001101
+  timepoint+count-resid: rho=0.1531 p=0.000313
+

@@ -1,0 +1,25 @@
+step13_count_nonlinearity_diagnostic — summary
+======================================================================
+
+Archive-wide: 12 features flagged, 8 closed by a quadratic term, 4 still open after it
+
+kuentzelmann/53BP1: 21 meaningful, 4 flagged, 2 closed, 2 still open
+    [flagged] scaleB_h0_betti_var: linear_resid_rho=-0.7468 quad_resid_rho=-0.1695 closed=True
+    [flagged] scaleB_h1_betti_mean: linear_resid_rho=-0.5197 quad_resid_rho=-0.4807 closed=False
+    [flagged] scaleB_h1_betti_var: linear_resid_rho=-0.6075 quad_resid_rho=-0.4982 closed=False
+    [flagged] noise_h0_betti_var: linear_resid_rho=0.3225 quad_resid_rho=0.0383 closed=True
+
+kuentzelmann/yH2AX: 19 meaningful, 5 flagged, 5 closed, 0 still open
+    [flagged] scaleB_h0_betti_var: linear_resid_rho=-0.844 quad_resid_rho=0.0618 closed=True
+    [flagged] scaleC_h0_betti_mean: linear_resid_rho=0.3147 quad_resid_rho=0.1119 closed=True
+    [flagged] scaleC_h0_betti_var: linear_resid_rho=0.3325 quad_resid_rho=0.2186 closed=True
+    [flagged] noise_h0_betti_mean: linear_resid_rho=0.6157 quad_resid_rho=0.2381 closed=True
+    [flagged] noise_h0_betti_var: linear_resid_rho=0.5924 quad_resid_rho=-0.0222 closed=True
+
+hahn/Mre11: 14 meaningful, 1 flagged, 1 closed, 0 still open
+    [flagged] noise_h1_betti_var: linear_resid_rho=0.3846 quad_resid_rho=0.118 closed=True
+
+hahn/yH2AX: 17 meaningful, 2 flagged, 0 closed, 2 still open
+    [flagged] scaleB_h0_betti_var: linear_resid_rho=-0.8378 quad_resid_rho=-0.4016 closed=False
+    [flagged] scaleB_h1_betti_var: linear_resid_rho=-0.7412 quad_resid_rho=-0.3825 closed=False
+

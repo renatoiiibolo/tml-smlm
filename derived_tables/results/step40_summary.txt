@@ -1,0 +1,40 @@
+step40_fixed_grid_view1: Spearman correlation of View 1 descriptors with nuclear size on the grid of step 1 and on fixed grids
+====================================================================================================
+rho with the log masked area / the nucleus diagonal / the count. stored = grid of step 1 (nucleus diagonal); fixed grids in nm (Betti / landscape).
+
+hahn / Mre11 (n = 550)
+  h0_betti_mean            stored area  0.43 diag  0.32 count  0.76 | 4000/2000: area  0.78 diag  0.74 count  0.76 | 2000/1000: area  0.78 diag  0.75 count  0.76
+  h0_betti_var             stored area  0.43 diag  0.36 count  0.83 | 4000/2000: area  0.59 diag  0.56 count  0.87 | 2000/1000: area  0.57 diag  0.53 count  0.87
+  h1_betti_mean            stored area  0.39 diag  0.32 count  0.80 | 4000/2000: area  0.73 diag  0.69 count  0.77 | 2000/1000: area  0.71 diag  0.68 count  0.78
+  h1_betti_var             stored area  0.37 diag  0.33 count  0.82 | 4000/2000: area  0.50 diag  0.47 count  0.83 | 2000/1000: area  0.41 diag  0.39 count  0.82
+  h1_landscape_peak        stored area  0.52 diag  0.50 count -0.15 | 4000/2000: area  0.50 diag  0.49 count -0.12 | 2000/1000: area  0.01 diag -0.02 count  0.06
+  h1_landscape_integral    stored area  0.55 diag  0.51 count -0.02 | 4000/2000: area  0.46 diag  0.41 count  0.16 | 2000/1000: area -0.22 diag -0.24 count  0.50
+  descriptors with |rho| with the area above 0.3: {'stored': 6, '4000/2000': 6, '2000/1000': 4} of 6; fixed grid higher than stored: {'4000/2000': 4, '2000/1000': 4}
+
+hahn / yH2AX (n = 550)
+  h0_betti_mean            stored area  0.33 diag  0.23 count  0.29 | 4000/2000: area  0.80 diag  0.77 count  0.69 | 2000/1000: area  0.80 diag  0.77 count  0.69
+  h0_betti_var             stored area  0.36 diag  0.30 count  0.40 | 4000/2000: area  0.63 diag  0.61 count  0.73 | 2000/1000: area  0.60 diag  0.58 count  0.73
+  h1_betti_mean            stored area  0.31 diag  0.24 count  0.36 | 4000/2000: area  0.71 diag  0.68 count  0.60 | 2000/1000: area  0.70 diag  0.67 count  0.60
+  h1_betti_var             stored area  0.34 diag  0.31 count  0.34 | 4000/2000: area  0.47 diag  0.45 count  0.41 | 2000/1000: area  0.39 diag  0.37 count  0.35
+  h1_landscape_peak        stored area  0.45 diag  0.43 count  0.13 | 4000/2000: area  0.45 diag  0.43 count  0.12 | 2000/1000: area  0.14 diag  0.13 count  0.13
+  h1_landscape_integral    stored area  0.50 diag  0.48 count  0.21 | 4000/2000: area  0.45 diag  0.41 count  0.37 | 2000/1000: area -0.33 diag -0.33 count  0.15
+  descriptors with |rho| with the area above 0.3: {'stored': 6, '4000/2000': 6, '2000/1000': 5} of 6; fixed grid higher than stored: {'4000/2000': 5, '2000/1000': 4}
+
+kuentzelmann / 53BP1 (n = 326)
+  h0_betti_mean            stored area -0.01 diag -0.13 count  0.59 | 4000/2000: area  0.46 diag  0.39 count  0.72 | 2000/1000: area  0.46 diag  0.39 count  0.72
+  h0_betti_var             stored area  0.08 diag -0.00 count  0.70 | 4000/2000: area  0.33 diag  0.28 count  0.80 | 2000/1000: area  0.31 diag  0.26 count  0.80
+  h1_betti_mean            stored area  0.00 diag -0.10 count  0.63 | 4000/2000: area  0.39 diag  0.32 count  0.72 | 2000/1000: area  0.38 diag  0.31 count  0.71
+  h1_betti_var             stored area  0.08 diag  0.02 count  0.67 | 4000/2000: area  0.21 diag  0.15 count  0.68 | 2000/1000: area  0.16 diag  0.11 count  0.65
+  h1_landscape_peak        stored area  0.26 diag  0.24 count -0.20 | 4000/2000: area  0.26 diag  0.23 count -0.17 | 2000/1000: area  0.23 diag  0.17 count  0.11
+  h1_landscape_integral    stored area  0.33 diag  0.31 count  0.07 | 4000/2000: area  0.35 diag  0.33 count  0.19 | 2000/1000: area -0.05 diag -0.03 count  0.51
+  descriptors with |rho| with the area above 0.3: {'stored': 1, '4000/2000': 4, '2000/1000': 3} of 6; fixed grid higher than stored: {'4000/2000': 6, '2000/1000': 4}
+
+kuentzelmann / yH2AX (n = 326)
+  h0_betti_mean            stored area  0.12 diag  0.07 count  0.81 | 4000/2000: area  0.41 diag  0.38 count  0.84 | 2000/1000: area  0.41 diag  0.38 count  0.83
+  h0_betti_var             stored area  0.17 diag  0.16 count  0.89 | 4000/2000: area  0.28 diag  0.28 count  0.90 | 2000/1000: area  0.26 diag  0.27 count  0.90
+  h1_betti_mean            stored area  0.08 diag  0.03 count  0.79 | 4000/2000: area  0.36 diag  0.33 count  0.83 | 2000/1000: area  0.32 diag  0.30 count  0.85
+  h1_betti_var             stored area  0.15 diag  0.12 count  0.82 | 4000/2000: area  0.22 diag  0.21 count  0.83 | 2000/1000: area  0.18 diag  0.17 count  0.79
+  h1_landscape_peak        stored area  0.12 diag  0.08 count -0.46 | 4000/2000: area  0.16 diag  0.12 count -0.38 | 2000/1000: area -0.07 diag -0.07 count  0.19
+  h1_landscape_integral    stored area  0.32 diag  0.26 count -0.17 | 4000/2000: area  0.27 diag  0.24 count  0.19 | 2000/1000: area  0.02 diag  0.04 count  0.72
+  descriptors with |rho| with the area above 0.3: {'stored': 1, '4000/2000': 2, '2000/1000': 2} of 6; fixed grid higher than stored: {'4000/2000': 5, '2000/1000': 4}
+

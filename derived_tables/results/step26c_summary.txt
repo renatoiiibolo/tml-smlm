@@ -1,0 +1,56 @@
+step26c_capped_count_adjustment: summary
+======================================================================
+
+Overlap of the two groups of a test in m = min(n_localisations, 2,000), and AUC of the difference in m
+  A hahn/Mre11: median m 2000 and 2000; inside the other range 0.986 and 1.0; AUC 0.5 (log 0.5)
+  A hahn/yH2AX: median m 2000 and 2000; inside the other range 0.852 and 1.0; AUC 0.504 (log 0.504)
+  A kuentzelmann/53BP1: median m 2000 and 2000; inside the other range 1.0 and 0.993; AUC 0.503 (log 0.503)
+  A kuentzelmann/yH2AX: median m 2000 and 2000; inside the other range 1.0 and 0.978; AUC 0.521 (log 0.519)
+  B hahn/HGF/Mre11: median m 2000 and 2000; inside the other range 1.0 and 0.986; AUC 0.503 (log 0.503)
+  B hahn/HGF/yH2AX: median m 2000 and 2000; inside the other range 1.0 and 0.852; AUC 0.495 (log 0.495)
+  B hahn/MCF7/Mre11: median m 2000 and 2000; inside the other range 0.993 and 1.0; AUC 0.5 (log 0.5)
+  B hahn/MCF7/yH2AX: median m 2000 and 2000; inside the other range 0.986 and 1.0; AUC 0.5 (log 0.5)
+  B kuentzelmann/NHDF/53BP1: median m 2000 and 2000; inside the other range 1.0 and 0.89; AUC 0.452 (log 0.452)
+  B kuentzelmann/NHDF/yH2AX: median m 2000 and 2000; inside the other range 1.0 and 0.966; AUC 0.597 (log 0.598)
+  B kuentzelmann/U87/53BP1: median m 244 and 2000; inside the other range 0.5 and 0.029; AUC 0.968 (log 0.974)
+  B kuentzelmann/U87/yH2AX: median m 354 and 2000; inside the other range 0.773 and 0.309; AUC 0.83 (log 0.875)
+
+Section A: T1 p, and timepoints with p < 0.05, under the two adjustments on m
+  hahn/Mre11 capped: T1 p 0.1159; T3 ['24h', '3h']
+  hahn/Mre11 capped_log: T1 p 0.1848; T3 ['0.5h', '1h', '48h']
+  hahn/Mre11 at_cap_only: T1 p 0.3986; T3 ['0.16h', '1h', '24h', '3h']
+  hahn/yH2AX capped: T1 p 0.5604; T3 ['1h', '3h']
+  hahn/yH2AX capped_log: T1 p 0.8342; T3 ['1h', '3h']
+  hahn/yH2AX at_cap_only: T1 p 0.000999; T3 ['0.5h', '1h', '24h', '3h', '48h']
+  kuentzelmann/53BP1 capped: T1 p 0.996; T3 []
+  kuentzelmann/53BP1 capped_log: T1 p 0.987; T3 []
+  kuentzelmann/53BP1 at_cap_only: T1 p 0.06294; T3 ['0.08h', '4h', '8h']
+  kuentzelmann/yH2AX capped: T1 p 0.8232; T3 []
+  kuentzelmann/yH2AX capped_log: T1 p 0.6903; T3 ['8h']
+  kuentzelmann/yH2AX at_cap_only: T1 p 0.7892; T3 ['8h']
+
+Section B: timepoints surviving Holm correction under the two adjustments on m
+  hahn/HGF/Mre11 capped: []
+  hahn/HGF/Mre11 capped_log: []
+  hahn/HGF/Mre11 at_cap_only: []
+  hahn/HGF/yH2AX capped: ['1h']
+  hahn/HGF/yH2AX capped_log: ['1h']
+  hahn/HGF/yH2AX at_cap_only: ['0.5h', '1h', '2h', '48h']
+  hahn/MCF7/Mre11 capped: []
+  hahn/MCF7/Mre11 capped_log: ['3h']
+  hahn/MCF7/Mre11 at_cap_only: ['1h']
+  hahn/MCF7/yH2AX capped: []
+  hahn/MCF7/yH2AX capped_log: []
+  hahn/MCF7/yH2AX at_cap_only: ['24h', '2h', '48h']
+  kuentzelmann/NHDF/53BP1 capped: []
+  kuentzelmann/NHDF/53BP1 capped_log: []
+  kuentzelmann/NHDF/53BP1 at_cap_only: ['0.08h', '0.5h', '1h', '8h']
+  kuentzelmann/NHDF/yH2AX capped: []
+  kuentzelmann/NHDF/yH2AX capped_log: []
+  kuentzelmann/NHDF/yH2AX at_cap_only: []
+  kuentzelmann/U87/53BP1 capped: ['4h']
+  kuentzelmann/U87/53BP1 capped_log: ['0.5h', '1h']
+  kuentzelmann/U87/53BP1 at_cap_only: not testable, 0 unirradiated nuclei at the cap
+  kuentzelmann/U87/yH2AX capped: []
+  kuentzelmann/U87/yH2AX capped_log: []
+  kuentzelmann/U87/yH2AX at_cap_only: not testable, 0 unirradiated nuclei at the cap

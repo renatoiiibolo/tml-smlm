@@ -1,0 +1,51 @@
+step5_temporal_probes — summary
+======================================================================
+
+[PROBE 1 — leading-feature temporal trajectory]
+  kuentzelmann/53BP1/scaleC_h0_betti_var: F=2.6744 p=0.022231 holm_adj=0.022231 sig=True
+  kuentzelmann/53BP1/scaleC_h0_betti_mean: F=4.1376 p=0.001224 holm_adj=0.002448 sig=True
+  kuentzelmann/53BP1/noise_h1_betti_var: F=6.987 p=4e-06 holm_adj=1.6e-05 sig=True
+  kuentzelmann/53BP1/scaleC_h1_betti_mean: F=7.865 p=1e-06 holm_adj=5e-06 sig=True
+  kuentzelmann/53BP1/noise_h1_betti_mean: F=5.3948 p=9.5e-05 holm_adj=0.000285 sig=True
+  kuentzelmann/yH2AX/noise_h1_betti_var: F=4.3845 p=0.000743 holm_adj=0.002972 sig=True
+  kuentzelmann/yH2AX/scaleC_h1_landscape_peak_t: F=1.4124 p=0.219892 holm_adj=0.219892 sig=False
+  kuentzelmann/yH2AX/scaleC_h1_betti_var: F=8.821 p=0.0 holm_adj=0.0 sig=True
+  kuentzelmann/yH2AX/scaleC_h1_landscape_integral: F=2.5011 p=0.030979 holm_adj=0.092937 sig=False
+  kuentzelmann/yH2AX/noise_h1_landscape_integral: F=2.4773 p=0.032416 holm_adj=0.092937 sig=False
+  hahn/Mre11/scaleC_h0_landscape_integral: F=0.8275 p=0.549406 holm_adj=1.0 sig=False
+  hahn/Mre11/scaleC_h0_betti_var: F=0.9942 p=0.42949 holm_adj=1.0 sig=False
+  hahn/Mre11/scaleC_h0_persistent_entropy: F=1.0738 p=0.378459 holm_adj=1.0 sig=False
+  hahn/Mre11/scaleC_h0_landscape_peak_t: F=0.8122 p=0.561207 holm_adj=1.0 sig=False
+  hahn/Mre11/scaleC_h1_landscape_peak_t: F=2.6763 p=0.015378 holm_adj=0.07689 sig=False
+  hahn/yH2AX/scaleC_h0_betti_var: F=210.235 p=0.0 holm_adj=0.0 sig=True
+  hahn/yH2AX/noise_h0_landscape_integral: F=50.0811 p=0.0 holm_adj=0.0 sig=True
+  hahn/yH2AX/scaleC_h0_landscape_integral: F=35.5572 p=0.0 holm_adj=0.0 sig=True
+  hahn/yH2AX/scaleA_h1_landscape_peak_t_mean: F=8.7455 p=0.0 holm_adj=0.0 sig=True
+  hahn/yH2AX/scaleA_h0_betti_mean_mean: F=9.6286 p=0.0 holm_adj=0.0 sig=True
+
+[PROBE 2 — kuentzelmann/yH2AX at flagged timepoints (1h, 4h)]
+  noise_h1_betti_var: F=4.3845 p=0.000743 holm_adj=0.002972 sig=True
+      NHDF @ 1h: mean=-6.171 (n=25)
+      NHDF @ 4h: mean=-3.812 (n=21)
+      U87 @ 1h: mean=-3.931 (n=26)
+      U87 @ 4h: mean=22.42 (n=20)
+  scaleC_h1_landscape_peak_t: F=1.4124 p=0.219892 holm_adj=0.219892 sig=False
+      NHDF @ 1h: mean=76.47 (n=25)
+      NHDF @ 4h: mean=-134.8 (n=21)
+      U87 @ 1h: mean=89.31 (n=26)
+      U87 @ 4h: mean=-228.5 (n=20)
+  scaleC_h1_betti_var: F=8.821 p=0.0 holm_adj=0.0 sig=True
+      NHDF @ 1h: mean=-4.795 (n=25)
+      NHDF @ 4h: mean=-2.372 (n=21)
+      U87 @ 1h: mean=-1.407 (n=26)
+      U87 @ 4h: mean=16.78 (n=20)
+  scaleC_h1_landscape_integral: F=2.5011 p=0.030979 holm_adj=0.092937 sig=False
+      NHDF @ 1h: mean=7.68e+04 (n=25)
+      NHDF @ 4h: mean=-1.121e+05 (n=21)
+      U87 @ 1h: mean=7235 (n=26)
+      U87 @ 4h: mean=-6.515e+04 (n=20)
+  noise_h1_landscape_integral: F=2.4773 p=0.032416 holm_adj=0.092937 sig=False
+      NHDF @ 1h: mean=3.513e+04 (n=25)
+      NHDF @ 4h: mean=-8.792e+04 (n=21)
+      U87 @ 1h: mean=1.28e+04 (n=26)
+      U87 @ 4h: mean=-5.532e+04 (n=20)

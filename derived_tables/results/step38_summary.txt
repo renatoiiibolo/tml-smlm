@@ -1,0 +1,31 @@
+step38_sliced_wasserstein_replication: the 82 tests of step 27g with the sliced Wasserstein distance (L1, 100 angles)
+====================================================================================================
+999 permutations; ten-bin call: identified and (B) Holm-significant within the stratum or (A) p < 0.05; state of the count null in step 27g: IN*.
+
+Tests compared: 82; same call: 74 (0.902); called with W2: 46, with the sliced distance: 50; rank correlation of the ten-bin p-values: 0.933; replicates (at least 0.9 same call): True.
+
+Flips:
+  A/hahn/yH2AX/2h: W2 not called, sliced called; p W2 0.068, sliced 0.012
+  A/kuentzelmann/53BP1/1h: W2 called, sliced not called; p W2 0.034, sliced 0.092
+  A/kuentzelmann/53BP1/4h: W2 not called, sliced called; p W2 0.135, sliced 0.010
+  B/hahn/HGF/Mre11/48h: W2 not called, sliced called; p W2 0.063, sliced 0.007
+  B/hahn/MCF7/Mre11/0.5h: W2 not called, sliced called; p W2 0.081, sliced 0.006
+  B/hahn/MCF7/Mre11/24h: W2 called, sliced not called; p W2 0.009, sliced 0.150
+  B/hahn/MCF7/yH2AX/0.5h: W2 not called, sliced called; p W2 0.085, sliced 0.002
+  B/kuentzelmann/NHDF/yH2AX/1h: W2 not called, sliced called; p W2 0.196, sliced 0.009
+
+Holm survivors, section B (ten bins), sliced / W2:
+  kuentzelmann/NHDF/53BP1: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] / ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/NHDF/yH2AX: ['1h', '4h', '8h'] / ['4h', '8h']
+  kuentzelmann/U87/53BP1: [] / []
+  kuentzelmann/U87/yH2AX: ['4h'] / []
+  hahn/HGF/Mre11: ['48h'] / []
+  hahn/HGF/yH2AX: ['0.5h', '1h', '2h', '3h', '48h'] / ['0.5h', '1h', '2h', '3h', '48h']
+  hahn/MCF7/Mre11: ['0.16h', '0.5h', '1h', '2h', '3h', '48h'] / ['0.16h', '1h', '24h', '2h', '3h', '48h']
+  hahn/MCF7/yH2AX: ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.16h', '1h', '24h', '2h', '3h', '48h']
+
+p < 0.05 per timepoint, section A (ten bins, identified), sliced / W2:
+  hahn/Mre11: ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']
+  hahn/yH2AX: ['0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.5h', '1h', '24h', '3h', '48h']
+  kuentzelmann/53BP1: ['0.08h', '4h', '8h'] / ['0.08h', '1h', '8h']
+  kuentzelmann/yH2AX: ['0.08h', '0.5h', '1h', '8h'] / ['0.08h', '0.5h', '1h', '8h']

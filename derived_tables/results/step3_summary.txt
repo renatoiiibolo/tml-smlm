@@ -1,0 +1,59 @@
+step3_primary_analysis — summary
+======================================================================
+
+SOURCE: kuentzelmann  (heavy-ion)
+------------------------------------------------------------
+  [FULL POPULATION]
+    Marker: 53BP1
+      [scale_B] raw=0.6766 resid=0.6727 Wilcoxon-p=0.391 perm-p=0 OOB=0.6667 flag=False
+      [scale_C] raw=0.6680 resid=0.7128 Wilcoxon-p=8.37e-05 perm-p=0 OOB=0.7116 flag=False
+      [scale_C_noise] raw=0.7307 resid=0.7307 Wilcoxon-p=0.97 perm-p=0 OOB=0.7118 flag=False
+      [all_scales] raw=0.7460 resid=0.7448 Wilcoxon-p=0.924 perm-p=0 OOB=0.7453 flag=False
+    Marker: yH2AX
+      [scale_B] raw=0.6862 resid=0.6807 Wilcoxon-p=0.0712 perm-p=0 OOB=0.7073 flag=False
+      [scale_C] raw=0.6295 resid=0.6579 Wilcoxon-p=0.011 perm-p=0 OOB=0.6532 flag=False
+      [scale_C_noise] raw=0.6755 resid=0.6742 Wilcoxon-p=0.564 perm-p=0 OOB=0.6773 flag=False
+      [all_scales] raw=0.6914 resid=0.6812 Wilcoxon-p=0.0191 perm-p=0 OOB=0.6746 flag=False
+  [IRRADIATED ONLY]
+    Marker: 53BP1
+      [scale_B] raw=0.6518 resid=0.6418 Wilcoxon-p=0.0505 perm-p=0 OOB=0.6464 flag=False
+      [scale_C] raw=0.6235 resid=0.6886 Wilcoxon-p=8.72e-07 perm-p=0 OOB=0.7140 flag=False
+      [scale_C_noise] raw=0.6990 resid=0.7052 Wilcoxon-p=0.479 perm-p=0 OOB=0.7072 flag=False
+      [all_scales] raw=0.7181 resid=0.7231 Wilcoxon-p=0.362 perm-p=0 OOB=0.7036 flag=False
+    Marker: yH2AX
+      [scale_B] raw=0.6922 resid=0.6896 Wilcoxon-p=0.4 perm-p=0 OOB=0.6891 flag=False
+      [scale_C] raw=0.6126 resid=0.6402 Wilcoxon-p=0.00777 perm-p=0 OOB=0.6329 flag=False
+      [scale_C_noise] raw=0.6485 resid=0.6404 Wilcoxon-p=0.216 perm-p=0 OOB=0.6440 flag=False
+      [all_scales] raw=0.6804 resid=0.6769 Wilcoxon-p=0.296 perm-p=0 OOB=0.6684 flag=False
+
+SOURCE: hahn  (photon)
+------------------------------------------------------------
+  [FULL POPULATION]
+    Marker: Mre11
+      [scale_B] raw=0.6428 resid=0.6467 Wilcoxon-p=0.209 perm-p=0 OOB=0.6086 flag=False
+      [scale_C] raw=0.7122 resid=0.8169 Wilcoxon-p=1.78e-15 perm-p=0 OOB=0.8180 flag=False
+      [scale_C_noise] raw=0.7452 resid=0.8330 Wilcoxon-p=8.03e-10 perm-p=0 OOB=0.8395 flag=False
+      [all_scales] raw=0.8032 resid=0.8391 Wilcoxon-p=7.14e-09 perm-p=0 OOB=0.8269 flag=False
+    Marker: yH2AX
+      [scale_B] raw=0.7102 resid=0.7354 Wilcoxon-p=5.57e-06 perm-p=0 OOB=0.7420 flag=False
+      [scale_C] raw=0.8344 resid=0.8596 Wilcoxon-p=6.83e-05 perm-p=0 OOB=0.8524 flag=False
+      [scale_C_noise] raw=0.8520 resid=0.8894 Wilcoxon-p=4.25e-09 perm-p=0 OOB=0.8883 flag=False
+      [all_scales] raw=0.8936 resid=0.9019 Wilcoxon-p=0.0316 perm-p=0 OOB=0.9126 flag=False
+  [IRRADIATED ONLY]
+    Marker: Mre11
+      [scale_B] raw=0.6675 resid=0.6521 Wilcoxon-p=0.003 perm-p=0 OOB=0.6444 flag=False
+      [scale_C] raw=0.6770 resid=0.8086 Wilcoxon-p=7.55e-10 perm-p=0 OOB=0.8134 flag=False
+      [scale_C_noise] raw=0.7098 resid=0.8216 Wilcoxon-p=3.05e-09 perm-p=0 OOB=0.8380 flag=False
+      [all_scales] raw=0.7893 resid=0.8324 Wilcoxon-p=1.24e-07 perm-p=0 OOB=0.8451 flag=False
+    Marker: yH2AX
+      [scale_B] raw=0.7387 resid=0.7432 Wilcoxon-p=0.837 perm-p=0 OOB=0.7394 flag=False
+      [scale_C] raw=0.7963 resid=0.8436 Wilcoxon-p=2.3e-06 perm-p=0 OOB=0.8627 flag=False
+      [scale_C_noise] raw=0.8242 resid=0.8580 Wilcoxon-p=5.08e-05 perm-p=0 OOB=0.8521 flag=False
+      [all_scales] raw=0.8690 resid=0.8710 Wilcoxon-p=0.846 perm-p=0 OOB=0.8627 flag=False
+
+[Section E] Radiation-geometry comparison (yH2AX)
+------------------------------------------------------------
+  scale_B: heavy_ion_sig=True  photon_sig=True  both=True
+  scale_C: heavy_ion_sig=True  photon_sig=True  both=True
+  scale_C_noise: heavy_ion_sig=True  photon_sig=True  both=True
+  all_scales: heavy_ion_sig=True  photon_sig=True  both=True

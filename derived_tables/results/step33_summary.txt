@@ -1,0 +1,18 @@
+step33_negative_type_diagnostic: share of the eigenvalue mass of -JDJ that is negative
+====================================================================================================
+A_hahn_Mre11                       n  284  raw 0.0026  squared 0.0540  residual 0.5000
+A_hahn_yH2AX                       n  284  raw 0.0010  squared 0.0435  residual 0.5000
+A_kuentzelmann_53BP1               n  284  raw 0.0018  squared 0.0560  residual 0.5000
+A_kuentzelmann_yH2AX               n  284  raw 0.0033  squared 0.0744  residual 0.5000
+B_hahn_HGF_Mre11                   n  263  raw 0.0025  squared 0.0520
+B_hahn_HGF_yH2AX                   n  263  raw 0.0002  squared 0.0338
+B_hahn_MCF7_Mre11                  n  287  raw 0.0035  squared 0.0665
+B_hahn_MCF7_yH2AX                  n  287  raw 0.0014  squared 0.0488
+B_kuentzelmann_NHDF_53BP1          n  165  raw 0.0000  squared 0.0373
+B_kuentzelmann_NHDF_yH2AX          n  165  raw 0.0001  squared 0.0437
+B_kuentzelmann_U87_53BP1           n  161  raw 0.0000  squared 0.0296
+B_kuentzelmann_U87_yH2AX           n  161  raw 0.0011  squared 0.0515
+
+raw        12 matrices: min 0.0000, median 0.0013, max 0.0035  -> near negative type
+squared    12 matrices: min 0.0296, median 0.0502, max 0.0744  -> not negative type
+residual    4 matrices: min 0.5000, median 0.5000, max 0.5000  -> not negative type

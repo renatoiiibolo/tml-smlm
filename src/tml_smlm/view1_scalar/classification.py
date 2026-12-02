@@ -44,7 +44,7 @@ USAGE
   python -u classification.py --n-permutations 200 --n-jobs -1
 
   # Full run
-  python -u classification.py --n-permutations 10000 --n-jobs -1
+  python -u classification.py --n-permutations 1000 --n-jobs -1
 
 DEPENDENCIES
 ------------
@@ -85,7 +85,7 @@ N_TREES = 500
 N_SPLITS = 5
 N_REPEATS = 10
 CV_SEED = 42
-N_PERMUTATIONS_DEFAULT = 10_000
+N_PERMUTATIONS_DEFAULT = 1_000
 
 SOURCE_CONFIG: Dict[str, Dict] = {
     "kuentzelmann": {

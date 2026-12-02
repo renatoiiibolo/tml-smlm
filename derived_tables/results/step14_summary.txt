@@ -1,0 +1,37 @@
+step14_holm_correction_t4a — summary
+======================================================================
+
+Within-stratum Holm-corrected T4a (baseline-return) results, residualized column is the one to cite:
+
+kuentzelmann/NHDF/53BP1: 6 timepoints tested
+  survives raw+Holm: ['0.08h', '0.5h', '1h', '8h']
+  survives residualized+Holm: []
+
+kuentzelmann/NHDF/yH2AX: 6 timepoints tested
+  survives raw+Holm: []
+  survives residualized+Holm: []
+
+kuentzelmann/U87/53BP1: 6 timepoints tested
+  survives raw+Holm: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  survives residualized+Holm: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+
+kuentzelmann/U87/yH2AX: 6 timepoints tested
+  survives raw+Holm: ['1h', '24h', '8h']
+  survives residualized+Holm: ['4h']
+
+hahn/HGF/Mre11: 7 timepoints tested
+  survives raw+Holm: []
+  survives residualized+Holm: []
+
+hahn/HGF/yH2AX: 7 timepoints tested
+  survives raw+Holm: ['0.16h', '0.5h', '1h', '2h', '48h']
+  survives residualized+Holm: ['0.16h']
+
+hahn/MCF7/Mre11: 7 timepoints tested
+  survives raw+Holm: ['1h']
+  survives residualized+Holm: []
+
+hahn/MCF7/yH2AX: 7 timepoints tested
+  survives raw+Holm: ['24h', '2h', '48h']
+  survives residualized+Holm: []
+

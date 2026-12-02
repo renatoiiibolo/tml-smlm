@@ -1,0 +1,424 @@
+{
+ "cap": 2000.0,
+ "n_permutations": 4999,
+ "tests": [
+  {
+   "difference": 0.2485,
+   "boot_interval": [
+    0.0501,
+    0.4635
+   ],
+   "null_mean": 0.1192,
+   "null_sd": 0.0955,
+   "p": 0.0828,
+   "free_share": 0.936,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 161,
+   "n_normal": 165,
+   "test": "T1",
+   "archive": "kuentzelmann",
+   "subset": "all",
+   "level": "timepoint_count",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.733,
+    "U87": 0.435
+   }
+  },
+  {
+   "difference": 0.2725,
+   "boot_interval": [
+    0.0632,
+    0.4803
+   ],
+   "null_mean": 0.1227,
+   "null_sd": 0.0961,
+   "p": 0.054,
+   "free_share": 0.936,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 161,
+   "n_normal": 165,
+   "test": "T2",
+   "archive": "kuentzelmann",
+   "subset": "all",
+   "level": "timepoint_count",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.733,
+    "U87": 0.435
+   }
+  },
+  {
+   "difference": 0.3639,
+   "boot_interval": [
+    0.1411,
+    0.5755
+   ],
+   "null_mean": 0.1154,
+   "null_sd": 0.0991,
+   "p": 0.005,
+   "free_share": 0.936,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 161,
+   "n_normal": 165,
+   "test": "T1",
+   "archive": "kuentzelmann",
+   "subset": "all",
+   "level": "timepoint_count_area",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.733,
+    "U87": 0.435
+   }
+  },
+  {
+   "difference": 0.3555,
+   "boot_interval": [
+    0.1379,
+    0.5708
+   ],
+   "null_mean": 0.1232,
+   "null_sd": 0.1,
+   "p": 0.0078,
+   "free_share": 0.936,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 161,
+   "n_normal": 165,
+   "test": "T2",
+   "archive": "kuentzelmann",
+   "subset": "all",
+   "level": "timepoint_count_area",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.733,
+    "U87": 0.435
+   }
+  },
+  {
+   "difference": 0.2601,
+   "boot_interval": [
+    0.0569,
+    0.4856
+   ],
+   "null_mean": 0.083,
+   "null_sd": 0.1084,
+   "p": 0.0476,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 12,
+   "n_cancer": 139,
+   "n_normal": 145,
+   "test": "T1",
+   "archive": "kuentzelmann",
+   "subset": "irradiated",
+   "level": "timepoint_count",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.759,
+    "U87": 0.504
+   }
+  },
+  {
+   "difference": 0.2789,
+   "boot_interval": [
+    0.0562,
+    0.5023
+   ],
+   "null_mean": 0.0878,
+   "null_sd": 0.1082,
+   "p": 0.0372,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 12,
+   "n_cancer": 139,
+   "n_normal": 145,
+   "test": "T2",
+   "archive": "kuentzelmann",
+   "subset": "irradiated",
+   "level": "timepoint_count",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.759,
+    "U87": 0.504
+   }
+  },
+  {
+   "difference": 0.3521,
+   "boot_interval": [
+    0.1228,
+    0.5752
+   ],
+   "null_mean": 0.075,
+   "null_sd": 0.108,
+   "p": 0.0052,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 12,
+   "n_cancer": 139,
+   "n_normal": 145,
+   "test": "T1",
+   "archive": "kuentzelmann",
+   "subset": "irradiated",
+   "level": "timepoint_count_area",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.759,
+    "U87": 0.504
+   }
+  },
+  {
+   "difference": 0.3471,
+   "boot_interval": [
+    0.1208,
+    0.5608
+   ],
+   "null_mean": 0.0814,
+   "null_sd": 0.1094,
+   "p": 0.0064,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 12,
+   "n_cancer": 139,
+   "n_normal": 145,
+   "test": "T2",
+   "archive": "kuentzelmann",
+   "subset": "irradiated",
+   "level": "timepoint_count_area",
+   "cancer": "U87",
+   "share_both_at_cap": {
+    "NHDF": 0.759,
+    "U87": 0.504
+   }
+  },
+  {
+   "difference": -0.012,
+   "boot_interval": [
+    -0.1831,
+    0.1771
+   ],
+   "null_mean": 0.0084,
+   "null_sd": 0.0778,
+   "p": 0.876,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 16,
+   "n_cancer": 287,
+   "n_normal": 263,
+   "test": "T1",
+   "archive": "hahn",
+   "subset": "all",
+   "level": "timepoint_count",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.821,
+    "MCF7": 0.857
+   }
+  },
+  {
+   "difference": 0.0477,
+   "boot_interval": [
+    -0.1141,
+    0.2332
+   ],
+   "null_mean": 0.0181,
+   "null_sd": 0.084,
+   "p": 0.5778,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 16,
+   "n_cancer": 287,
+   "n_normal": 263,
+   "test": "T2",
+   "archive": "hahn",
+   "subset": "all",
+   "level": "timepoint_count",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.821,
+    "MCF7": 0.857
+   }
+  },
+  {
+   "difference": -0.0399,
+   "boot_interval": [
+    -0.204,
+    0.1356
+   ],
+   "null_mean": 0.0074,
+   "null_sd": 0.0864,
+   "p": 0.6458,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 16,
+   "n_cancer": 287,
+   "n_normal": 263,
+   "test": "T1",
+   "archive": "hahn",
+   "subset": "all",
+   "level": "timepoint_count_area",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.821,
+    "MCF7": 0.857
+   }
+  },
+  {
+   "difference": 0.0461,
+   "boot_interval": [
+    -0.1203,
+    0.2469
+   ],
+   "null_mean": 0.0186,
+   "null_sd": 0.0886,
+   "p": 0.6114,
+   "free_share": 0.965,
+   "identified": true,
+   "cells": 16,
+   "n_cancer": 287,
+   "n_normal": 263,
+   "test": "T2",
+   "archive": "hahn",
+   "subset": "all",
+   "level": "timepoint_count_area",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.821,
+    "MCF7": 0.857
+   }
+  },
+  {
+   "difference": 0.132,
+   "boot_interval": [
+    -0.1015,
+    0.3884
+   ],
+   "null_mean": -0.0013,
+   "null_sd": 0.1161,
+   "p": 0.2566,
+   "free_share": 0.933,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 142,
+   "n_normal": 142,
+   "test": "T1",
+   "archive": "hahn",
+   "subset": "irradiated",
+   "level": "timepoint_count",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.789,
+    "MCF7": 0.894
+   }
+  },
+  {
+   "difference": 0.165,
+   "boot_interval": [
+    -0.0661,
+    0.4496
+   ],
+   "null_mean": 0.0295,
+   "null_sd": 0.1234,
+   "p": 0.1964,
+   "free_share": 0.933,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 142,
+   "n_normal": 142,
+   "test": "T2",
+   "archive": "hahn",
+   "subset": "irradiated",
+   "level": "timepoint_count",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.789,
+    "MCF7": 0.894
+   }
+  },
+  {
+   "difference": 0.2281,
+   "boot_interval": [
+    -0.0091,
+    0.4696
+   ],
+   "null_mean": 0.0028,
+   "null_sd": 0.1187,
+   "p": 0.0556,
+   "free_share": 0.933,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 142,
+   "n_normal": 142,
+   "test": "T1",
+   "archive": "hahn",
+   "subset": "irradiated",
+   "level": "timepoint_count_area",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.789,
+    "MCF7": 0.894
+   }
+  },
+  {
+   "difference": 0.2658,
+   "boot_interval": [
+    0.0298,
+    0.5284
+   ],
+   "null_mean": 0.0274,
+   "null_sd": 0.1306,
+   "p": 0.044,
+   "free_share": 0.933,
+   "identified": true,
+   "cells": 14,
+   "n_cancer": 142,
+   "n_normal": 142,
+   "test": "T2",
+   "archive": "hahn",
+   "subset": "irradiated",
+   "level": "timepoint_count_area",
+   "cancer": "MCF7",
+   "share_both_at_cap": {
+    "HGF": 0.789,
+    "MCF7": 0.894
+   }
+  }
+ ],
+ "power": [
+  {
+   "D": 0.0,
+   "studies": 200,
+   "declared": 0.14,
+   "T1": 0.115,
+   "T2": 0.07,
+   "T2_null_mean_median": -0.036000000000000004
+  },
+  {
+   "D": 0.15,
+   "studies": 200,
+   "declared": 0.48,
+   "T1": 0.46,
+   "T2": 0.19,
+   "T2_null_mean_median": -0.007
+  },
+  {
+   "D": 0.25,
+   "studies": 200,
+   "declared": 0.64,
+   "T1": 0.71,
+   "T2": 0.52,
+   "T2_null_mean_median": 0.016
+  },
+  {
+   "D": 0.37,
+   "studies": 200,
+   "declared": 0.915,
+   "T1": 0.975,
+   "T2": 0.895,
+   "T2_null_mean_median": 0.04235
+  }
+ ]
+}

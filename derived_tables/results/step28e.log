@@ -1,0 +1,9 @@
+18:30:52 [INFO]   kuentzelmann/NHDF/53BP1: 6 timepoints (1 s)
+18:30:53 [INFO]   kuentzelmann/NHDF/yH2AX: 6 timepoints (1 s)
+18:30:54 [INFO]   kuentzelmann/U87/53BP1: 6 timepoints (2 s)
+18:30:54 [INFO]   kuentzelmann/U87/yH2AX: 6 timepoints (2 s)
+18:30:57 [INFO]   hahn/HGF/Mre11: 7 timepoints (5 s)
+18:30:59 [INFO]   hahn/HGF/yH2AX: 7 timepoints (7 s)
+18:31:03 [INFO]   hahn/MCF7/Mre11: 7 timepoints (11 s)
+18:31:07 [INFO]   hahn/MCF7/yH2AX: 7 timepoints (15 s)
+18:31:07 [INFO] wrote step28e_effect_size_trajectories.json and step28e_summary.txt

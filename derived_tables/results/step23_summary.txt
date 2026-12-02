@@ -1,0 +1,6 @@
+STEP 23: selection of the smooth-lasso strength
+======================================================================
+
+hahn/Mre11/scaleC_h0/lambda1 (n=550): selected on the same folds 0.649, nested 0.645 (advantage 0.005); permuted mean 0.501, SD 0.025; nested value 5.7 permuted SD above the mean
+kuentzelmann/yH2AX/scaleC_h1/lambda1 (n=326): selected on the same folds 0.592, nested 0.562 (advantage 0.030); permuted mean 0.499, SD 0.017; nested value 3.7 permuted SD above the mean
+hahn/yH2AX/noise_h1/lambda2 (n=550): selected on the same folds 0.631, nested 0.633 (advantage -0.002); permuted mean 0.498, SD 0.025; nested value 5.4 permuted SD above the mean

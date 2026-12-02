@@ -1,0 +1,25 @@
+STEP 22: infinite H0 bar against nucleus size
+======================================================================
+
+Spearman correlation of the H0 landscape scalars with the bounding diagonal
+  (kept = infinite bar left in, removed = as in step 1)
+  hahn/Mre11/noise (n=550): integral kept 1.000, peak kept 1.000; integral removed 0.260, peak removed 0.247
+  hahn/Mre11/scaleB (n=212): integral kept 1.000, peak kept 1.000; integral removed 0.118, peak removed 0.121
+  hahn/Mre11/scaleC (n=550): integral kept 1.000, peak kept 1.000; integral removed 0.427, peak removed 0.413
+  hahn/yH2AX/noise (n=550): integral kept 1.000, peak kept 1.000; integral removed 0.279, peak removed 0.258
+  hahn/yH2AX/scaleB (n=397): integral kept 1.000, peak kept 1.000; integral removed 0.174, peak removed 0.173
+  hahn/yH2AX/scaleC (n=550): integral kept 1.000, peak kept 1.000; integral removed 0.482, peak removed 0.483
+  kuentzelmann/53BP1/noise (n=326): integral kept 1.000, peak kept 1.000; integral removed 0.061, peak removed 0.052
+  kuentzelmann/53BP1/scaleB (n=189): integral kept 1.000, peak kept 1.000; integral removed 0.185, peak removed 0.184
+  kuentzelmann/53BP1/scaleC (n=326): integral kept 1.000, peak kept 1.000; integral removed 0.202, peak removed 0.201
+  kuentzelmann/yH2AX/noise (n=326): integral kept 1.000, peak kept 1.000; integral removed -0.061, peak removed -0.057
+  kuentzelmann/yH2AX/scaleB (n=143): integral kept 1.000, peak kept 1.000; integral removed 0.042, peak removed 0.041
+  kuentzelmann/yH2AX/scaleC (n=326): integral kept 1.000, peak kept 1.000; integral removed 0.021, peak removed 0.024
+
+Largest absolute correlation with the diagonal over all features of the feature matrix
+  hahn/Mre11: 0.506 (scaleC_h1_landscape_integral; 51 features, 23 above 0.3, 0 above 0.9)
+  hahn/yH2AX: 0.483 (scaleC_h0_landscape_peak_t; 51 features, 21 above 0.3, 0 above 0.9)
+  kuentzelmann/53BP1: 0.307 (scaleC_h1_landscape_integral; 51 features, 1 above 0.3, 0 above 0.9)
+  kuentzelmann/yH2AX: 0.257 (noise_h0_betti_var; 51 features, 0 above 0.3, 0 above 0.9)
+
+Largest difference to the stored integral: 7.45e-09

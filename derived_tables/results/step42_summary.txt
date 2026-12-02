@@ -1,0 +1,16 @@
+step42_size_baselines: balanced accuracy of the line classification from size alone and from the descriptors
+==============================================================================================================
+10 repeats of five-fold stratified cross-validation; 500 balanced trees; no residualization; margin 0.05.
+S count | A log area | CA count, log area, diagonal | T6 six View 1 descriptors, grids of step 1 | F6 the same on fixed grids | T all scale-C features | TCA T with CA
+
+stratum                                 S      A     CA     T6     F6      T    TCA   R1    R2    R3
+kuentzelmann/53BP1/all              0.611  0.521  0.770  0.666  0.628  0.668  0.750   1     0     0
+kuentzelmann/53BP1/irradiated       0.577  0.518  0.760  0.631  0.572  0.622  0.732   1     0     1
+kuentzelmann/yH2AX/all              0.598  0.521  0.701  0.638  0.589  0.628  0.677   1     0     0
+kuentzelmann/yH2AX/irradiated       0.584  0.518  0.715  0.608  0.580  0.612  0.675   1     0     0
+hahn/Mre11/all                      0.619  0.711  0.845  0.696  0.762  0.712  0.871   1     0     1
+hahn/Mre11/irradiated               0.607  0.700  0.826  0.673  0.735  0.677  0.860   1     0     1
+hahn/yH2AX/all                      0.722  0.711  0.873  0.785  0.826  0.835  0.907   1     0     0
+hahn/yH2AX/irradiated               0.696  0.700  0.860  0.727  0.809  0.797  0.887   1     0     1
+
+Strata under R1 (size carries the separation): 8 of 8; R2 (topology adds to size): 0 of 8; R3 (fixed grid changes View 1): 4 of 8.

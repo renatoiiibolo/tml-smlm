@@ -1,0 +1,12 @@
+step19_leading_descriptor_residualized_loto_check -- summary
+======================================================================
+
+Re-run of step18's LOTO check on RESIDUALIZED trajectories, with
+FIG4_FEATURE_BY_PANEL's kuentzelmann/53BP1 entry corrected to
+scaleC_h1_betti_mean (the feature the current manuscript text
+reports SNR=3.12 for; step18 tested noise_h1_betti_mean, raw).
+
+kuentzelmann/53BP1: pick=scaleC_h1_betti_mean  stable=6/6  formula_agrees_with_manuscript=True
+kuentzelmann/yH2AX: pick=scaleC_h1_betti_var  stable=6/6  formula_agrees_with_manuscript=True
+hahn/Mre11: pick=scaleC_h1_landscape_peak_t  stable=7/7  formula_agrees_with_manuscript=True
+hahn/yH2AX: pick=scaleC_h0_betti_var  stable=7/7  formula_agrees_with_manuscript=True

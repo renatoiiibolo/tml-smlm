@@ -1,0 +1,62 @@
+step27f_energy_size_power: rejection rate of the energy tests at p < 0.05 (Monte Carlo SE in brackets; over the studies called)
+====================================================================================================
+
+scenario             studies                none            linear       count_strat        area_strat      area_strat10       bootstrap   gap bootstrap
+equal_null              1000       0.042 (0.006)     0.047 (0.007)     0.047 (0.007)                 -                 -   0.001 (0.001)0.000 (0.000) n=500
+above_cap_null          1000       0.077 (0.008)     0.090 (0.009)     0.042 (0.006)                 -                 -   0.124 (0.010)0.106 (0.014) n=500
+count_null              1000       1.000 (0.000)     0.984 (0.004)     0.180 (0.012)                 -                 -   0.749 (0.014)0.130 (0.015) n=500
+disjoint_null           1000       1.000 (0.000)     1.000 (0.000)                 -                 -                 -   1.000 (0.000)0.272 (0.020) n=500
+shape_equal             1000       1.000 (0.000)     1.000 (0.000)     1.000 (0.000)                 -                 -   0.998 (0.001)0.052 (0.010) n=500
+area_overlap_null       1000       1.000 (0.000)     1.000 (0.000)     1.000 (0.000)     0.169 (0.012)     0.065 (0.008)   1.000 (0.000)0.050 (0.010) n=500
+area_overlap_shape      1000       1.000 (0.000)     1.000 (0.000)     1.000 (0.000)     1.000 (0.000)     1.000 (0.000)   1.000 (0.000)0.048 (0.010) n=500
+
+bootstrap: share of studies whose 95% interval of the departure excludes zero; gap bootstrap: share of pairs of independent studies of the same scenario whose interval for the difference of the two departures excludes zero (true difference zero).
+
+Cells that are nulls of their own variant (zone 0.025 to 0.075; IN* = inside, with the upper 95% limit above 0.075; the verdict is read at 1,000 studies)
+  equal_null: none IN, linear IN, count_strat IN
+  above_cap_null: none LIBERAL, linear LIBERAL, count_strat IN
+  count_null: linear LIBERAL, count_strat LIBERAL
+  disjoint_null: linear LIBERAL, count_strat not called
+  area_overlap_null: area_strat LIBERAL, area_strat10 IN*
+
+Share of studies called (free share at least 0.5) and mean free share of the conditional variants
+  equal_null: count_strat 1.0 (1.0)
+  above_cap_null: count_strat 1.0 (0.941)
+  count_null: count_strat 0.987 (0.782)
+  disjoint_null: count_strat 0.0 (0.084)
+  shape_equal: count_strat 1.0 (1.0)
+  area_overlap_null: count_strat 1.0 (0.999), area_strat 1.0 (0.927), area_strat10 0.999 (0.784)
+  area_overlap_shape: count_strat 1.0 (0.999), area_strat 1.0 (0.929), area_strat10 0.999 (0.793)
+
+Share remaining of the departure after conditioning (excess over the within-bin null mean, divided by the observed; mean, median and quartiles over the studies called)
+  equal_null count_strat: mean 0.103, median 0.97, quartiles [0.311, 1.361]; observed -0.4, within-bin null mean -0.1
+  above_cap_null count_strat: mean -0.413, median 0.722, quartiles [0.296, 0.923]; observed 1.8, within-bin null mean 1.7
+  count_null count_strat: mean 0.064, median 0.067, quartiles [0.01, 0.122]; observed 487.7, within-bin null mean 453.7
+  shape_equal count_strat: mean 0.999, median 1.003, quartiles [0.995, 1.007]; observed 319.1, within-bin null mean 0.9
+  area_overlap_null count_strat: mean 1.0, median 1.0, quartiles [0.999, 1.001]; observed 477.0, within-bin null mean 0.0
+  area_overlap_null area_strat: mean 0.069, median 0.075, quartiles [0.014, 0.134]; observed 476.9, within-bin null mean 441.4
+  area_overlap_null area_strat10: mean 0.016, median 0.021, quartiles [-0.041, 0.075]; observed 476.9, within-bin null mean 466.8
+  area_overlap_shape count_strat: mean 1.0, median 1.0, quartiles [0.999, 1.001]; observed 1634.7, within-bin null mean -0.0
+  area_overlap_shape area_strat: mean 0.705, median 0.71, quartiles [0.651, 0.764]; observed 1634.5, within-bin null mean 488.7
+  area_overlap_shape area_strat10: mean 0.667, median 0.67, quartiles [0.614, 0.729]; observed 1634.5, within-bin null mean 551.0
+
+Median count of the two groups; median side ratio (second over first group); mean departure after the declared removal and on the raw matrix (W2 units)
+  equal_null: [116.5, 113.0]; 1.0; -0.5; -0.4
+  above_cap_null: [572.0, 1127.0]; 1.0; -6.2; 1.8
+  count_null: [123.5, 243.0]; 1.0; 152.6; 487.7
+  disjoint_null: [60.0, 836.5]; 1.0; 928.3; 1890.8
+  shape_equal: [132.0, 127.0]; 1.0; 318.9; 319.1
+  area_overlap_null: [1330.5, 1140.0]; 1.203; 476.9; 477.0
+  area_overlap_shape: [1236.5, 1281.0]; 1.201; 1634.5; 1634.7
+
+Audit against step 27 (assertions passed):
+  equal_null study 0: medoid p none 0.7160, linear 0.9760, stratified 0.7220 equal to step 27
+  equal_null study 1: medoid p none 0.7360, linear 0.9200, stratified 0.7760 equal to step 27
+  above_cap_null study 0: medoid p none 0.8420, linear 0.4820, stratified 0.8320 equal to step 27
+  above_cap_null study 1: medoid p none 0.3520, linear 0.1200, stratified 0.3700 equal to step 27
+  count_null study 0: medoid p none 0.0020, linear 0.9820, stratified 0.1860 equal to step 27
+  count_null study 1: medoid p none 0.0020, linear 0.2240, stratified 0.1780 equal to step 27
+  disjoint_null study 0: medoid p none 0.0040, linear 0.0020, stratified 1.0000 equal to step 27
+  disjoint_null study 1: medoid p none 0.0020, linear 0.0020, stratified 0.4800 equal to step 27
+  shape_equal study 0: medoid p none 0.0020, linear 0.2320, stratified 0.0020 equal to step 27
+  shape_equal study 1: medoid p none 0.0020, linear 0.0020, stratified 0.0060 equal to step 27

@@ -1,0 +1,662 @@
+{
+  "cv_seed_sensitivity": {
+    "hahn/Mre11/scaleC_h0/lambda1": {
+      "label": "hahn/Mre11/scaleC_h0/lambda1",
+      "per_seed": [
+        {
+          "seed": 42,
+          "resid_ba": 0.6149564235146195,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ]
+        },
+        {
+          "seed": 11,
+          "resid_ba": 0.6190391178637249,
+          "n_nz": 2,
+          "selected_indices": [
+            230,
+            299
+          ]
+        },
+        {
+          "seed": 22,
+          "resid_ba": 0.6204312517944679,
+          "n_nz": 2,
+          "selected_indices": [
+            230,
+            299
+          ]
+        },
+        {
+          "seed": 33,
+          "resid_ba": 0.6112735168585595,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ]
+        },
+        {
+          "seed": 44,
+          "resid_ba": 0.6089324770812974,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ]
+        },
+        {
+          "seed": 55,
+          "resid_ba": 0.6091206602412642,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ]
+        }
+      ],
+      "resid_ba_mean": 0.614,
+      "resid_ba_range": 0.0115,
+      "mean_pairwise_jaccard": 0.7333,
+      "min_pairwise_jaccard": 0.5,
+      "_interpretation": "mean_pairwise_jaccard=1.0 means the exact same grid positions were selected every seed -- a stable spatial claim. Lower values mean the position itself moves across seeds even if resid_ba/n_nz look stable, which resid_ba/n_nz alone would not catch."
+    },
+    "kuentzelmann/yH2AX/scaleC_h1/lambda1": {
+      "label": "kuentzelmann/yH2AX/scaleC_h1/lambda1",
+      "per_seed": [
+        {
+          "seed": 42,
+          "resid_ba": 0.6190340909090908,
+          "n_nz": 10,
+          "selected_indices": [
+            61,
+            84,
+            121,
+            122,
+            134,
+            168,
+            192,
+            218,
+            280,
+            299
+          ]
+        },
+        {
+          "seed": 11,
+          "resid_ba": 0.5768939393939393,
+          "n_nz": 1,
+          "selected_indices": [
+            218
+          ]
+        },
+        {
+          "seed": 22,
+          "resid_ba": 0.587310606060606,
+          "n_nz": 10,
+          "selected_indices": [
+            61,
+            84,
+            121,
+            122,
+            134,
+            168,
+            192,
+            218,
+            280,
+            299
+          ]
+        },
+        {
+          "seed": 33,
+          "resid_ba": 0.5979166666666667,
+          "n_nz": 2,
+          "selected_indices": [
+            218,
+            250
+          ]
+        },
+        {
+          "seed": 44,
+          "resid_ba": 0.5796401515151516,
+          "n_nz": 1,
+          "selected_indices": [
+            218
+          ]
+        },
+        {
+          "seed": 55,
+          "resid_ba": 0.5798295454545455,
+          "n_nz": 2,
+          "selected_indices": [
+            218,
+            250
+          ]
+        }
+      ],
+      "resid_ba_mean": 0.5901,
+      "resid_ba_range": 0.0421,
+      "mean_pairwise_jaccard": 0.3842,
+      "min_pairwise_jaccard": 0.0909,
+      "_interpretation": "mean_pairwise_jaccard=1.0 means the exact same grid positions were selected every seed -- a stable spatial claim. Lower values mean the position itself moves across seeds even if resid_ba/n_nz look stable, which resid_ba/n_nz alone would not catch."
+    },
+    "hahn/yH2AX/noise_h1/lambda2": {
+      "label": "hahn/yH2AX/noise_h1/lambda2",
+      "per_seed": [
+        {
+          "seed": 42,
+          "resid_ba": 0.6411059805060421,
+          "n_nz": 7,
+          "selected_indices": [
+            103,
+            117,
+            118,
+            155,
+            156,
+            222,
+            298
+          ]
+        },
+        {
+          "seed": 11,
+          "resid_ba": 0.6372611437005506,
+          "n_nz": 10,
+          "selected_indices": [
+            91,
+            92,
+            96,
+            97,
+            103,
+            118,
+            156,
+            222,
+            295,
+            297
+          ]
+        },
+        {
+          "seed": 22,
+          "resid_ba": 0.6409983782839312,
+          "n_nz": 7,
+          "selected_indices": [
+            117,
+            118,
+            120,
+            145,
+            155,
+            222,
+            299
+          ]
+        },
+        {
+          "seed": 33,
+          "resid_ba": 0.6481817595136432,
+          "n_nz": 18,
+          "selected_indices": [
+            36,
+            40,
+            44,
+            49,
+            90,
+            91,
+            92,
+            96,
+            97,
+            103,
+            117,
+            118,
+            156,
+            181,
+            209,
+            222,
+            265,
+            295
+          ]
+        },
+        {
+          "seed": 44,
+          "resid_ba": 0.6215321660840957,
+          "n_nz": 21,
+          "selected_indices": [
+            36,
+            39,
+            40,
+            44,
+            49,
+            90,
+            92,
+            96,
+            97,
+            103,
+            117,
+            118,
+            156,
+            181,
+            202,
+            209,
+            222,
+            236,
+            265,
+            285,
+            295
+          ]
+        },
+        {
+          "seed": 55,
+          "resid_ba": 0.6462850892558456,
+          "n_nz": 8,
+          "selected_indices": [
+            91,
+            96,
+            97,
+            103,
+            118,
+            156,
+            222,
+            295
+          ]
+        }
+      ],
+      "resid_ba_mean": 0.6392,
+      "resid_ba_range": 0.0266,
+      "mean_pairwise_jaccard": 0.3493,
+      "min_pairwise_jaccard": 0.12,
+      "_interpretation": "mean_pairwise_jaccard=1.0 means the exact same grid positions were selected every seed -- a stable spatial claim. Lower values mean the position itself moves across seeds even if resid_ba/n_nz look stable, which resid_ba/n_nz alone would not catch."
+    }
+  },
+  "leave_one_timepoint_out": {
+    "hahn/Mre11/scaleC_h0/lambda1": {
+      "label": "hahn/Mre11/scaleC_h0/lambda1",
+      "full_population_indices": [
+        299
+      ],
+      "full_population_ba": 0.6149564235146195,
+      "per_timepoint": [
+        {
+          "timepoint": "0.16h",
+          "n_dropped": 79,
+          "n_remaining": 471,
+          "resid_ba": 0.6033615749330034,
+          "delta_ba": -0.0116,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ],
+          "jaccard_vs_full": 1.0
+        },
+        {
+          "timepoint": "0.5h",
+          "n_dropped": 83,
+          "n_remaining": 467,
+          "resid_ba": 0.6168506493506494,
+          "delta_ba": 0.0019,
+          "n_nz": 2,
+          "selected_indices": [
+            232,
+            299
+          ],
+          "jaccard_vs_full": 0.5
+        },
+        {
+          "timepoint": "1h",
+          "n_dropped": 78,
+          "n_remaining": 472,
+          "resid_ba": 0.6250781819974367,
+          "delta_ba": 0.0101,
+          "n_nz": 2,
+          "selected_indices": [
+            232,
+            299
+          ],
+          "jaccard_vs_full": 0.5
+        },
+        {
+          "timepoint": "24h",
+          "n_dropped": 80,
+          "n_remaining": 470,
+          "resid_ba": 0.6150459699031128,
+          "delta_ba": 0.0001,
+          "n_nz": 2,
+          "selected_indices": [
+            230,
+            299
+          ],
+          "jaccard_vs_full": 0.5
+        },
+        {
+          "timepoint": "2h",
+          "n_dropped": 75,
+          "n_remaining": 475,
+          "resid_ba": 0.640092280390417,
+          "delta_ba": 0.0251,
+          "n_nz": 2,
+          "selected_indices": [
+            230,
+            299
+          ],
+          "jaccard_vs_full": 0.5
+        },
+        {
+          "timepoint": "3h",
+          "n_dropped": 75,
+          "n_remaining": 475,
+          "resid_ba": 0.6065217391304347,
+          "delta_ba": -0.0084,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ],
+          "jaccard_vs_full": 1.0
+        },
+        {
+          "timepoint": "48h",
+          "n_dropped": 80,
+          "n_remaining": 470,
+          "resid_ba": 0.6148633271490415,
+          "delta_ba": -0.0001,
+          "n_nz": 1,
+          "selected_indices": [
+            299
+          ],
+          "jaccard_vs_full": 1.0
+        }
+      ]
+    },
+    "kuentzelmann/yH2AX/scaleC_h1/lambda1": {
+      "label": "kuentzelmann/yH2AX/scaleC_h1/lambda1",
+      "full_population_indices": [
+        61,
+        84,
+        121,
+        122,
+        134,
+        168,
+        192,
+        218,
+        280,
+        299
+      ],
+      "full_population_ba": 0.6190340909090908,
+      "per_timepoint": [
+        {
+          "timepoint": "0.08h",
+          "n_dropped": 50,
+          "n_remaining": 276,
+          "resid_ba": 0.5801587301587301,
+          "delta_ba": -0.0389,
+          "n_nz": 6,
+          "selected_indices": [
+            144,
+            192,
+            211,
+            251,
+            252,
+            299
+          ],
+          "jaccard_vs_full": 0.1429
+        },
+        {
+          "timepoint": "0.5h",
+          "n_dropped": 47,
+          "n_remaining": 279,
+          "resid_ba": 0.6021665754424375,
+          "delta_ba": -0.0169,
+          "n_nz": 4,
+          "selected_indices": [
+            192,
+            218,
+            225,
+            278
+          ],
+          "jaccard_vs_full": 0.1667
+        },
+        {
+          "timepoint": "1h",
+          "n_dropped": 51,
+          "n_remaining": 275,
+          "resid_ba": 0.5956349206349205,
+          "delta_ba": -0.0234,
+          "n_nz": 4,
+          "selected_indices": [
+            129,
+            130,
+            194,
+            218
+          ],
+          "jaccard_vs_full": 0.0769
+        },
+        {
+          "timepoint": "24h",
+          "n_dropped": 45,
+          "n_remaining": 281,
+          "resid_ba": 0.6076491516146688,
+          "delta_ba": -0.0114,
+          "n_nz": 9,
+          "selected_indices": [
+            85,
+            103,
+            120,
+            130,
+            170,
+            198,
+            199,
+            252,
+            275
+          ],
+          "jaccard_vs_full": 0.0
+        },
+        {
+          "timepoint": "4h",
+          "n_dropped": 41,
+          "n_remaining": 285,
+          "resid_ba": 0.6172413793103447,
+          "delta_ba": -0.0018,
+          "n_nz": 4,
+          "selected_indices": [
+            166,
+            197,
+            198,
+            251
+          ],
+          "jaccard_vs_full": 0.0
+        },
+        {
+          "timepoint": "8h",
+          "n_dropped": 50,
+          "n_remaining": 276,
+          "resid_ba": 0.5284254698047801,
+          "delta_ba": -0.0906,
+          "n_nz": 8,
+          "selected_indices": [
+            108,
+            120,
+            121,
+            164,
+            191,
+            218,
+            246,
+            299
+          ],
+          "jaccard_vs_full": 0.2
+        },
+        {
+          "timepoint": "control",
+          "n_dropped": 42,
+          "n_remaining": 284,
+          "resid_ba": 0.5911831782521438,
+          "delta_ba": -0.0279,
+          "n_nz": 13,
+          "selected_indices": [
+            82,
+            86,
+            105,
+            107,
+            135,
+            137,
+            145,
+            168,
+            170,
+            195,
+            197,
+            227,
+            299
+          ],
+          "jaccard_vs_full": 0.0952
+        }
+      ]
+    },
+    "hahn/yH2AX/noise_h1/lambda2": {
+      "label": "hahn/yH2AX/noise_h1/lambda2",
+      "full_population_indices": [
+        103,
+        117,
+        118,
+        155,
+        156,
+        222,
+        298
+      ],
+      "full_population_ba": 0.6411059805060421,
+      "per_timepoint": [
+        {
+          "timepoint": "0.16h",
+          "n_dropped": 79,
+          "n_remaining": 471,
+          "resid_ba": 0.6090265924551639,
+          "delta_ba": -0.0321,
+          "n_nz": 15,
+          "selected_indices": [
+            39,
+            40,
+            44,
+            90,
+            118,
+            132,
+            157,
+            194,
+            206,
+            208,
+            221,
+            222,
+            236,
+            285,
+            295
+          ],
+          "jaccard_vs_full": 0.1
+        },
+        {
+          "timepoint": "0.5h",
+          "n_dropped": 83,
+          "n_remaining": 467,
+          "resid_ba": 0.5727968460111317,
+          "delta_ba": -0.0683,
+          "n_nz": 3,
+          "selected_indices": [
+            181,
+            223,
+            297
+          ],
+          "jaccard_vs_full": 0.0
+        },
+        {
+          "timepoint": "1h",
+          "n_dropped": 78,
+          "n_remaining": 472,
+          "resid_ba": 0.5535963718820862,
+          "delta_ba": -0.0875,
+          "n_nz": 11,
+          "selected_indices": [
+            36,
+            39,
+            43,
+            49,
+            103,
+            114,
+            155,
+            190,
+            236,
+            285,
+            295
+          ],
+          "jaccard_vs_full": 0.125
+        },
+        {
+          "timepoint": "24h",
+          "n_dropped": 80,
+          "n_remaining": 470,
+          "resid_ba": 0.6486953205524635,
+          "delta_ba": 0.0076,
+          "n_nz": 6,
+          "selected_indices": [
+            96,
+            121,
+            157,
+            183,
+            266,
+            299
+          ],
+          "jaccard_vs_full": 0.0
+        },
+        {
+          "timepoint": "2h",
+          "n_dropped": 75,
+          "n_remaining": 475,
+          "resid_ba": 0.6474029379867889,
+          "delta_ba": 0.0063,
+          "n_nz": 8,
+          "selected_indices": [
+            97,
+            148,
+            150,
+            153,
+            210,
+            222,
+            226,
+            294
+          ],
+          "jaccard_vs_full": 0.0714
+        },
+        {
+          "timepoint": "3h",
+          "n_dropped": 75,
+          "n_remaining": 475,
+          "resid_ba": 0.6260869565217391,
+          "delta_ba": -0.015,
+          "n_nz": 14,
+          "selected_indices": [
+            36,
+            48,
+            89,
+            90,
+            97,
+            117,
+            147,
+            154,
+            155,
+            200,
+            236,
+            285,
+            286,
+            294
+          ],
+          "jaccard_vs_full": 0.1053
+        },
+        {
+          "timepoint": "48h",
+          "n_dropped": 80,
+          "n_remaining": 470,
+          "resid_ba": 0.6496679035250464,
+          "delta_ba": 0.0086,
+          "n_nz": 6,
+          "selected_indices": [
+            104,
+            107,
+            114,
+            117,
+            121,
+            156
+          ],
+          "jaccard_vs_full": 0.1818
+        }
+      ]
+    }
+  }
+}

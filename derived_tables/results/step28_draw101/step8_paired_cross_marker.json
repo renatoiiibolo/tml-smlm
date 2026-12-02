@@ -1,0 +1,233 @@
+{
+  "results": {
+    "kuentzelmann": {
+      "NHDF": {
+        "marker_a": "53BP1",
+        "marker_b": "yH2AX",
+        "n_pairs": 165,
+        "primary_residualized_test": {
+          "n_pairs": 165,
+          "marker_a": "53BP1",
+          "marker_b": "yH2AX",
+          "residual_spearman_rho": 0.3284,
+          "residual_spearman_p": 1.657e-05,
+          "raw_pooled_spearman_rho": 0.4141,
+          "raw_pooled_spearman_p": 3.223e-08,
+          "raw_pooled_note": "Descriptive only -- confounded by shared timepoint response, see module docstring. residual_* (timepoint only) is the primary test; residual_with_count_* below adds the count covariate.",
+          "residual_with_count_spearman_rho": 0.2477,
+          "residual_with_count_spearman_p": 0.001339,
+          "residual_with_count_n_pairs": 165,
+          "residual_with_count_note": "Residualized against timepoint AND each marker's own n_localisations. A coupling that survives here is not explained by either shared timepoint response or shared physical count/size -- the strongest version of the within-nucleus coupling claim. A coupling present in residual_* but not here means count was doing real work explaining it, not that the coupling is absent."
+        },
+        "secondary_stratified_test": {
+          "0.08h": {
+            "n": 28,
+            "spearman_rho": 0.2496,
+            "spearman_p": 0.200237
+          },
+          "0.5h": {
+            "n": 24,
+            "spearman_rho": 0.5791,
+            "spearman_p": 0.003023
+          },
+          "1h": {
+            "n": 25,
+            "spearman_rho": 0.5731,
+            "spearman_p": 0.00275
+          },
+          "24h": {
+            "n": 23,
+            "spearman_rho": 0.4397,
+            "spearman_p": 0.035768
+          },
+          "4h": {
+            "n": 21,
+            "spearman_rho": -0.5364,
+            "spearman_p": 0.012191
+          },
+          "8h": {
+            "n": 24,
+            "spearman_rho": 0.167,
+            "spearman_p": 0.435538
+          },
+          "control": {
+            "n": 20,
+            "spearman_rho": 0.3098,
+            "spearman_p": 0.183806
+          }
+        }
+      },
+      "U87": {
+        "marker_a": "53BP1",
+        "marker_b": "yH2AX",
+        "n_pairs": 161,
+        "primary_residualized_test": {
+          "n_pairs": 161,
+          "marker_a": "53BP1",
+          "marker_b": "yH2AX",
+          "residual_spearman_rho": 0.6237,
+          "residual_spearman_p": 9.86e-19,
+          "raw_pooled_spearman_rho": 0.726,
+          "raw_pooled_spearman_p": 1.202e-27,
+          "raw_pooled_note": "Descriptive only -- confounded by shared timepoint response, see module docstring. residual_* (timepoint only) is the primary test; residual_with_count_* below adds the count covariate.",
+          "residual_with_count_spearman_rho": 0.5701,
+          "residual_with_count_spearman_p": 2.946e-15,
+          "residual_with_count_n_pairs": 161,
+          "residual_with_count_note": "Residualized against timepoint AND each marker's own n_localisations. A coupling that survives here is not explained by either shared timepoint response or shared physical count/size -- the strongest version of the within-nucleus coupling claim. A coupling present in residual_* but not here means count was doing real work explaining it, not that the coupling is absent."
+        },
+        "secondary_stratified_test": {
+          "0.08h": {
+            "n": 22,
+            "spearman_rho": 0.5088,
+            "spearman_p": 0.015609
+          },
+          "0.5h": {
+            "n": 23,
+            "spearman_rho": 0.6966,
+            "spearman_p": 0.0002216
+          },
+          "1h": {
+            "n": 26,
+            "spearman_rho": 0.5617,
+            "spearman_p": 0.002826
+          },
+          "24h": {
+            "n": 22,
+            "spearman_rho": 0.6894,
+            "spearman_p": 0.0003861
+          },
+          "4h": {
+            "n": 20,
+            "spearman_rho": 0.5624,
+            "spearman_p": 0.009844
+          },
+          "8h": {
+            "n": 26,
+            "spearman_rho": 0.5713,
+            "spearman_p": 0.002301
+          },
+          "control": {
+            "n": 22,
+            "spearman_rho": 0.6601,
+            "spearman_p": 0.0008292
+          }
+        }
+      }
+    },
+    "hahn": {
+      "HGF": {
+        "marker_a": "Mre11",
+        "marker_b": "yH2AX",
+        "n_pairs": 263,
+        "primary_residualized_test": {
+          "n_pairs": 263,
+          "marker_a": "Mre11",
+          "marker_b": "yH2AX",
+          "residual_spearman_rho": 0.1781,
+          "residual_spearman_p": 0.003758,
+          "raw_pooled_spearman_rho": 0.2084,
+          "raw_pooled_spearman_p": 0.0006706,
+          "raw_pooled_note": "Descriptive only -- confounded by shared timepoint response, see module docstring. residual_* (timepoint only) is the primary test; residual_with_count_* below adds the count covariate.",
+          "residual_with_count_spearman_rho": 0.1873,
+          "residual_with_count_spearman_p": 0.002292,
+          "residual_with_count_n_pairs": 263,
+          "residual_with_count_note": "Residualized against timepoint AND each marker's own n_localisations. A coupling that survives here is not explained by either shared timepoint response or shared physical count/size -- the strongest version of the within-nucleus coupling claim. A coupling present in residual_* but not here means count was doing real work explaining it, not that the coupling is absent."
+        },
+        "secondary_stratified_test": {
+          "0.16h": {
+            "n": 39,
+            "spearman_rho": 0.0294,
+            "spearman_p": 0.859211
+          },
+          "0.5h": {
+            "n": 39,
+            "spearman_rho": 0.2591,
+            "spearman_p": 0.111199
+          },
+          "1h": {
+            "n": 37,
+            "spearman_rho": 0.2598,
+            "spearman_p": 0.120399
+          },
+          "24h": {
+            "n": 40,
+            "spearman_rho": 0.325,
+            "spearman_p": 0.040765
+          },
+          "2h": {
+            "n": 35,
+            "spearman_rho": 0.0527,
+            "spearman_p": 0.763841
+          },
+          "3h": {
+            "n": 33,
+            "spearman_rho": 0.5094,
+            "spearman_p": 0.002466
+          },
+          "48h": {
+            "n": 40,
+            "spearman_rho": 0.369,
+            "spearman_p": 0.019108
+          }
+        }
+      },
+      "MCF7": {
+        "marker_a": "Mre11",
+        "marker_b": "yH2AX",
+        "n_pairs": 287,
+        "primary_residualized_test": {
+          "n_pairs": 287,
+          "marker_a": "Mre11",
+          "marker_b": "yH2AX",
+          "residual_spearman_rho": 0.3405,
+          "residual_spearman_p": 3.204e-09,
+          "raw_pooled_spearman_rho": 0.262,
+          "raw_pooled_spearman_p": 6.887e-06,
+          "raw_pooled_note": "Descriptive only -- confounded by shared timepoint response, see module docstring. residual_* (timepoint only) is the primary test; residual_with_count_* below adds the count covariate.",
+          "residual_with_count_spearman_rho": 0.3331,
+          "residual_with_count_spearman_p": 7.304e-09,
+          "residual_with_count_n_pairs": 287,
+          "residual_with_count_note": "Residualized against timepoint AND each marker's own n_localisations. A coupling that survives here is not explained by either shared timepoint response or shared physical count/size -- the strongest version of the within-nucleus coupling claim. A coupling present in residual_* but not here means count was doing real work explaining it, not that the coupling is absent."
+        },
+        "secondary_stratified_test": {
+          "0.16h": {
+            "n": 40,
+            "spearman_rho": 0.2698,
+            "spearman_p": 0.092259
+          },
+          "0.5h": {
+            "n": 44,
+            "spearman_rho": 0.2754,
+            "spearman_p": 0.070387
+          },
+          "1h": {
+            "n": 41,
+            "spearman_rho": 0.1071,
+            "spearman_p": 0.504928
+          },
+          "24h": {
+            "n": 40,
+            "spearman_rho": 0.2351,
+            "spearman_p": 0.144232
+          },
+          "2h": {
+            "n": 40,
+            "spearman_rho": 0.5015,
+            "spearman_p": 0.0009785
+          },
+          "3h": {
+            "n": 42,
+            "spearman_rho": 0.1343,
+            "spearman_p": 0.396581
+          },
+          "48h": {
+            "n": 40,
+            "spearman_rho": 0.4028,
+            "spearman_p": 0.009965
+          }
+        }
+      }
+    }
+  },
+  "interpretive_framing": "A weak/null residual correlation means the marker-specific differences steps 3/5/6 found are real within-nucleus decoupling, not noise around a shared population trend. A strong positive correlation is a genuine complication -- the two markers tracking together at the individual-nucleus level despite differing population-level behavior -- and must be reported as such, not explained away. Stated before running, per project convention."
+}

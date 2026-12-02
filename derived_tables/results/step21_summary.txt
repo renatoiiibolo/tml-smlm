@@ -1,0 +1,72 @@
+STEP 21: hole-size distribution of the intra-focus H1 features
+======================================================================
+
+Share born at or beyond 40 nm, U87 vs NHDF, raw
+  53BP1: median 0.549 vs 0.489, AUC 0.653, p=0.000166, Holm p=0.000333 (n=82/135)
+  yH2AX: median 0.286 vs 0.333, AUC 0.438, p=0.157, Holm p=0.157 (n=65/131)
+
+Share born at or beyond 40 nm, U87 vs NHDF, count removed
+  53BP1: median 0.039 vs -0.004, AUC 0.615, p=0.00439, Holm p=0.00878 (n=82/135)
+  yH2AX: median -0.017 vs -0.003, AUC 0.494, p=0.886, Holm p=0.886 (n=65/131)
+
+Share born at or beyond 80 nm, U87 vs NHDF, raw
+  53BP1: median 0.078 vs 0.076, AUC 0.492, p=0.845, Holm p=0.845 (n=82/135)
+  yH2AX: median 0.063 vs 0.086, AUC 0.420, p=0.0695, Holm p=0.139 (n=65/131)
+
+Share born at or beyond 80 nm, U87 vs NHDF, count removed
+  53BP1: median -0.006 vs 0.002, AUC 0.455, p=0.272, Holm p=0.544 (n=82/135)
+  yH2AX: median -0.004 vs -0.008, AUC 0.479, p=0.64, Holm p=0.64 (n=65/131)
+
+Median birth scale, U87 vs NHDF, raw
+  53BP1: median 42.393 vs 39.626, AUC 0.651, p=0.000187, Holm p=0.000374 (n=82/135)
+  yH2AX: median 25.155 vs 29.189, AUC 0.442, p=0.189, Holm p=0.189 (n=65/131)
+
+Median birth scale, U87 vs NHDF, count removed
+  53BP1: median 1.920 vs -0.311, AUC 0.607, p=0.00831, Holm p=0.0166 (n=82/135)
+  yH2AX: median -0.325 vs -0.474, AUC 0.508, p=0.86, Holm p=0.86 (n=65/131)
+
+Birth ranges (descriptive, Holm within marker)
+  53BP1    0-40 nm: 0.451 vs 0.511, p=0.000166, Holm p=0.000832
+  53BP1   40-80 nm: 0.461 vs 0.417, p=7.66e-05, Holm p=0.00046
+  53BP1  80-120 nm: 0.060 vs 0.059, p=0.953, Holm p=1
+  53BP1 120-160 nm: 0.010 vs 0.010, p=0.711, Holm p=1
+  53BP1 160-200 nm: 0.000 vs 0.001, p=0.0206, Holm p=0.0617
+  53BP1    >200 nm: 0.000 vs 0.000, p=0.00194, Holm p=0.00777
+  yH2AX    0-40 nm: 0.714 vs 0.667, p=0.157, Holm p=0.184
+  yH2AX   40-80 nm: 0.200 vs 0.247, p=0.0828, Holm p=0.184
+  yH2AX  80-120 nm: 0.047 vs 0.063, p=0.0449, Holm p=0.179
+  yH2AX 120-160 nm: 0.000 vs 0.015, p=0.0613, Holm p=0.184
+  yH2AX 160-200 nm: 0.000 vs 0.000, p=0.012, Holm p=0.0601
+  yH2AX    >200 nm: 0.000 vs 0.000, p=0.00947, Holm p=0.0568
+
+Pooled share of holes born at or beyond 40 nm and 80 nm (cell line, marker, timepoint)
+  NHDF 53BP1   0.08h: 41.2% / 7.1% (4655 holes, 28 nuclei)
+  NHDF 53BP1    0.5h: 47.2% / 6.8% (18299 holes, 24 nuclei)
+  NHDF 53BP1      1h: 48.4% / 7.2% (23700 holes, 25 nuclei)
+  NHDF 53BP1     24h: 47.4% / 5.9% (9497 holes, 23 nuclei)
+  NHDF 53BP1      4h: 48.9% / 6.4% (14752 holes, 21 nuclei)
+  NHDF 53BP1      8h: 49.1% / 7.3% (13827 holes, 24 nuclei)
+  NHDF 53BP1 control: 43.1% / 10.9% (4012 holes, 20 nuclei)
+  NHDF yH2AX   0.08h: 28.9% / 7.2% (2695 holes, 28 nuclei)
+  NHDF yH2AX    0.5h: 40.0% / 11.1% (4620 holes, 24 nuclei)
+  NHDF yH2AX      1h: 42.5% / 11.3% (9810 holes, 25 nuclei)
+  NHDF yH2AX     24h: 30.4% / 7.5% (5370 holes, 23 nuclei)
+  NHDF yH2AX      4h: 41.2% / 10.9% (6073 holes, 21 nuclei)
+  NHDF yH2AX      8h: 32.4% / 8.9% (796 holes, 24 nuclei)
+  NHDF yH2AX control: 22.8% / 7.7% (482 holes, 20 nuclei)
+   U87 53BP1   0.08h: 53.4% / 9.1% (1140 holes, 22 nuclei)
+   U87 53BP1    0.5h: 63.4% / 9.5% (1815 holes, 23 nuclei)
+   U87 53BP1      1h: 58.0% / 9.1% (2252 holes, 26 nuclei)
+   U87 53BP1     24h: 47.3% / 7.3% (6426 holes, 22 nuclei)
+   U87 53BP1      4h: 54.0% / 6.5% (522 holes, 20 nuclei)
+   U87 53BP1      8h: 43.7% / 5.5% (14491 holes, 26 nuclei)
+   U87 53BP1 control: n/a (0 holes, 22 nuclei)
+   U87 yH2AX   0.08h: 24.3% / 5.9% (510 holes, 22 nuclei)
+   U87 yH2AX    0.5h: 32.4% / 9.5% (494 holes, 23 nuclei)
+   U87 yH2AX      1h: 40.3% / 11.1% (1113 holes, 26 nuclei)
+   U87 yH2AX     24h: 22.2% / 3.7% (463 holes, 22 nuclei)
+   U87 yH2AX      4h: 92.9% / 21.4% (14 holes, 20 nuclei)
+   U87 yH2AX      8h: 26.0% / 7.2% (1909 holes, 26 nuclei)
+   U87 yH2AX control: 13.5% / 1.9% (104 holes, 22 nuclei)
+
+Nuclei with fewer than 5 holes, left out of the tests: {'NHDF/53BP1': 30, 'NHDF/yH2AX': 34, 'U87/53BP1': 79, 'U87/yH2AX': 96}

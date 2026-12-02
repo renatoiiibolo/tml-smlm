@@ -1,0 +1,47 @@
+{
+ "equal_null": {
+  "studies": 1000,
+  "rate": {
+   "rate": 0.047,
+   "mc_se": 0.007,
+   "n": 1000
+  },
+  "state": "IN",
+  "mstar_median": 88.0,
+  "kept_median": [
+   41.0,
+   41.0
+  ],
+  "share_remaining_median": 0.998
+ },
+ "disjoint_null": {
+  "studies": 1000,
+  "rate": {
+   "rate": 0.048,
+   "mc_se": 0.007,
+   "n": 1000
+  },
+  "state": "IN",
+  "mstar_median": 44.0,
+  "kept_median": [
+   41.0,
+   50.0
+  ],
+  "share_remaining_median": 0.999
+ },
+ "disjoint_shape": {
+  "studies": 1000,
+  "rate": {
+   "rate": 0.987,
+   "mc_se": 0.004,
+   "n": 1000
+  },
+  "state": "power",
+  "mstar_median": 44.0,
+  "kept_median": [
+   41.0,
+   50.0
+  ],
+  "share_remaining_median": 1.0
+ }
+}

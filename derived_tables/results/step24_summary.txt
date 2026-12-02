@@ -1,0 +1,13 @@
+step24_group_level_resampling: summary
+======================================================================
+
+view3 kuentzelmann  (audited level, U87 minus NHDF): rho 0.5339 and 0.1598, difference 0.3741; nucleus bootstrap [0.1506, 0.5865]; group bootstrap [0.1807, 0.6151] (7 and 7 groups, 2000 draws, share of draws at or below zero 0.0005)
+  drop one timepoint: 0.08h 0.435; 0.5h 0.394; 1h 0.3899; 24h 0.4203; 4h 0.2879; 8h 0.3679; control 0.3298  (range 0.2879 to 0.435)
+view3 hahn  (audited level, MCF7 minus HGF): rho 0.2952 and 0.1488, difference 0.1464; nucleus bootstrap [-0.0328, 0.3158]; group bootstrap [-0.1112, 0.318] (14 and 14 groups, 2000 draws, share of draws at or below zero 0.1799)
+  drop one timepoint: 0.16h 0.0136; 0.5h 0.1878; 1h 0.1615; 24h 0.1687; 2h 0.1143; 3h 0.1673; 48h 0.1663  (range 0.0136 to 0.1878)
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 (audited level, MCF7 minus HGF): rho 0.3263 and 0.1776, difference 0.1486; nucleus bootstrap [-0.0174, 0.3012]; group bootstrap [-0.0944, 0.2934] (14 and 14 groups, 2000 draws, share of draws at or below zero 0.2429)
+  drop one timepoint: 0.16h 0.0479; 0.5h 0.1973; 1h 0.1102; 24h 0.1766; 2h 0.175; 3h 0.154; 48h 0.1788  (range 0.0479 to 0.1973)
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 (audited level, U87 minus NHDF): rho 0.38 and 0.2246, difference 0.1554; nucleus bootstrap [-0.0533, 0.369]; group bootstrap [-0.068, 0.3998] (7 and 7 groups, 2000 draws, share of draws at or below zero 0.0965)
+  drop one timepoint: 0.08h 0.1023; 0.5h 0.188; 1h 0.1546; 24h 0.186; 4h 0.2178; 8h 0.1402; control 0.1073  (range 0.1023 to 0.2178)
+view2 hahn hahn/yH2AX-Mre11/noise_h1 (audited level, MCF7 minus HGF): rho 0.1943 and 0.0041, difference 0.1902; nucleus bootstrap [0.0215, 0.3509]; group bootstrap [-0.0088, 0.3398] (14 and 14 groups, 2000 draws, share of draws at or below zero 0.0325)
+  drop one timepoint: 0.16h 0.2329; 0.5h 0.2189; 1h 0.1456; 24h 0.2084; 2h 0.1039; 3h 0.1398; 48h 0.2276  (range 0.1039 to 0.2329)

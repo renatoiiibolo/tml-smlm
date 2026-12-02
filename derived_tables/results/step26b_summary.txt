@@ -1,0 +1,15 @@
+step26b_group_count_overlap: summary
+======================================================================
+
+A_hahn_Mre11 (cell type, n=284): AUC of |dc| 0.537, of |dlog c| 0.539, of |dsqrt c| 0.542; median count 14479 in HGF and 8076 in the other group
+A_hahn_yH2AX (cell type, n=284): AUC of |dc| 0.59, of |dlog c| 0.602, of |dsqrt c| 0.604; median count 18596 in HGF and 8890 in the other group
+A_kuentzelmann_53BP1 (cell type, n=284): AUC of |dc| 0.549, of |dlog c| 0.553, of |dsqrt c| 0.555; median count 10058 in NHDF and 4699 in the other group
+A_kuentzelmann_yH2AX (cell type, n=284): AUC of |dc| 0.549, of |dlog c| 0.563, of |dsqrt c| 0.558; median count 4390 in NHDF and 2249 in the other group
+B_hahn_HGF_Mre11 (irradiated against unirradiated, n=263): AUC of |dc| 0.499, of |dlog c| 0.499, of |dsqrt c| 0.499; median count 12716 in unirradiated and 14479 in the other group
+B_hahn_HGF_yH2AX (irradiated against unirradiated, n=263): AUC of |dc| 0.516, of |dlog c| 0.521, of |dsqrt c| 0.522; median count 14785 in unirradiated and 18596 in the other group
+B_hahn_MCF7_Mre11 (irradiated against unirradiated, n=287): AUC of |dc| 0.511, of |dlog c| 0.508, of |dsqrt c| 0.51; median count 5663 in unirradiated and 8076 in the other group
+B_hahn_MCF7_yH2AX (irradiated against unirradiated, n=287): AUC of |dc| 0.583, of |dlog c| 0.587, of |dsqrt c| 0.588; median count 4777 in unirradiated and 8890 in the other group
+B_kuentzelmann_NHDF_53BP1 (irradiated against unirradiated, n=165): AUC of |dc| 0.565, of |dlog c| 0.511, of |dsqrt c| 0.54; median count 15634 in unirradiated and 10058 in the other group
+B_kuentzelmann_NHDF_yH2AX (irradiated against unirradiated, n=165): AUC of |dc| 0.451, of |dlog c| 0.52, of |dsqrt c| 0.481; median count 2286 in unirradiated and 4390 in the other group
+B_kuentzelmann_U87_53BP1 (irradiated against unirradiated, n=161): AUC of |dc| 0.541, of |dlog c| 0.898, of |dsqrt c| 0.707; median count 244 in unirradiated and 4699 in the other group
+B_kuentzelmann_U87_yH2AX (irradiated against unirradiated, n=161): AUC of |dc| 0.564, of |dlog c| 0.797, of |dsqrt c| 0.679; median count 354 in unirradiated and 2249 in the other group

@@ -1,0 +1,42 @@
+{
+  "hahn/Mre11": {
+    "n_real_timepoints": 7,
+    "n_dose_levels": 1,
+    "control_structure": "timepoint_matched",
+    "n_nuclei": 550,
+    "co_stained_fraction": 1.0,
+    "co_stain_size_qc": {
+      "agree": 550
+    }
+  },
+  "hahn/yH2AX": {
+    "n_real_timepoints": 7,
+    "n_dose_levels": 1,
+    "control_structure": "timepoint_matched",
+    "n_nuclei": 550,
+    "co_stained_fraction": 1.0,
+    "co_stain_size_qc": {
+      "agree": 550
+    }
+  },
+  "kuentzelmann/53BP1": {
+    "n_real_timepoints": 6,
+    "n_dose_levels": 1,
+    "control_structure": "pooled",
+    "n_nuclei": 326,
+    "co_stained_fraction": 1.0,
+    "co_stain_size_qc": {
+      "agree": 326
+    }
+  },
+  "kuentzelmann/yH2AX": {
+    "n_real_timepoints": 6,
+    "n_dose_levels": 1,
+    "control_structure": "pooled",
+    "n_nuclei": 326,
+    "co_stained_fraction": 1.0,
+    "co_stain_size_qc": {
+      "agree": 326
+    }
+  }
+}

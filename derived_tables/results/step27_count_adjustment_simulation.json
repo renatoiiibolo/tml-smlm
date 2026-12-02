@@ -1,0 +1,407 @@
+{
+ "equal_null": {
+  "studies": 1000,
+  "median_count": [
+   116.5,
+   113.0
+  ],
+  "share_at_cap": [
+   0.0,
+   0.0
+  ],
+  "stratified_free_share": 1.0,
+  "rejection": {
+   "none": {
+    "rate": 0.033,
+    "mc_se": 0.006
+   },
+   "linear": {
+    "rate": 0.038,
+    "mc_se": 0.006
+   },
+   "log": {
+    "rate": 0.038,
+    "mc_se": 0.006
+   },
+   "capped": {
+    "rate": 0.038,
+    "mc_se": 0.006
+   },
+   "stratified": {
+    "rate": 0.031,
+    "mc_se": 0.005
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.446,
+   "linear": 0.006,
+   "log": 0.0,
+   "capped": 0.004
+  }
+ },
+ "count_null": {
+  "studies": 1000,
+  "median_count": [
+   123.5,
+   243.0
+  ],
+  "share_at_cap": [
+   0.0,
+   0.072
+  ],
+  "stratified_free_share": 0.782,
+  "rejection": {
+   "none": {
+    "rate": 0.953,
+    "mc_se": 0.007
+   },
+   "linear": {
+    "rate": 0.123,
+    "mc_se": 0.01
+   },
+   "log": {
+    "rate": 0.056,
+    "mc_se": 0.007
+   },
+   "capped": {
+    "rate": 0.103,
+    "mc_se": 0.01
+   },
+   "stratified": {
+    "rate": 0.029,
+    "mc_se": 0.005
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.648,
+   "linear": 0.097,
+   "log": 0.04,
+   "capped": 0.013
+  }
+ },
+ "straddle_null": {
+  "studies": 1000,
+  "median_count": [
+   207.0,
+   836.0
+  ],
+  "share_at_cap": [
+   0.024,
+   0.976
+  ],
+  "stratified_free_share": 0.435,
+  "rejection": {
+   "none": {
+    "rate": 0.995,
+    "mc_se": 0.002
+   },
+   "linear": {
+    "rate": 0.5,
+    "mc_se": 0.016
+   },
+   "log": {
+    "rate": 0.078,
+    "mc_se": 0.008
+   },
+   "capped": {
+    "rate": 0.04,
+    "mc_se": 0.006
+   },
+   "stratified": {
+    "rate": 0.011,
+    "mc_se": 0.003
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.367,
+   "linear": 0.048,
+   "log": -0.275,
+   "capped": -0.124
+  }
+ },
+ "above_cap_null": {
+  "studies": 1000,
+  "median_count": [
+   572.0,
+   1127.0
+  ],
+  "share_at_cap": [
+   0.878,
+   0.999
+  ],
+  "stratified_free_share": 0.941,
+  "rejection": {
+   "none": {
+    "rate": 0.04,
+    "mc_se": 0.006
+   },
+   "linear": {
+    "rate": 0.034,
+    "mc_se": 0.006
+   },
+   "log": {
+    "rate": 0.021,
+    "mc_se": 0.005
+   },
+   "capped": {
+    "rate": 0.031,
+    "mc_se": 0.005
+   },
+   "stratified": {
+    "rate": 0.035,
+    "mc_se": 0.006
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.024,
+   "linear": -0.008,
+   "log": -0.077,
+   "capped": -0.003
+  }
+ },
+ "shape_equal": {
+  "studies": 1000,
+  "median_count": [
+   132.0,
+   127.0
+  ],
+  "share_at_cap": [
+   0.0,
+   0.0
+  ],
+  "stratified_free_share": 1.0,
+  "rejection": {
+   "none": {
+    "rate": 0.779,
+    "mc_se": 0.013
+   },
+   "linear": {
+    "rate": 0.328,
+    "mc_se": 0.015
+   },
+   "log": {
+    "rate": 0.35,
+    "mc_se": 0.015
+   },
+   "capped": {
+    "rate": 0.329,
+    "mc_se": 0.015
+   },
+   "stratified": {
+    "rate": 0.786,
+    "mc_se": 0.013
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.215,
+   "linear": -0.001,
+   "log": 0.017,
+   "capped": -0.002
+  }
+ },
+ "shape_aligned": {
+  "studies": 1000,
+  "median_count": [
+   148.5,
+   256.5
+  ],
+  "share_at_cap": [
+   0.0,
+   0.074
+  ],
+  "stratified_free_share": 0.782,
+  "rejection": {
+   "none": {
+    "rate": 0.038,
+    "mc_se": 0.006
+   },
+   "linear": {
+    "rate": 0.03,
+    "mc_se": 0.005
+   },
+   "log": {
+    "rate": 0.019,
+    "mc_se": 0.004
+   },
+   "capped": {
+    "rate": 0.032,
+    "mc_se": 0.006
+   },
+   "stratified": {
+    "rate": 0.033,
+    "mc_se": 0.006
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.121,
+   "linear": -0.01,
+   "log": -0.043,
+   "capped": -0.021
+  }
+ },
+ "shape_opposed": {
+  "studies": 1000,
+  "median_count": [
+   249.5,
+   120.5
+  ],
+  "share_at_cap": [
+   0.075,
+   0.0
+  ],
+  "stratified_free_share": 0.775,
+  "rejection": {
+   "none": {
+    "rate": 0.986,
+    "mc_se": 0.004
+   },
+   "linear": {
+    "rate": 0.639,
+    "mc_se": 0.015
+   },
+   "log": {
+    "rate": 0.541,
+    "mc_se": 0.016
+   },
+   "capped": {
+    "rate": 0.643,
+    "mc_se": 0.015
+   },
+   "stratified": {
+    "rate": 0.401,
+    "mc_se": 0.015
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.587,
+   "linear": 0.104,
+   "log": 0.102,
+   "capped": 0.036
+  }
+ },
+ "area_shift": {
+  "studies": 1000,
+  "median_count": [
+   1171.0,
+   1351.5
+  ],
+  "share_at_cap": [
+   0.999,
+   0.999
+  ],
+  "stratified_free_share": 0.999,
+  "rejection": {
+   "none": {
+    "rate": 0.998,
+    "mc_se": 0.001
+   },
+   "linear": {
+    "rate": 0.914,
+    "mc_se": 0.009
+   },
+   "log": {
+    "rate": 0.91,
+    "mc_se": 0.009
+   },
+   "capped": {
+    "rate": 0.996,
+    "mc_se": 0.002
+   },
+   "sqrt_area": {
+    "rate": 0.069,
+    "mc_se": 0.008
+   },
+   "stratified": {
+    "rate": 0.998,
+    "mc_se": 0.001
+   }
+  },
+  "mean_rho_with_count": {
+   "none": -0.001,
+   "linear": 0.0,
+   "log": -0.0,
+   "capped": -0.001,
+   "sqrt_area": -0.001
+  }
+ },
+ "disjoint_null": {
+  "studies": 1000,
+  "median_count": [
+   60.0,
+   836.5
+  ],
+  "share_at_cap": [
+   0.0,
+   0.977
+  ],
+  "stratified_free_share": 0.084,
+  "rejection": {
+   "none": {
+    "rate": 0.99,
+    "mc_se": 0.003
+   },
+   "linear": {
+    "rate": 0.812,
+    "mc_se": 0.012
+   },
+   "log": {
+    "rate": 0.252,
+    "mc_se": 0.014
+   },
+   "capped": {
+    "rate": 0.17,
+    "mc_se": 0.012
+   },
+   "stratified": {
+    "rate": 0.018,
+    "mc_se": 0.004
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.579,
+   "linear": 0.075,
+   "log": -0.159,
+   "capped": -0.075
+  }
+ },
+ "disjoint_shape": {
+  "studies": 1000,
+  "median_count": [
+   57.5,
+   795.0
+  ],
+  "share_at_cap": [
+   0.0,
+   0.977
+  ],
+  "stratified_free_share": 0.08,
+  "rejection": {
+   "none": {
+    "rate": 0.991,
+    "mc_se": 0.003
+   },
+   "linear": {
+    "rate": 0.374,
+    "mc_se": 0.015
+   },
+   "log": {
+    "rate": 0.13,
+    "mc_se": 0.011
+   },
+   "capped": {
+    "rate": 0.102,
+    "mc_se": 0.01
+   },
+   "stratified": {
+    "rate": 0.004,
+    "mc_se": 0.002
+   }
+  },
+  "mean_rho_with_count": {
+   "none": 0.481,
+   "linear": 0.058,
+   "log": -0.122,
+   "capped": -0.037
+  }
+ }
+}

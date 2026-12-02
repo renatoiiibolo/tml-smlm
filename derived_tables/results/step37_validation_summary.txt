@@ -1,0 +1,10 @@
+step37_depth_matched_test (validation): size and power of the depth-matched energy test on simulated nuclei
+====================================================================================================
+Groups thinned to the 20th percentile of the number of points of group 0; labels permuted without restriction; 499 permutations; rate of p < 0.05 with its Monte Carlo SE.
+
+scenario           studies     rate     SE    state  m* (median)   kept g0/g1 (median)  share remaining
+equal_null            1000    0.047  0.007       IN           88          [41.0, 41.0]            0.998
+disjoint_null         1000    0.048  0.007       IN           44          [41.0, 50.0]            0.999
+disjoint_shape        1000    0.987  0.004    power           44          [41.0, 50.0]              1.0
+
+States against the zone 0.025 to 0.075 (IN = inside with the upper 95% limit at or below 0.075; IN* = inside, upper limit above 0.075); equal_null and disjoint_null are sizes, disjoint_shape is power.

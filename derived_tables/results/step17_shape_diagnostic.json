@@ -1,0 +1,757 @@
+[
+  {
+    "label": "hahn/Mre11/scaleC_h0/lambda1",
+    "source": "hahn",
+    "marker": "Mre11",
+    "scale": "scaleC",
+    "hom": "h0",
+    "k_order": 1,
+    "lambda_which": "min",
+    "lam_min": 0.3866551204764865,
+    "ba_at_this_lambda": 0.6493314262584542,
+    "shape_diagnostic": {
+      "n_active": 1,
+      "n_active_blocks": 1,
+      "block_sizes": [
+        1
+      ],
+      "largest_block_grid_span": [
+        299,
+        299
+      ],
+      "largest_block_n": 1,
+      "largest_block_beta_range": 0.0,
+      "active_amplitude": 0.000741,
+      "normalized_largest_block_range": 0.0,
+      "hoyer_sparsity_of_block_diffs": null,
+      "verdict": "flat / piecewise-constant-like within its largest active block (favors a true L1-fusion penalty)"
+    },
+    "plot_path": "results/step17_beta_profiles/hahn_Mre11_scaleC_h0_lambda1.png",
+    "l1_fusion_comparison": {
+      "same_lambda": {
+        "lambda_used": 0.3866551204764865,
+        "note": "lam1=lam2=the same lambda step6's own CV already selected for this panel. This is a same-nominal-penalty-coefficient comparison, NOT a same-sparsity one -- an L2-squared coefficient and an L1 coefficient are different units with no exact equivalence, which is exactly why n_active can (and, in development testing, did) differ a great deal here even though both fits use literally the same lambda number.",
+        "converged": false,
+        "n_iter": 20000,
+        "shape_diagnostic": {
+          "n_active": 5,
+          "n_active_blocks": 1,
+          "block_sizes": [
+            5
+          ],
+          "largest_block_grid_span": [
+            295,
+            299
+          ],
+          "largest_block_n": 5,
+          "largest_block_beta_range": 0.0,
+          "active_amplitude": 0.00015,
+          "normalized_largest_block_range": 0.0,
+          "hoyer_sparsity_of_block_diffs": 0.0388,
+          "verdict": "ambiguous -- neither pattern clearly dominates"
+        },
+        "beta_distance_l2_norm": 0.000663,
+        "beta_distance_relative_to_l2_norm": 0.894449,
+        "active_set_jaccard_vs_l2": 0.2,
+        "n_active_l1_fusion": 5,
+        "n_active_l2": 1,
+        "comparison_plot_path": "results/step17_beta_profiles/hahn_Mre11_scaleC_h0_lambda1_l1fusion_compare.png"
+      },
+      "sparsity_matched": {
+        "note": "lam1=lam2 scaled together by a single multiplier, swept over a wide log-spaced grid (see module docstring), to the value whose resulting active-coefficient count is closest to the L2 model's own -- the more meaningful of the two comparisons for asking what a true fused lasso would actually select at comparable sparsity.",
+        "multiplier_used": 2000.0,
+        "lambda_used": 773.310240952973,
+        "converged": true,
+        "target_n_active": 1,
+        "achieved_n_active": 0,
+        "achieved_gap": 1,
+        "clean_match": true,
+        "nearest_below": {
+          "multiplier": 2000.0,
+          "lambda": 773.310240952973,
+          "n_active": 0,
+          "converged": true
+        },
+        "nearest_above": {
+          "multiplier": 1.4750404028693884,
+          "lambda": 0.5703319246791485,
+          "n_active": 6,
+          "converged": false
+        },
+        "shape_diagnostic": {
+          "n_active": 0,
+          "n_active_blocks": 0,
+          "verdict": "no active coefficients -- panel selected nothing at lam_min"
+        },
+        "beta_distance_l2_norm": 0.000741,
+        "beta_distance_relative_to_l2_norm": 1.0,
+        "active_set_jaccard_vs_l2": 0.0,
+        "sweep_summary": [
+          {
+            "multiplier": 2000.0,
+            "lambda": 773.310240952973,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 1394.5005557879306,
+            "lambda": 539.1907804027096,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 972.3159000464225,
+            "lambda": 375.9509214736529,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 677.9475315080889,
+            "lambda": 262.1318844719967,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 472.69910474154227,
+            "lambda": 182.77152929296832,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 329.58958214126886,
+            "lambda": 127.43749959062716,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 229.8064277389556,
+            "lambda": 88.85583200367685,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 160.2325956028062,
+            "lambda": 61.95475355706317,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 111.72222181172786,
+            "lambda": 43.19796913451438,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 77.89835020515844,
+            "lambda": 30.11979598349507,
+            "n_active": 29,
+            "converged": false
+          },
+          {
+            "multiplier": 54.31464632802811,
+            "lambda": 21.001036119601462,
+            "n_active": 24,
+            "converged": false
+          },
+          {
+            "multiplier": 37.87090224593003,
+            "lambda": 14.64297827045332,
+            "n_active": 16,
+            "converged": false
+          },
+          {
+            "multiplier": 26.405497115069892,
+            "lambda": 10.209820668268865,
+            "n_active": 15,
+            "converged": false
+          },
+          {
+            "multiplier": 18.41124020141077,
+            "lambda": 7.118800298198012,
+            "n_active": 14,
+            "converged": false
+          },
+          {
+            "multiplier": 12.837242346806203,
+            "lambda": 4.9635854861902065,
+            "n_active": 13,
+            "converged": false
+          },
+          {
+            "multiplier": 8.950770793702793,
+            "lambda": 3.46086135959657,
+            "n_active": 12,
+            "converged": false
+          },
+          {
+            "multiplier": 6.24092742327446,
+            "lambda": 2.4130865447311947,
+            "n_active": 11,
+            "converged": false
+          },
+          {
+            "multiplier": 4.351488380194185,
+            "lambda": 1.6825252638960138,
+            "n_active": 9,
+            "converged": false
+          },
+          {
+            "multiplier": 3.034076482342753,
+            "lambda": 1.1731412078151116,
+            "n_active": 8,
+            "converged": true
+          },
+          {
+            "multiplier": 2.115510670465029,
+            "lambda": 0.8179730331579484,
+            "n_active": 7,
+            "converged": false
+          },
+          {
+            "multiplier": 1.4750404028693884,
+            "lambda": 0.5703319246791485,
+            "n_active": 6,
+            "converged": false
+          },
+          {
+            "multiplier": 1.0284723308055075,
+            "lambda": 0.39766409297433636,
+            "n_active": 16,
+            "converged": false
+          },
+          {
+            "multiplier": 0.7171026184603941,
+            "lambda": 0.2772713993348076,
+            "n_active": 16,
+            "converged": false
+          },
+          {
+            "multiplier": 0.5,
+            "lambda": 0.19332756023824324,
+            "n_active": 12,
+            "converged": false
+          }
+        ],
+        "sweep_plot_path": "results/step17_beta_profiles/hahn_Mre11_scaleC_h0_lambda1_l1fusion_sweep.png",
+        "comparison_plot_path": "results/step17_beta_profiles/hahn_Mre11_scaleC_h0_lambda1_sparsity_matched_l1fusion_compare.png"
+      }
+    }
+  },
+  {
+    "label": "kuentzelmann/yH2AX/scaleC_h1/lambda1",
+    "source": "kuentzelmann",
+    "marker": "yH2AX",
+    "scale": "scaleC",
+    "hom": "h1",
+    "k_order": 1,
+    "lambda_which": "min",
+    "lam_min": 2.420997871296949,
+    "ba_at_this_lambda": 0.5921401515151515,
+    "shape_diagnostic": {
+      "n_active": 2,
+      "n_active_blocks": 2,
+      "block_sizes": [
+        1,
+        1
+      ],
+      "largest_block_grid_span": [
+        218,
+        218
+      ],
+      "largest_block_n": 1,
+      "largest_block_beta_range": 0.0,
+      "active_amplitude": 0.000172,
+      "normalized_largest_block_range": 0.0,
+      "hoyer_sparsity_of_block_diffs": null,
+      "verdict": "flat / piecewise-constant-like within its largest active block (favors a true L1-fusion penalty)"
+    },
+    "plot_path": "results/step17_beta_profiles/kuentzelmann_yH2AX_scaleC_h1_lambda1.png",
+    "l1_fusion_comparison": {
+      "same_lambda": {
+        "lambda_used": 2.420997871296949,
+        "note": "lam1=lam2=the same lambda step6's own CV already selected for this panel. This is a same-nominal-penalty-coefficient comparison, NOT a same-sparsity one -- an L2-squared coefficient and an L1 coefficient are different units with no exact equivalence, which is exactly why n_active can (and, in development testing, did) differ a great deal here even though both fits use literally the same lambda number.",
+        "converged": false,
+        "n_iter": 20000,
+        "shape_diagnostic": {
+          "n_active": 73,
+          "n_active_blocks": 2,
+          "block_sizes": [
+            21,
+            52
+          ],
+          "largest_block_grid_span": [
+            195,
+            246
+          ],
+          "largest_block_n": 52,
+          "largest_block_beta_range": 8e-06,
+          "active_amplitude": 1.4e-05,
+          "normalized_largest_block_range": 0.5749,
+          "hoyer_sparsity_of_block_diffs": 0.9211,
+          "verdict": "smoothly graded within its largest active block (consistent with the implemented L2 choice)"
+        },
+        "beta_distance_l2_norm": 0.000186,
+        "beta_distance_relative_to_l2_norm": 0.991109,
+        "active_set_jaccard_vs_l2": 0.0274,
+        "n_active_l1_fusion": 73,
+        "n_active_l2": 2,
+        "comparison_plot_path": "results/step17_beta_profiles/kuentzelmann_yH2AX_scaleC_h1_lambda1_l1fusion_compare.png"
+      },
+      "sparsity_matched": {
+        "note": "lam1=lam2 scaled together by a single multiplier, swept over a wide log-spaced grid (see module docstring), to the value whose resulting active-coefficient count is closest to the L2 model's own -- the more meaningful of the two comparisons for asking what a true fused lasso would actually select at comparable sparsity.",
+        "multiplier_used": 2000.0,
+        "lambda_used": 4841.995742593898,
+        "converged": true,
+        "target_n_active": 2,
+        "achieved_n_active": 0,
+        "achieved_gap": 2,
+        "clean_match": false,
+        "nearest_below": {
+          "multiplier": 2000.0,
+          "lambda": 4841.995742593898,
+          "n_active": 0,
+          "converged": true
+        },
+        "nearest_above": {
+          "multiplier": 6.24092742327446,
+          "lambda": 15.109272006666222,
+          "n_active": 28,
+          "converged": false
+        },
+        "shape_diagnostic": {
+          "n_active": 0,
+          "n_active_blocks": 0,
+          "verdict": "no active coefficients -- panel selected nothing at lam_min"
+        },
+        "beta_distance_l2_norm": 0.000188,
+        "beta_distance_relative_to_l2_norm": 1.0,
+        "active_set_jaccard_vs_l2": 0.0,
+        "sweep_summary": [
+          {
+            "multiplier": 2000.0,
+            "lambda": 4841.995742593898,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 1394.5005557879306,
+            "lambda": 3376.0828770849926,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 972.3159000464225,
+            "lambda": 2353.974724240566,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 677.9475315080889,
+            "lambda": 1641.3095306321045,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 472.69910474154227,
+            "lambda": 1144.4035263432474,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 329.58958214126886,
+            "lambda": 797.9356767656628,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 229.8064277389556,
+            "lambda": 556.3608723663676,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 160.2325956028062,
+            "lambda": 387.92277286677876,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 111.72222181172786,
+            "lambda": 270.4792611827587,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 77.89835020515844,
+            "lambda": 188.59174002423282,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 54.31464632802811,
+            "lambda": 131.4956431404027,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 37.87090224593003,
+            "lambda": 91.68537372149146,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 26.405497115069892,
+            "lambda": 63.92765230612194,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 18.41124020141077,
+            "lambda": 44.57357333555229,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 12.837242346806203,
+            "lambda": 31.078936394940868,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 8.950770793702793,
+            "lambda": 21.669797038021365,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 6.24092742327446,
+            "lambda": 15.109272006666222,
+            "n_active": 28,
+            "converged": false
+          },
+          {
+            "multiplier": 4.351488380194185,
+            "lambda": 10.534944105423532,
+            "n_active": 46,
+            "converged": false
+          },
+          {
+            "multiplier": 3.034076482342753,
+            "lambda": 7.345492705103941,
+            "n_active": 52,
+            "converged": false
+          },
+          {
+            "multiplier": 2.115510670465029,
+            "lambda": 5.121646829901817,
+            "n_active": 51,
+            "converged": false
+          },
+          {
+            "multiplier": 1.4750404028693884,
+            "lambda": 3.5710696754237836,
+            "n_active": 61,
+            "converged": false
+          },
+          {
+            "multiplier": 1.0284723308055075,
+            "lambda": 2.4899293235679454,
+            "n_active": 86,
+            "converged": false
+          },
+          {
+            "multiplier": 0.7171026184603941,
+            "lambda": 1.7361039127940825,
+            "n_active": 98,
+            "converged": false
+          },
+          {
+            "multiplier": 0.5,
+            "lambda": 1.2104989356484745,
+            "n_active": 95,
+            "converged": false
+          }
+        ],
+        "sweep_plot_path": "results/step17_beta_profiles/kuentzelmann_yH2AX_scaleC_h1_lambda1_l1fusion_sweep.png",
+        "comparison_plot_path": "results/step17_beta_profiles/kuentzelmann_yH2AX_scaleC_h1_lambda1_sparsity_matched_l1fusion_compare.png"
+      }
+    }
+  },
+  {
+    "label": "hahn/yH2AX/noise_h1/lambda2",
+    "source": "hahn",
+    "marker": "yH2AX",
+    "scale": "noise",
+    "hom": "h1",
+    "k_order": 2,
+    "lambda_which": "min",
+    "lam_min": 0.07065532845677863,
+    "ba_at_this_lambda": 0.6314957542999183,
+    "shape_diagnostic": {
+      "n_active": 25,
+      "n_active_blocks": 21,
+      "block_sizes": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "largest_block_grid_span": [
+        47,
+        48
+      ],
+      "largest_block_n": 2,
+      "largest_block_beta_range": 0.003687,
+      "active_amplitude": 0.003817,
+      "normalized_largest_block_range": 0.9659,
+      "hoyer_sparsity_of_block_diffs": null,
+      "verdict": "smoothly graded within its largest active block (consistent with the implemented L2 choice)"
+    },
+    "plot_path": "results/step17_beta_profiles/hahn_yH2AX_noise_h1_lambda2.png",
+    "l1_fusion_comparison": {
+      "same_lambda": {
+        "lambda_used": 0.07065532845677863,
+        "note": "lam1=lam2=the same lambda step6's own CV already selected for this panel. This is a same-nominal-penalty-coefficient comparison, NOT a same-sparsity one -- an L2-squared coefficient and an L1 coefficient are different units with no exact equivalence, which is exactly why n_active can (and, in development testing, did) differ a great deal here even though both fits use literally the same lambda number.",
+        "converged": true,
+        "n_iter": 12128,
+        "shape_diagnostic": {
+          "n_active": 111,
+          "n_active_blocks": 20,
+          "block_sizes": [
+            6,
+            16,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            4,
+            3,
+            10,
+            4,
+            4,
+            4,
+            10,
+            6,
+            7,
+            5,
+            3
+          ],
+          "largest_block_grid_span": [
+            42,
+            57
+          ],
+          "largest_block_n": 16,
+          "largest_block_beta_range": 0.000616,
+          "active_amplitude": 0.001089,
+          "normalized_largest_block_range": 0.5657,
+          "hoyer_sparsity_of_block_diffs": 0.8566,
+          "verdict": "smoothly graded within its largest active block (consistent with the implemented L2 choice)"
+        },
+        "beta_distance_l2_norm": 0.00626,
+        "beta_distance_relative_to_l2_norm": 0.90714,
+        "active_set_jaccard_vs_l2": 0.2252,
+        "n_active_l1_fusion": 111,
+        "n_active_l2": 25,
+        "comparison_plot_path": "results/step17_beta_profiles/hahn_yH2AX_noise_h1_lambda2_l1fusion_compare.png"
+      },
+      "sparsity_matched": {
+        "note": "lam1=lam2 scaled together by a single multiplier, swept over a wide log-spaced grid (see module docstring), to the value whose resulting active-coefficient count is closest to the L2 model's own -- the more meaningful of the two comparisons for asking what a true fused lasso would actually select at comparable sparsity.",
+        "multiplier_used": 2000.0,
+        "lambda_used": 141.31065691355727,
+        "converged": true,
+        "target_n_active": 25,
+        "achieved_n_active": 0,
+        "achieved_gap": 25,
+        "clean_match": false,
+        "nearest_below": {
+          "multiplier": 2000.0,
+          "lambda": 141.31065691355727,
+          "n_active": 0,
+          "converged": true
+        },
+        "nearest_above": {
+          "multiplier": 37.87090224593003,
+          "lambda": 2.6757810371407422,
+          "n_active": 57,
+          "converged": false
+        },
+        "shape_diagnostic": {
+          "n_active": 0,
+          "n_active_blocks": 0,
+          "verdict": "no active coefficients -- panel selected nothing at lam_min"
+        },
+        "beta_distance_l2_norm": 0.006901,
+        "beta_distance_relative_to_l2_norm": 1.0,
+        "active_set_jaccard_vs_l2": 0.0,
+        "sweep_summary": [
+          {
+            "multiplier": 2000.0,
+            "lambda": 141.31065691355727,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 1394.5005557879306,
+            "lambda": 98.52889480235659,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 972.3159000464225,
+            "lambda": 68.69929928152833,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 677.9475315080889,
+            "lambda": 47.900605515166305,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 472.69910474154227,
+            "lambda": 33.39871050673887,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 329.58958214126886,
+            "lambda": 23.287260182123774,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 229.8064277389556,
+            "lambda": 16.237048633374872,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 160.2325956028062,
+            "lambda": 11.321286671798456,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 111.72222181172786,
+            "lambda": 7.89377027802871,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 77.89835020515844,
+            "lambda": 5.503933519986639,
+            "n_active": 0,
+            "converged": true
+          },
+          {
+            "multiplier": 54.31464632802811,
+            "lambda": 3.8376191763205916,
+            "n_active": 64,
+            "converged": false
+          },
+          {
+            "multiplier": 37.87090224593003,
+            "lambda": 2.6757810371407422,
+            "n_active": 57,
+            "converged": false
+          },
+          {
+            "multiplier": 26.405497115069892,
+            "lambda": 1.8656890717297838,
+            "n_active": 87,
+            "converged": false
+          },
+          {
+            "multiplier": 18.41124020141077,
+            "lambda": 1.3008522237273252,
+            "n_active": 104,
+            "converged": false
+          },
+          {
+            "multiplier": 12.837242346806203,
+            "lambda": 0.9070195744928601,
+            "n_active": 118,
+            "converged": false
+          },
+          {
+            "multiplier": 8.950770793702793,
+            "lambda": 0.632419650370412,
+            "n_active": 121,
+            "converged": false
+          },
+          {
+            "multiplier": 6.24092742327446,
+            "lambda": 0.4409547769663741,
+            "n_active": 120,
+            "converged": false
+          },
+          {
+            "multiplier": 4.351488380194185,
+            "lambda": 0.30745584077847576,
+            "n_active": 119,
+            "converged": false
+          },
+          {
+            "multiplier": 3.034076482342753,
+            "lambda": 0.21437367042291472,
+            "n_active": 139,
+            "converged": false
+          },
+          {
+            "multiplier": 2.115510670465029,
+            "lambda": 0.1494721012755266,
+            "n_active": 122,
+            "converged": false
+          },
+          {
+            "multiplier": 1.4750404028693884,
+            "lambda": 0.10421946415175572,
+            "n_active": 111,
+            "converged": false
+          },
+          {
+            "multiplier": 1.0284723308055075,
+            "lambda": 0.07266705034177182,
+            "n_active": 133,
+            "converged": false
+          },
+          {
+            "multiplier": 0.7171026184603941,
+            "lambda": 0.050667121044535156,
+            "n_active": 126,
+            "converged": false
+          },
+          {
+            "multiplier": 0.5,
+            "lambda": 0.035327664228389316,
+            "n_active": 164,
+            "converged": false
+          }
+        ],
+        "sweep_plot_path": "results/step17_beta_profiles/hahn_yH2AX_noise_h1_lambda2_l1fusion_sweep.png",
+        "comparison_plot_path": "results/step17_beta_profiles/hahn_yH2AX_noise_h1_lambda2_sparsity_matched_l1fusion_compare.png"
+      }
+    }
+  }
+]

@@ -1,0 +1,27 @@
+stratum,timepoint,area10_identified,area10_p,area5_identified,area5_p,count10_excess,count10_free_share,count10_holm,count10_identified,count10_p,count5_identified,count5_p,lasso_departure_interval_nm,lasso_departure_median_nm,lasso_departure_supported,lasso_position_2_5_nm,lasso_position_97_5_nm,lasso_position_median_nm,lasso_published_core_nm,lasso_signal_share,lasso_stability,matched_regime,median_m_first,median_m_second,n_first,n_second,verdict
+kuentzelmann/53BP1,0.08h,True,0.001,True,0.001,219.16,1.0,True,True,0.001,True,0.001,,,,,,,,,,True,2000.0,2000.0,28,22,"separated, count and area"
+kuentzelmann/53BP1,0.5h,True,1.0,True,1.0,9.35,1.0,False,True,0.245,True,0.248,,,,,,,,,,True,2000.0,2000.0,24,23,not separated
+kuentzelmann/53BP1,1h,True,0.988,True,0.993,52.89,0.882,False,True,0.034,True,0.034,,,,,,,,,,True,2000.0,2000.0,25,26,not separated
+kuentzelmann/53BP1,24h,True,0.49,True,0.377,12.38,0.933,False,True,0.281,True,0.249,,,,,,,,,,True,2000.0,2000.0,23,22,not separated
+kuentzelmann/53BP1,4h,True,0.085,True,0.05,60.69,0.902,False,True,0.135,True,0.134,,,,,,,,,,True,2000.0,2000.0,21,20,not separated
+kuentzelmann/53BP1,8h,True,0.001,True,0.001,256.64,0.94,True,True,0.001,True,0.001,,,,,,,,,,True,2000.0,2000.0,24,26,"separated, count and area"
+kuentzelmann/yH2AX,0.08h,True,0.002,True,0.001,234.06,0.78,True,True,0.001,True,0.001,"[-18.6, 721.5]",288.2,False,1758.1,2076.1,1840.0,"[1826.2, 1937.2]",0.738,0.057,False,2000.0,1526.5,28,22,"separated, count and area"
+kuentzelmann/yH2AX,0.5h,True,0.545,True,0.256,48.86,0.894,False,True,0.022,True,0.023,"[-680.2, 539.5]",212.6,False,1062.4,2071.4,1923.4,[1923.4],0.216,0.204,True,2000.0,1942.0,24,23,not separated
+kuentzelmann/yH2AX,1h,True,0.96,True,0.958,51.79,0.824,False,True,0.047,True,0.039,"[-877.1, 193.5]",-438.3,False,1058.4,1945.2,1319.3,"[1083.2, 1319.3, 1895.6]",0.276,0.058,True,2000.0,2000.0,25,26,not separated
+kuentzelmann/yH2AX,24h,True,0.254,True,0.266,42.12,0.778,False,True,0.11,True,0.107,,,,,,,[1853.9],0.074,0.324,False,2000.0,1412.0,23,22,not separated
+kuentzelmann/yH2AX,4h,True,1.0,True,1.0,-62.53,0.878,False,True,0.961,True,0.952,,,,,,,[],0.0,,True,2000.0,2000.0,21,20,not separated
+kuentzelmann/yH2AX,8h,True,0.001,True,0.002,153.76,0.92,True,True,0.006,True,0.009,"[-474.6, 213.2]",-201.4,False,1367.9,1755.5,1534.5,[1534.5],0.776,0.374,True,1947.0,2000.0,24,26,"separated, count and area"
+hahn/Mre11,0.16h,False,0.024,True,0.005,335.06,0.95,True,True,0.001,True,0.001,"[0.0, 2.1]",0.0,False,714.4,714.4,714.4,[714.4],1.0,0.998,True,2000.0,2000.0,21,19,"separated, count"
+hahn/Mre11,0.5h,True,0.002,True,0.001,180.03,1.0,True,True,0.001,True,0.001,"[-9.6, 0.0]",0.0,False,704.9,714.4,714.4,[714.4],1.0,0.836,True,2000.0,2000.0,20,23,"separated, count and area"
+hahn/Mre11,1h,False,0.042,False,0.003,634.89,0.975,True,True,0.001,True,0.001,"[0.0, 1.2]",0.0,False,714.4,714.4,714.4,[714.4],1.0,0.99,True,2000.0,2000.0,20,20,"separated, count"
+hahn/Mre11,24h,False,0.897,False,0.845,335.93,1.0,True,True,0.001,True,0.001,"[0.0, 2.1]",0.0,False,714.4,714.4,714.4,[714.4],1.0,1.0,True,2000.0,2000.0,20,20,"separated, count"
+hahn/Mre11,2h,True,0.001,True,0.003,90.73,0.95,True,True,0.023,True,0.016,"[-35.8, 0.0]",0.0,False,678.6,714.4,714.4,[],0.72,,True,2000.0,2000.0,21,19,"separated, count and area"
+hahn/Mre11,3h,False,0.077,False,0.01,568.9,0.951,True,True,0.001,True,0.001,"[-101.0, 0.0]",0.0,False,611.6,714.4,714.4,[],1.0,,True,2000.0,2000.0,20,21,"separated, count"
+hahn/Mre11,48h,False,0.922,True,0.951,298.2,1.0,True,True,0.001,True,0.001,"[-121.0, 0.4]",0.0,False,593.4,714.4,714.4,[714.4],0.936,0.925,True,2000.0,2000.0,20,20,"separated, count"
+hahn/yH2AX,0.16h,False,0.001,True,0.001,0.0,0.0,False,False,1.0,False,1.0,"[-97.0, 160.8]",121.0,False,1015.6,1255.3,1246.6,[1246.6],1.0,0.586,False,410.0,2000.0,21,19,not identified
+hahn/yH2AX,0.5h,True,0.001,True,0.001,475.26,1.0,True,True,0.001,True,0.001,"[-95.9, 12.6]",-41.4,False,1072.3,1121.4,1100.6,[1102.8],1.0,0.436,True,2000.0,2000.0,20,23,"separated, count and area"
+hahn/yH2AX,1h,False,0.061,False,0.001,971.38,1.0,True,True,0.001,True,0.001,"[-78.5, 31.6]",-30.5,False,1095.0,1128.9,1111.5,[1111.5],0.996,0.799,True,2000.0,2000.0,20,20,"separated, count"
+hahn/yH2AX,24h,False,0.046,False,0.014,472.06,0.95,True,True,0.001,True,0.001,"[3.8, 92.1]",58.8,True,1138.7,1176.9,1172.5,[1172.5],1.0,0.82,True,2000.0,2000.0,20,20,"separated, count"
+hahn/yH2AX,2h,True,0.44,True,0.521,52.96,1.0,False,True,0.068,True,0.058,"[-120.4, 26.2]",-69.7,False,1041.8,1159.5,1072.3,[1081.0],1.0,0.182,True,2000.0,2000.0,21,19,not separated
+hahn/yH2AX,3h,False,0.644,False,0.772,579.62,1.0,True,True,0.001,True,0.001,"[-365.2, 56.7]",-176.5,False,793.3,1194.3,963.3,[797.7],1.0,0.142,True,2000.0,2000.0,20,21,"separated, count"
+hahn/yH2AX,48h,False,0.037,True,0.005,456.55,0.95,True,True,0.001,True,0.001,"[69.7, 151.6]",113.3,True,1198.7,1246.6,1224.8,[1224.8],0.996,0.43,True,2000.0,2000.0,20,20,"separated, count"

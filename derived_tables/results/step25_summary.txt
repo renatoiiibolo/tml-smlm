@@ -1,0 +1,7 @@
+step25_selection_adjusted_permutation: summary
+======================================================================
+grid of strengths: rebuilt
+
+hahn/Mre11/scaleC_h0/lambda1 (n=550, 1000 permutations): observed 0.6493 (recomputed 0.6493); permuted maxima mean 0.5239, SD 0.0191, 95th and 99th percentile 0.5553 and 0.5692, largest 0.5843; 0 at or above the observed value, p = 0.000999 (Holm over three panels 0.002997); observed 6.6 and nested 0.645 (6.3) null SD above the mean; step 6 fixed-strength null 0.501 +- 0.025
+kuentzelmann/yH2AX/scaleC_h1/lambda1 (n=326, 1000 permutations): observed 0.5921 (recomputed 0.5921); permuted maxima mean 0.5334, SD 0.0234, 95th and 99th percentile 0.5729 and 0.5939, largest 0.6215; 11 at or above the observed value, p = 0.01199 (Holm over three panels 0.01199); observed 2.5 and nested 0.562 (1.2) null SD above the mean; step 6 fixed-strength null 0.499 +- 0.017
+hahn/yH2AX/noise_h1/lambda2 (n=550, 1000 permutations): observed 0.6315 (recomputed 0.6315); permuted maxima mean 0.5242, SD 0.0192, 95th and 99th percentile 0.5572 and 0.5696, largest 0.5875; 0 at or above the observed value, p = 0.000999 (Holm over three panels 0.002997); observed 5.6 and nested 0.633 (5.7) null SD above the mean; step 6 fixed-strength null 0.498 +- 0.025

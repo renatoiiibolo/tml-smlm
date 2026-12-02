@@ -1,0 +1,91 @@
+step28f_refit_bootstrap_intervals: departures of each timepoint from the sham, interval with the count removal refit in every resample
+====================================================================================================
+
+Energy statistic in W2 units on the draw-averaged matrix; 95% percentile bootstrap over nuclei, every group of the stratum resampled and the removal refit;
+in brackets the interval of step 28e (removal held fixed); w = width of the refit interval over the width of that of step 28e; pair = removal fitted on the compared pair only.
+
+kuentzelmann/NHDF/53BP1 (nuclei 165, sham 20)
+    0.08h  n  28  declared     79.7 [-10.45, 215.98] [[-11.96, 224.25]] w 0.96   raw     90.0 w 1.01   capped     89.4 w 1.00   pair     78.5 [-11.92, 217.07]
+     0.5h  n  24  declared    281.7 [120.19, 511.86] [[102.82, 491.21]] w 1.01   raw    281.0 w 1.00   capped    281.0 w 1.00   pair    281.4 [121.37, 510.44]
+       1h  n  25  declared    389.0 [141.07, 686.98] [[137.44, 662.71]] w 1.04   raw    388.8 w 1.04   capped    388.8 w 1.04   pair    388.8 [142.91, 684.54]
+       4h  n  21  declared    291.3 [136.4, 476.82] [[136.55, 475.0]] w 1.01   raw    311.5 w 1.01   capped    310.3 w 1.02   pair    280.8 [131.18, 454.46]
+       8h  n  24  declared    426.6 [216.25, 657.78] [[221.5, 653.74]] w 1.02   raw    433.6 w 1.02   capped    433.3 w 1.01   pair    426.6 [212.81, 653.6]
+      24h  n  23  declared    125.5 [-13.69, 351.55] [[-5.45, 310.23]] w 1.16   raw    122.7 w 1.15   capped    121.7 w 1.14   pair    127.3 [-10.06, 352.58]
+
+kuentzelmann/NHDF/yH2AX (nuclei 165, sham 20)
+    0.08h  n  28  declared     53.1 [-23.68, 167.07] [[-23.93, 162.34]] w 1.02   raw     52.8 w 1.01   capped     35.0 w 0.98   pair     53.2 [-25.06, 163.73]
+     0.5h  n  24  declared     19.2 [-55.92, 140.31] [[-51.58, 142.92]] w 1.01   raw     51.1 w 1.00   capped     36.9 w 1.02   pair     -3.4 [-71.45, 103.7]
+       1h  n  25  declared      0.1 [-103.15, 133.99] [[-93.01, 117.68]] w 1.13   raw    126.3 w 1.00   capped     86.7 w 0.97   pair     -3.4 [-126.7, 134.09]
+       4h  n  21  declared    181.2 [-16.93, 445.0] [[-8.9, 417.82]] w 1.08   raw    263.1 w 1.05   capped    233.6 w 1.03   pair     89.3 [-75.04, 305.09]
+       8h  n  24  declared     61.0 [-28.76, 216.91] [[-30.92, 211.84]] w 1.01   raw     60.0 w 1.00   capped     67.6 w 1.02   pair     62.5 [-23.3, 210.97]
+      24h  n  23  declared    -18.2 [-71.52, 57.82] [[-72.19, 69.59]] w 0.91   raw     -6.8 w 1.01   capped     -2.4 w 0.99   pair    -18.7 [-72.29, 56.8]
+
+kuentzelmann/U87/53BP1 (nuclei 161, sham 22)
+    0.08h  n  22  declared    369.6 [179.33, 587.04] [[168.07, 577.77]] w 0.99   raw    417.3 w 0.99   capped   -244.0 w 0.89   pair    321.5 [117.77, 516.72]
+     0.5h  n  23  declared    876.0 [623.22, 1148.1] [[628.58, 1137.37]] w 1.03   raw    948.1 w 1.03   capped     36.6 w 0.99   pair    605.9 [419.72, 780.43]
+       1h  n  26  declared    842.5 [555.65, 1111.93] [[563.42, 1134.63]] w 0.97   raw    901.3 w 0.98   capped     79.3 w 0.98   pair    743.0 [459.66, 992.29]
+       4h  n  20  declared    869.5 [523.72, 1225.05] [[523.37, 1211.16]] w 1.02   raw    911.9 w 1.00   capped    396.4 w 0.95   pair    767.5 [453.77, 1080.68]
+       8h  n  26  declared    866.8 [588.31, 1126.72] [[602.71, 1123.59]] w 1.03   raw   1140.7 w 0.98   capped    173.0 w 0.86   pair    509.6 [256.05, 765.77]
+      24h  n  22  declared    748.9 [525.06, 973.27] [[530.87, 967.5]] w 1.03   raw    969.6 w 1.00   capped      1.9 w 1.05   pair    486.1 [262.73, 680.63]
+
+kuentzelmann/U87/yH2AX (nuclei 161, sham 22)
+    0.08h  n  22  declared    232.7 [69.04, 413.53] [[69.28, 437.6]] w 0.94   raw    269.8 w 0.96   capped     39.9 w 0.88   pair    188.3 [-14.14, 375.45]
+     0.5h  n  23  declared    393.9 [202.68, 605.02] [[204.94, 613.74]] w 0.98   raw    449.0 w 0.97   capped    142.3 w 0.95   pair    323.2 [138.94, 503.54]
+       1h  n  26  declared    420.4 [243.05, 610.83] [[249.66, 607.27]] w 1.03   raw    512.4 w 0.99   capped    101.1 w 0.97   pair    415.6 [229.05, 591.63]
+       4h  n  20  declared    528.1 [300.54, 784.53] [[292.51, 803.13]] w 0.95   raw    598.1 w 0.96   capped    224.9 w 0.98   pair    471.9 [138.15, 718.7]
+       8h  n  26  declared    547.3 [338.55, 778.04] [[324.78, 778.78]] w 0.97   raw    715.6 w 0.93   capped    165.7 w 0.87   pair    472.7 [220.11, 690.96]
+      24h  n  22  declared    309.4 [116.69, 511.21] [[129.69, 523.6]] w 1.00   raw    345.6 w 1.01   capped    116.0 w 0.96   pair    209.3 [38.7, 384.7]  CALL CHANGES
+
+hahn/HGF/Mre11 (nuclei 263, sham 121)
+    0.16h  n  21  declared    -27.6 [-94.39, 83.13] [[-85.02, 72.85]] w 1.12   raw     13.6 w 1.02   capped     10.4 w 1.04   pair    -27.7 [-94.11, 83.27]
+     0.5h  n  20  declared     26.4 [-4.41, 75.36] [[-9.29, 71.56]] w 0.99   raw     34.1 w 0.95   capped     19.7 w 0.98   pair     21.4 [-8.48, 67.2]
+       1h  n  20  declared     -3.1 [-41.58, 54.18] [[-43.0, 54.48]] w 0.98   raw     -0.2 w 1.02   capped      0.6 w 0.95   pair     -4.9 [-45.63, 49.46]
+       2h  n  21  declared     13.0 [-28.16, 70.94] [[-31.99, 71.25]] w 0.96   raw     10.6 w 0.94   capped     13.1 w 0.98   pair     14.6 [-27.63, 72.5]
+       3h  n  20  declared      1.0 [-30.18, 48.15] [[-28.87, 51.15]] w 0.98   raw      0.9 w 0.98   capped     -4.2 w 0.97   pair      1.1 [-32.01, 46.84]
+      24h  n  20  declared     24.1 [-18.34, 80.53] [[-23.86, 84.53]] w 0.91   raw     26.2 w 0.97   capped     27.6 w 1.02   pair     23.0 [-17.4, 74.11]
+      48h  n  20  declared     -7.7 [-52.36, 54.64] [[-56.06, 49.65]] w 1.01   raw     26.5 w 1.01   capped     30.6 w 1.03   pair    -11.6 [-57.44, 53.29]
+
+hahn/HGF/yH2AX (nuclei 263, sham 121)
+    0.16h  n  21  declared   2016.4 [1819.61, 2194.49] [[1848.09, 2179.57]] w 1.13   raw   2198.1 w 1.01   capped    374.9 w 0.86   pair   1717.0 [1239.73, 1995.23]
+     0.5h  n  20  declared    571.6 [438.52, 721.13] [[434.98, 733.88]] w 0.94   raw    570.8 w 0.95   capped    570.8 w 0.95   pair    571.4 [436.79, 720.27]
+       1h  n  20  declared    800.8 [622.65, 968.3] [[632.05, 975.42]] w 1.01   raw    863.8 w 1.03   capped    863.8 w 1.03   pair    807.8 [604.73, 980.13]
+       2h  n  21  declared    525.2 [390.86, 667.13] [[399.41, 672.09]] w 1.01   raw    556.7 w 1.03   capped    556.7 w 1.03   pair    538.8 [403.14, 691.5]
+       3h  n  20  declared     24.6 [-121.21, 140.05] [[-78.24, 137.96]] w 1.21   raw    218.1 w 0.95   capped    218.1 w 0.95   pair    136.3 [23.07, 256.06]
+      24h  n  20  declared      7.7 [-46.97, 99.95] [[-45.03, 100.82]] w 1.01   raw     10.8 w 1.00   capped     10.8 w 1.00   pair      9.4 [-44.63, 101.8]
+      48h  n  20  declared    294.2 [135.82, 493.51] [[137.34, 462.83]] w 1.10   raw    317.4 w 1.06   capped    317.4 w 1.06   pair    307.1 [152.99, 506.54]
+
+hahn/MCF7/Mre11 (nuclei 287, sham 145)
+    0.16h  n  19  declared    104.0 [35.05, 188.56] [[35.92, 186.12]] w 1.02   raw    123.5 w 1.07   capped    124.9 w 1.04   pair    103.6 [31.61, 186.0]
+     0.5h  n  23  declared     19.6 [-11.36, 73.51] [[-13.01, 69.0]] w 1.03   raw     21.1 w 1.02   capped     21.7 w 1.01   pair     19.5 [-10.81, 73.32]
+       1h  n  20  declared     82.9 [-28.94, 236.38] [[-40.16, 236.04]] w 0.96   raw    164.3 w 1.09   capped    158.0 w 1.05   pair    112.0 [13.42, 258.59]
+       2h  n  19  declared    -30.4 [-89.24, 36.09] [[-81.29, 49.14]] w 0.96   raw     60.0 w 0.91   capped     53.6 w 0.92   pair    -61.7 [-143.78, 10.96]
+       3h  n  21  declared    145.3 [36.99, 253.89] [[37.77, 256.47]] w 0.99   raw    194.9 w 1.01   capped    188.5 w 0.99   pair    149.8 [40.96, 261.43]
+      24h  n  20  declared     51.5 [4.76, 118.41] [[3.58, 122.55]] w 0.95   raw     49.8 w 0.96   capped     48.4 w 0.95   pair     51.7 [6.22, 119.33]  CALL CHANGES
+      48h  n  20  declared      8.4 [-40.94, 73.16] [[-31.34, 63.36]] w 1.21   raw     34.6 w 1.11   capped     34.5 w 1.13   pair      7.3 [-40.1, 69.74]
+
+hahn/MCF7/yH2AX (nuclei 287, sham 145)
+    0.16h  n  19  declared     57.4 [-10.03, 146.65] [[-5.72, 140.64]] w 1.07   raw     77.5 w 1.01   capped     77.2 w 1.01   pair     39.1 [-34.71, 135.03]
+     0.5h  n  23  declared    -17.1 [-81.11, 53.75] [[-49.36, 33.24]] w 1.63   raw     30.2 w 0.94   capped     29.8 w 0.94   pair    -19.1 [-75.53, 51.07]
+       1h  n  20  declared     35.7 [-51.08, 138.26] [[-25.27, 121.69]] w 1.29   raw     94.0 w 1.10   capped     93.6 w 1.10   pair    109.6 [51.25, 189.69]
+       2h  n  19  declared    323.1 [153.37, 513.6] [[152.53, 545.67]] w 0.92   raw    352.8 w 0.93   capped    352.5 w 0.93   pair    182.2 [29.39, 332.07]
+       3h  n  21  declared    118.7 [35.28, 202.36] [[41.61, 203.43]] w 1.03   raw    136.1 w 1.03   capped    135.7 w 1.03   pair    102.5 [8.9, 192.39]
+      24h  n  20  declared    253.9 [166.35, 361.06] [[161.77, 361.15]] w 0.98   raw    256.6 w 0.97   capped    257.2 w 0.97   pair    241.1 [157.07, 337.62]
+      48h  n  20  declared    367.6 [251.36, 499.49] [[248.73, 506.24]] w 0.96   raw    369.6 w 0.96   capped    370.2 w 0.96   pair    356.3 [242.54, 489.21]
+
+Contrasts, cancer minus normal line (primary: latest timepoint; secondary: median over timepoints); supported if the interval excludes zero
+   kuentzelmann/53BP1 (U87 minus NHDF), declared: 24h    623.5 [314.57, 883.87] supported; median    568.2 [255.99, 809.94] supported
+   kuentzelmann/53BP1 (U87 minus NHDF), raw: 24h    846.9 [552.2, 1106.0] supported; median    633.7 [362.21, 926.5] supported
+   kuentzelmann/53BP1 (U87 minus NHDF), capped: 24h   -119.7 [-372.41, 93.01] not supported; median   -237.7 [-440.68, -0.23] supported
+   kuentzelmann/53BP1 (U87 minus NHDF), pair: 24h    358.8 [33.69, 615.47] supported; median    276.7 [72.06, 509.38] supported
+   kuentzelmann/yH2AX (U87 minus NHDF), declared: 24h    327.6 [120.49, 536.1] supported; median    371.0 [194.64, 556.29] supported
+   kuentzelmann/yH2AX (U87 minus NHDF), raw: 24h    352.4 [127.26, 571.28] supported; median    424.3 [209.47, 602.1] supported
+   kuentzelmann/yH2AX (U87 minus NHDF), capped: 24h    118.4 [-21.0, 269.01] not supported; median     76.9 [-26.55, 190.06] not supported
+   kuentzelmann/yH2AX (U87 minus NHDF), pair: 24h    228.0 [38.54, 410.79] supported; median    344.5 [142.27, 471.29] supported
+   hahn/Mre11 (MCF7 minus HGF), declared: 48h     16.2 [-55.83, 95.31] not supported; median     50.5 [-7.81, 90.19] not supported
+   hahn/Mre11 (MCF7 minus HGF), raw: 48h      8.2 [-83.69, 96.85] not supported; median     46.4 [8.21, 113.85] supported
+   hahn/Mre11 (MCF7 minus HGF), capped: 48h      3.9 [-79.59, 82.65] not supported; median     40.5 [10.42, 111.51] supported
+   hahn/Mre11 (MCF7 minus HGF), pair: 48h     18.9 [-56.9, 96.45] not supported; median     50.6 [-0.13, 90.73] not supported
+   hahn/yH2AX (MCF7 minus HGF), declared: 48h     73.3 [-135.56, 284.59] not supported; median   -406.5 [-519.19, -248.27] supported
+   hahn/yH2AX (MCF7 minus HGF), raw: 48h     52.2 [-161.09, 258.23] not supported; median   -420.7 [-523.22, -255.37] supported
+   hahn/yH2AX (MCF7 minus HGF), capped: 48h     52.7 [-160.54, 257.99] not supported; median   -239.2 [-426.77, -94.41] supported
+   hahn/yH2AX (MCF7 minus HGF), pair: 48h     49.3 [-170.07, 264.59] not supported; median   -429.2 [-530.87, -260.26] supported

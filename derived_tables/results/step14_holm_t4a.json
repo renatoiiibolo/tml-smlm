@@ -1,0 +1,661 @@
+{
+  "kuentzelmann": {
+    "NHDF/53BP1": {
+      "source": "kuentzelmann",
+      "stratum": "NHDF/53BP1",
+      "n_timepoints": 6,
+      "raw_holm": {
+        "0.5h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "0.08h": {
+          "raw_p": 0.001998,
+          "holm_adjusted_p": 0.00999,
+          "significant_at_0.05": true
+        },
+        "8h": {
+          "raw_p": 0.001998,
+          "holm_adjusted_p": 0.00999,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.002997,
+          "holm_adjusted_p": 0.00999,
+          "significant_at_0.05": true
+        },
+        "24h": {
+          "raw_p": 0.025974,
+          "holm_adjusted_p": 0.051948,
+          "significant_at_0.05": false
+        },
+        "4h": {
+          "raw_p": 0.040959,
+          "holm_adjusted_p": 0.051948,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "8h": {
+          "raw_p": 0.566434,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.594406,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "4h": {
+          "raw_p": 0.721279,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.749251,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.08h": {
+          "raw_p": 0.995005,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 1.0,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [
+        "0.08h",
+        "0.5h",
+        "1h",
+        "8h"
+      ],
+      "timepoints_surviving_residualized": [],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "NHDF/yH2AX": {
+      "source": "kuentzelmann",
+      "stratum": "NHDF/yH2AX",
+      "n_timepoints": 6,
+      "raw_holm": {
+        "4h": {
+          "raw_p": 0.062937,
+          "holm_adjusted_p": 0.377622,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.075924,
+          "holm_adjusted_p": 0.37962,
+          "significant_at_0.05": false
+        },
+        "0.08h": {
+          "raw_p": 0.348651,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.62038,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "8h": {
+          "raw_p": 0.661339,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.739261,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "24h": {
+          "raw_p": 0.433566,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.74026,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.789211,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "8h": {
+          "raw_p": 0.9001,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.08h": {
+          "raw_p": 0.959041,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "4h": {
+          "raw_p": 0.966034,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [],
+      "timepoints_surviving_residualized": [],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "U87/53BP1": {
+      "source": "kuentzelmann",
+      "stratum": "U87/53BP1",
+      "n_timepoints": 6,
+      "raw_holm": {
+        "0.08h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "0.5h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "8h": {
+          "raw_p": 0.001998,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "4h": {
+          "raw_p": 0.003996,
+          "holm_adjusted_p": 0.007992,
+          "significant_at_0.05": true
+        },
+        "24h": {
+          "raw_p": 0.008991,
+          "holm_adjusted_p": 0.008991,
+          "significant_at_0.05": true
+        }
+      },
+      "residualized_holm": {
+        "0.08h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "0.5h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "4h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "8h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "24h": {
+          "raw_p": 0.002997,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        }
+      },
+      "timepoints_surviving_raw": [
+        "0.08h",
+        "0.5h",
+        "1h",
+        "24h",
+        "4h",
+        "8h"
+      ],
+      "timepoints_surviving_residualized": [
+        "0.08h",
+        "0.5h",
+        "1h",
+        "24h",
+        "4h",
+        "8h"
+      ],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "U87/yH2AX": {
+      "source": "kuentzelmann",
+      "stratum": "U87/yH2AX",
+      "n_timepoints": 6,
+      "raw_holm": {
+        "8h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "24h": {
+          "raw_p": 0.001998,
+          "holm_adjusted_p": 0.00999,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.005994,
+          "holm_adjusted_p": 0.023976,
+          "significant_at_0.05": true
+        },
+        "0.08h": {
+          "raw_p": 0.018981,
+          "holm_adjusted_p": 0.056943,
+          "significant_at_0.05": false
+        },
+        "4h": {
+          "raw_p": 0.026973,
+          "holm_adjusted_p": 0.056943,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.055944,
+          "holm_adjusted_p": 0.056943,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "4h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.005994,
+          "significant_at_0.05": true
+        },
+        "8h": {
+          "raw_p": 0.016983,
+          "holm_adjusted_p": 0.084915,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.037962,
+          "holm_adjusted_p": 0.151848,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.223776,
+          "holm_adjusted_p": 0.671329,
+          "significant_at_0.05": false
+        },
+        "0.08h": {
+          "raw_p": 0.266733,
+          "holm_adjusted_p": 0.671329,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.756244,
+          "holm_adjusted_p": 0.756244,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [
+        "1h",
+        "24h",
+        "8h"
+      ],
+      "timepoints_surviving_residualized": [
+        "4h"
+      ],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    }
+  },
+  "hahn": {
+    "HGF/Mre11": {
+      "source": "hahn",
+      "stratum": "HGF/Mre11",
+      "n_timepoints": 7,
+      "raw_holm": {
+        "24h": {
+          "raw_p": 0.123876,
+          "holm_adjusted_p": 0.867133,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.151848,
+          "holm_adjusted_p": 0.911089,
+          "significant_at_0.05": false
+        },
+        "48h": {
+          "raw_p": 0.180819,
+          "holm_adjusted_p": 0.911089,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.335664,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "3h": {
+          "raw_p": 0.438561,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.484515,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.874126,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "0.5h": {
+          "raw_p": 0.223776,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.448551,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "48h": {
+          "raw_p": 0.453546,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.473526,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "3h": {
+          "raw_p": 0.525475,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.548452,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.765235,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [],
+      "timepoints_surviving_residualized": [],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "HGF/yH2AX": {
+      "source": "hahn",
+      "stratum": "HGF/yH2AX",
+      "n_timepoints": 7,
+      "raw_holm": {
+        "0.16h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "0.5h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "2h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "48h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "3h": {
+          "raw_p": 0.111888,
+          "holm_adjusted_p": 0.223776,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.751249,
+          "holm_adjusted_p": 0.751249,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "0.16h": {
+          "raw_p": 0.002997,
+          "holm_adjusted_p": 0.020979,
+          "significant_at_0.05": true
+        },
+        "1h": {
+          "raw_p": 0.052947,
+          "holm_adjusted_p": 0.317682,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.082917,
+          "holm_adjusted_p": 0.414585,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.262737,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "48h": {
+          "raw_p": 0.57043,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "3h": {
+          "raw_p": 0.584416,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.844156,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [
+        "0.16h",
+        "0.5h",
+        "1h",
+        "2h",
+        "48h"
+      ],
+      "timepoints_surviving_residualized": [
+        "0.16h"
+      ],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "MCF7/Mre11": {
+      "source": "hahn",
+      "stratum": "MCF7/Mre11",
+      "n_timepoints": 7,
+      "raw_holm": {
+        "1h": {
+          "raw_p": 0.006993,
+          "holm_adjusted_p": 0.048951,
+          "significant_at_0.05": true
+        },
+        "3h": {
+          "raw_p": 0.107892,
+          "holm_adjusted_p": 0.647353,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.322677,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.385614,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "48h": {
+          "raw_p": 0.641359,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.708292,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.759241,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "3h": {
+          "raw_p": 0.025974,
+          "holm_adjusted_p": 0.181818,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.14985,
+          "holm_adjusted_p": 0.899101,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.198801,
+          "holm_adjusted_p": 0.994006,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.237762,
+          "holm_adjusted_p": 0.994006,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.32967,
+          "holm_adjusted_p": 0.994006,
+          "significant_at_0.05": false
+        },
+        "48h": {
+          "raw_p": 0.509491,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.553447,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [
+        "1h"
+      ],
+      "timepoints_surviving_residualized": [],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    },
+    "MCF7/yH2AX": {
+      "source": "hahn",
+      "stratum": "MCF7/yH2AX",
+      "n_timepoints": 7,
+      "raw_holm": {
+        "24h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "2h": {
+          "raw_p": 0.000999,
+          "holm_adjusted_p": 0.006993,
+          "significant_at_0.05": true
+        },
+        "48h": {
+          "raw_p": 0.004995,
+          "holm_adjusted_p": 0.024975,
+          "significant_at_0.05": true
+        },
+        "3h": {
+          "raw_p": 0.471528,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.480519,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.553447,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.595405,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "residualized_holm": {
+        "48h": {
+          "raw_p": 0.027972,
+          "holm_adjusted_p": 0.195804,
+          "significant_at_0.05": false
+        },
+        "0.5h": {
+          "raw_p": 0.087912,
+          "holm_adjusted_p": 0.527473,
+          "significant_at_0.05": false
+        },
+        "2h": {
+          "raw_p": 0.13986,
+          "holm_adjusted_p": 0.699301,
+          "significant_at_0.05": false
+        },
+        "24h": {
+          "raw_p": 0.161838,
+          "holm_adjusted_p": 0.699301,
+          "significant_at_0.05": false
+        },
+        "3h": {
+          "raw_p": 0.174825,
+          "holm_adjusted_p": 0.699301,
+          "significant_at_0.05": false
+        },
+        "0.16h": {
+          "raw_p": 0.881119,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        },
+        "1h": {
+          "raw_p": 0.948052,
+          "holm_adjusted_p": 1.0,
+          "significant_at_0.05": false
+        }
+      },
+      "timepoints_surviving_raw": [
+        "24h",
+        "2h",
+        "48h"
+      ],
+      "timepoints_surviving_residualized": [],
+      "_interpretation": "Family = this stratum's own set of per-timepoint tests against its own control, matching the within-stratum scope step5 and step8 already use for their own corrections. timepoints_surviving_residualized is the number to cite in the paper -- residualization against count and multiple-comparisons correction address two different concerns and both have now been applied; timepoints_surviving_raw is reported for completeness, not as an alternative headline figure."
+    }
+  }
+}

@@ -1,0 +1,3081 @@
+{
+ "draws": [
+  "published",
+  "101",
+  "102",
+  "103"
+ ],
+ "n_boot": 1000,
+ "strata": {
+  "kuentzelmann/NHDF/53BP1": {
+   "nuclei": 165,
+   "sham": 20,
+   "timepoints": {
+    "0.08h": {
+     "n_irradiated": 28,
+     "declared": {
+      "effect": 79.72,
+      "interval": [
+       -10.45,
+       215.98
+      ],
+      "bootstrap_sd": 62.85,
+      "interval_step28e": [
+       -11.96,
+       224.25
+      ],
+      "width_ratio_refit_over_28e": 0.959,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 90.04,
+      "interval": [
+       -8.06,
+       228.18
+      ],
+      "bootstrap_sd": 63.78,
+      "interval_step28e": [
+       -2.22,
+       232.67
+      ],
+      "width_ratio_refit_over_28e": 1.006,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 89.44,
+      "interval": [
+       -8.56,
+       227.44
+      ],
+      "bootstrap_sd": 63.74,
+      "interval_step28e": [
+       -3.67,
+       232.52
+      ],
+      "width_ratio_refit_over_28e": 0.999,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 78.54,
+      "interval": [
+       -11.92,
+       217.07
+      ],
+      "bootstrap_sd": 63.22
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 24,
+     "declared": {
+      "effect": 281.68,
+      "interval": [
+       120.19,
+       511.86
+      ],
+      "bootstrap_sd": 102.71,
+      "interval_step28e": [
+       102.82,
+       491.21
+      ],
+      "width_ratio_refit_over_28e": 1.008,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 281.01,
+      "interval": [
+       120.6,
+       513.46
+      ],
+      "bootstrap_sd": 102.73,
+      "interval_step28e": [
+       99.37,
+       492.11
+      ],
+      "width_ratio_refit_over_28e": 1.0,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 280.97,
+      "interval": [
+       120.53,
+       513.46
+      ],
+      "bootstrap_sd": 102.73,
+      "interval_step28e": [
+       99.39,
+       492.1
+      ],
+      "width_ratio_refit_over_28e": 1.001,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 281.35,
+      "interval": [
+       121.37,
+       510.44
+      ],
+      "bootstrap_sd": 102.35
+     }
+    },
+    "1h": {
+     "n_irradiated": 25,
+     "declared": {
+      "effect": 389.0,
+      "interval": [
+       141.07,
+       686.98
+      ],
+      "bootstrap_sd": 137.12,
+      "interval_step28e": [
+       137.44,
+       662.71
+      ],
+      "width_ratio_refit_over_28e": 1.039,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 388.84,
+      "interval": [
+       142.45,
+       688.46
+      ],
+      "bootstrap_sd": 136.24,
+      "interval_step28e": [
+       137.53,
+       661.71
+      ],
+      "width_ratio_refit_over_28e": 1.042,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 388.84,
+      "interval": [
+       142.45,
+       688.46
+      ],
+      "bootstrap_sd": 136.24,
+      "interval_step28e": [
+       137.53,
+       661.71
+      ],
+      "width_ratio_refit_over_28e": 1.042,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 388.78,
+      "interval": [
+       142.91,
+       684.54
+      ],
+      "bootstrap_sd": 135.94
+     }
+    },
+    "4h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 291.34,
+      "interval": [
+       136.4,
+       476.82
+      ],
+      "bootstrap_sd": 88.66,
+      "interval_step28e": [
+       136.55,
+       475.0
+      ],
+      "width_ratio_refit_over_28e": 1.006,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 311.49,
+      "interval": [
+       139.34,
+       500.31
+      ],
+      "bootstrap_sd": 95.83,
+      "interval_step28e": [
+       146.38,
+       504.5
+      ],
+      "width_ratio_refit_over_28e": 1.008,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 310.33,
+      "interval": [
+       139.5,
+       499.59
+      ],
+      "bootstrap_sd": 95.61,
+      "interval_step28e": [
+       146.38,
+       499.03
+      ],
+      "width_ratio_refit_over_28e": 1.021,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 280.75,
+      "interval": [
+       131.18,
+       454.46
+      ],
+      "bootstrap_sd": 85.88
+     }
+    },
+    "8h": {
+     "n_irradiated": 24,
+     "declared": {
+      "effect": 426.56,
+      "interval": [
+       216.25,
+       657.78
+      ],
+      "bootstrap_sd": 110.93,
+      "interval_step28e": [
+       221.5,
+       653.74
+      ],
+      "width_ratio_refit_over_28e": 1.021,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 433.55,
+      "interval": [
+       215.46,
+       664.46
+      ],
+      "bootstrap_sd": 114.19,
+      "interval_step28e": [
+       231.31,
+       673.01
+      ],
+      "width_ratio_refit_over_28e": 1.017,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 433.28,
+      "interval": [
+       215.23,
+       663.63
+      ],
+      "bootstrap_sd": 114.2,
+      "interval_step28e": [
+       231.34,
+       673.02
+      ],
+      "width_ratio_refit_over_28e": 1.015,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 426.65,
+      "interval": [
+       212.81,
+       653.6
+      ],
+      "bootstrap_sd": 109.86
+     }
+    },
+    "24h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": 125.49,
+      "interval": [
+       -13.69,
+       351.55
+      ],
+      "bootstrap_sd": 90.52,
+      "interval_step28e": [
+       -5.45,
+       310.23
+      ],
+      "width_ratio_refit_over_28e": 1.157,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 122.65,
+      "interval": [
+       -15.08,
+       352.97
+      ],
+      "bootstrap_sd": 91.06,
+      "interval_step28e": [
+       -10.5,
+       309.82
+      ],
+      "width_ratio_refit_over_28e": 1.149,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 121.67,
+      "interval": [
+       -14.83,
+       349.65
+      ],
+      "bootstrap_sd": 90.78,
+      "interval_step28e": [
+       -10.8,
+       309.88
+      ],
+      "width_ratio_refit_over_28e": 1.137,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 127.3,
+      "interval": [
+       -10.06,
+       352.58
+      ],
+      "bootstrap_sd": 90.37
+     }
+    }
+   }
+  },
+  "kuentzelmann/NHDF/yH2AX": {
+   "nuclei": 165,
+   "sham": 20,
+   "timepoints": {
+    "0.08h": {
+     "n_irradiated": 28,
+     "declared": {
+      "effect": 53.11,
+      "interval": [
+       -23.68,
+       167.07
+      ],
+      "bootstrap_sd": 48.26,
+      "interval_step28e": [
+       -23.93,
+       162.34
+      ],
+      "width_ratio_refit_over_28e": 1.024,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 52.76,
+      "interval": [
+       -25.34,
+       169.02
+      ],
+      "bootstrap_sd": 49.24,
+      "interval_step28e": [
+       -27.96,
+       164.48
+      ],
+      "width_ratio_refit_over_28e": 1.01,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 35.0,
+      "interval": [
+       -43.48,
+       142.88
+      ],
+      "bootstrap_sd": 48.01,
+      "interval_step28e": [
+       -44.9,
+       145.08
+      ],
+      "width_ratio_refit_over_28e": 0.981,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 53.17,
+      "interval": [
+       -25.06,
+       163.73
+      ],
+      "bootstrap_sd": 48.32
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 24,
+     "declared": {
+      "effect": 19.18,
+      "interval": [
+       -55.92,
+       140.31
+      ],
+      "bootstrap_sd": 52.0,
+      "interval_step28e": [
+       -51.58,
+       142.92
+      ],
+      "width_ratio_refit_over_28e": 1.009,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 51.09,
+      "interval": [
+       -48.96,
+       213.16
+      ],
+      "bootstrap_sd": 68.59,
+      "interval_step28e": [
+       -44.97,
+       216.78
+      ],
+      "width_ratio_refit_over_28e": 1.001,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 36.87,
+      "interval": [
+       -44.4,
+       159.65
+      ],
+      "bootstrap_sd": 52.98,
+      "interval_step28e": [
+       -39.29,
+       160.2
+      ],
+      "width_ratio_refit_over_28e": 1.023,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -3.43,
+      "interval": [
+       -71.45,
+       103.7
+      ],
+      "bootstrap_sd": 45.12
+     }
+    },
+    "1h": {
+     "n_irradiated": 25,
+     "declared": {
+      "effect": 0.05,
+      "interval": [
+       -103.15,
+       133.99
+      ],
+      "bootstrap_sd": 59.62,
+      "interval_step28e": [
+       -93.01,
+       117.68
+      ],
+      "width_ratio_refit_over_28e": 1.126,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 126.34,
+      "interval": [
+       17.48,
+       309.08
+      ],
+      "bootstrap_sd": 75.0,
+      "interval_step28e": [
+       5.68,
+       298.24
+      ],
+      "width_ratio_refit_over_28e": 0.997,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 86.66,
+      "interval": [
+       -2.7,
+       234.06
+      ],
+      "bootstrap_sd": 59.62,
+      "interval_step28e": [
+       -9.05,
+       233.67
+      ],
+      "width_ratio_refit_over_28e": 0.975,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -3.36,
+      "interval": [
+       -126.7,
+       134.09
+      ],
+      "bootstrap_sd": 64.16
+     }
+    },
+    "4h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 181.15,
+      "interval": [
+       -16.93,
+       445.0
+      ],
+      "bootstrap_sd": 115.51,
+      "interval_step28e": [
+       -8.9,
+       417.82
+      ],
+      "width_ratio_refit_over_28e": 1.083,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 263.14,
+      "interval": [
+       43.24,
+       557.61
+      ],
+      "bootstrap_sd": 128.47,
+      "interval_step28e": [
+       43.72,
+       533.33
+      ],
+      "width_ratio_refit_over_28e": 1.051,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 233.64,
+      "interval": [
+       31.18,
+       510.77
+      ],
+      "bootstrap_sd": 121.66,
+      "interval_step28e": [
+       30.15,
+       494.85
+      ],
+      "width_ratio_refit_over_28e": 1.032,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 89.26,
+      "interval": [
+       -75.04,
+       305.09
+      ],
+      "bootstrap_sd": 101.37
+     }
+    },
+    "8h": {
+     "n_irradiated": 24,
+     "declared": {
+      "effect": 60.97,
+      "interval": [
+       -28.76,
+       216.91
+      ],
+      "bootstrap_sd": 62.36,
+      "interval_step28e": [
+       -30.92,
+       211.84
+      ],
+      "width_ratio_refit_over_28e": 1.012,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 60.04,
+      "interval": [
+       -33.51,
+       223.5
+      ],
+      "bootstrap_sd": 65.25,
+      "interval_step28e": [
+       -36.38,
+       221.27
+      ],
+      "width_ratio_refit_over_28e": 0.998,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 67.59,
+      "interval": [
+       -22.47,
+       221.62
+      ],
+      "bootstrap_sd": 63.19,
+      "interval_step28e": [
+       -21.8,
+       217.55
+      ],
+      "width_ratio_refit_over_28e": 1.02,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 62.51,
+      "interval": [
+       -23.3,
+       210.97
+      ],
+      "bootstrap_sd": 59.43
+     }
+    },
+    "24h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": -18.2,
+      "interval": [
+       -71.52,
+       57.82
+      ],
+      "bootstrap_sd": 33.62,
+      "interval_step28e": [
+       -72.19,
+       69.59
+      ],
+      "width_ratio_refit_over_28e": 0.912,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": -6.82,
+      "interval": [
+       -66.95,
+       95.86
+      ],
+      "bootstrap_sd": 42.13,
+      "interval_step28e": [
+       -66.83,
+       95.06
+      ],
+      "width_ratio_refit_over_28e": 1.006,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": -2.42,
+      "interval": [
+       -57.02,
+       81.09
+      ],
+      "bootstrap_sd": 34.83,
+      "interval_step28e": [
+       -54.27,
+       85.29
+      ],
+      "width_ratio_refit_over_28e": 0.99,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -18.7,
+      "interval": [
+       -72.29,
+       56.8
+      ],
+      "bootstrap_sd": 33.19
+     }
+    }
+   }
+  },
+  "kuentzelmann/U87/53BP1": {
+   "nuclei": 161,
+   "sham": 22,
+   "timepoints": {
+    "0.08h": {
+     "n_irradiated": 22,
+     "declared": {
+      "effect": 369.56,
+      "interval": [
+       179.33,
+       587.04
+      ],
+      "bootstrap_sd": 105.05,
+      "interval_step28e": [
+       168.07,
+       577.77
+      ],
+      "width_ratio_refit_over_28e": 0.995,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 417.31,
+      "interval": [
+       217.3,
+       645.3
+      ],
+      "bootstrap_sd": 111.26,
+      "interval_step28e": [
+       200.91,
+       633.07
+      ],
+      "width_ratio_refit_over_28e": 0.99,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": -244.01,
+      "interval": [
+       -383.93,
+       -111.76
+      ],
+      "bootstrap_sd": 70.96,
+      "interval_step28e": [
+       -393.2,
+       -88.3
+      ],
+      "width_ratio_refit_over_28e": 0.893,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 321.53,
+      "interval": [
+       117.77,
+       516.72
+      ],
+      "bootstrap_sd": 103.97
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": 875.98,
+      "interval": [
+       623.22,
+       1148.1
+      ],
+      "bootstrap_sd": 133.15,
+      "interval_step28e": [
+       628.58,
+       1137.37
+      ],
+      "width_ratio_refit_over_28e": 1.032,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 948.07,
+      "interval": [
+       674.56,
+       1228.74
+      ],
+      "bootstrap_sd": 137.85,
+      "interval_step28e": [
+       679.1,
+       1216.69
+      ],
+      "width_ratio_refit_over_28e": 1.031,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 36.6,
+      "interval": [
+       -147.41,
+       226.53
+      ],
+      "bootstrap_sd": 94.35,
+      "interval_step28e": [
+       -150.89,
+       227.6
+      ],
+      "width_ratio_refit_over_28e": 0.988,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 605.88,
+      "interval": [
+       419.72,
+       780.43
+      ],
+      "bootstrap_sd": 94.56
+     }
+    },
+    "1h": {
+     "n_irradiated": 26,
+     "declared": {
+      "effect": 842.55,
+      "interval": [
+       555.65,
+       1111.93
+      ],
+      "bootstrap_sd": 144.72,
+      "interval_step28e": [
+       563.42,
+       1134.63
+      ],
+      "width_ratio_refit_over_28e": 0.974,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 901.29,
+      "interval": [
+       610.0,
+       1187.12
+      ],
+      "bootstrap_sd": 149.63,
+      "interval_step28e": [
+       611.88,
+       1201.05
+      ],
+      "width_ratio_refit_over_28e": 0.98,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 79.32,
+      "interval": [
+       -114.59,
+       277.68
+      ],
+      "bootstrap_sd": 99.32,
+      "interval_step28e": [
+       -123.04,
+       277.81
+      ],
+      "width_ratio_refit_over_28e": 0.979,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 742.97,
+      "interval": [
+       459.66,
+       992.29
+      ],
+      "bootstrap_sd": 137.67
+     }
+    },
+    "4h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 869.47,
+      "interval": [
+       523.72,
+       1225.05
+      ],
+      "bootstrap_sd": 178.64,
+      "interval_step28e": [
+       523.37,
+       1211.16
+      ],
+      "width_ratio_refit_over_28e": 1.02,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 911.89,
+      "interval": [
+       553.63,
+       1287.57
+      ],
+      "bootstrap_sd": 188.71,
+      "interval_step28e": [
+       547.73,
+       1277.73
+      ],
+      "width_ratio_refit_over_28e": 1.005,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 396.44,
+      "interval": [
+       225.73,
+       579.53
+      ],
+      "bootstrap_sd": 91.08,
+      "interval_step28e": [
+       209.26,
+       582.79
+      ],
+      "width_ratio_refit_over_28e": 0.947,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 767.48,
+      "interval": [
+       453.77,
+       1080.68
+      ],
+      "bootstrap_sd": 157.13
+     }
+    },
+    "8h": {
+     "n_irradiated": 26,
+     "declared": {
+      "effect": 866.82,
+      "interval": [
+       588.31,
+       1126.72
+      ],
+      "bootstrap_sd": 137.1,
+      "interval_step28e": [
+       602.71,
+       1123.59
+      ],
+      "width_ratio_refit_over_28e": 1.034,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 1140.67,
+      "interval": [
+       864.28,
+       1405.53
+      ],
+      "bootstrap_sd": 140.75,
+      "interval_step28e": [
+       858.97,
+       1412.69
+      ],
+      "width_ratio_refit_over_28e": 0.977,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 173.04,
+      "interval": [
+       -21.07,
+       364.48
+      ],
+      "bootstrap_sd": 100.85,
+      "interval_step28e": [
+       -58.92,
+       390.16
+      ],
+      "width_ratio_refit_over_28e": 0.859,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 509.58,
+      "interval": [
+       256.05,
+       765.77
+      ],
+      "bootstrap_sd": 131.4
+     }
+    },
+    "24h": {
+     "n_irradiated": 22,
+     "declared": {
+      "effect": 748.94,
+      "interval": [
+       525.06,
+       973.27
+      ],
+      "bootstrap_sd": 116.23,
+      "interval_step28e": [
+       530.87,
+       967.5
+      ],
+      "width_ratio_refit_over_28e": 1.027,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 969.56,
+      "interval": [
+       758.6,
+       1180.32
+      ],
+      "bootstrap_sd": 107.61,
+      "interval_step28e": [
+       758.09,
+       1181.05
+      ],
+      "width_ratio_refit_over_28e": 0.997,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 1.93,
+      "interval": [
+       -165.37,
+       159.98
+      ],
+      "bootstrap_sd": 80.85,
+      "interval_step28e": [
+       -151.6,
+       156.91
+      ],
+      "width_ratio_refit_over_28e": 1.055,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 486.05,
+      "interval": [
+       262.73,
+       680.63
+      ],
+      "bootstrap_sd": 111.49
+     }
+    }
+   }
+  },
+  "kuentzelmann/U87/yH2AX": {
+   "nuclei": 161,
+   "sham": 22,
+   "timepoints": {
+    "0.08h": {
+     "n_irradiated": 22,
+     "declared": {
+      "effect": 232.65,
+      "interval": [
+       69.04,
+       413.53
+      ],
+      "bootstrap_sd": 89.24,
+      "interval_step28e": [
+       69.28,
+       437.6
+      ],
+      "width_ratio_refit_over_28e": 0.935,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 269.76,
+      "interval": [
+       89.87,
+       476.27
+      ],
+      "bootstrap_sd": 96.29,
+      "interval_step28e": [
+       84.15,
+       485.19
+      ],
+      "width_ratio_refit_over_28e": 0.964,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 39.94,
+      "interval": [
+       -83.99,
+       190.75
+      ],
+      "bootstrap_sd": 69.62,
+      "interval_step28e": [
+       -93.66,
+       219.73
+      ],
+      "width_ratio_refit_over_28e": 0.877,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 188.35,
+      "interval": [
+       -14.14,
+       375.45
+      ],
+      "bootstrap_sd": 101.04
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": 393.85,
+      "interval": [
+       202.68,
+       605.02
+      ],
+      "bootstrap_sd": 101.27,
+      "interval_step28e": [
+       204.94,
+       613.74
+      ],
+      "width_ratio_refit_over_28e": 0.984,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 449.04,
+      "interval": [
+       239.11,
+       680.71
+      ],
+      "bootstrap_sd": 113.63,
+      "interval_step28e": [
+       234.65,
+       688.76
+      ],
+      "width_ratio_refit_over_28e": 0.972,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 142.33,
+      "interval": [
+       30.46,
+       266.94
+      ],
+      "bootstrap_sd": 58.68,
+      "interval_step28e": [
+       30.45,
+       278.33
+      ],
+      "width_ratio_refit_over_28e": 0.954,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 323.18,
+      "interval": [
+       138.94,
+       503.54
+      ],
+      "bootstrap_sd": 90.82
+     }
+    },
+    "1h": {
+     "n_irradiated": 26,
+     "declared": {
+      "effect": 420.39,
+      "interval": [
+       243.05,
+       610.83
+      ],
+      "bootstrap_sd": 95.3,
+      "interval_step28e": [
+       249.66,
+       607.27
+      ],
+      "width_ratio_refit_over_28e": 1.028,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 512.4,
+      "interval": [
+       302.3,
+       726.4
+      ],
+      "bootstrap_sd": 108.77,
+      "interval_step28e": [
+       303.35,
+       731.01
+      ],
+      "width_ratio_refit_over_28e": 0.992,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 101.14,
+      "interval": [
+       -5.85,
+       220.9
+      ],
+      "bootstrap_sd": 58.27,
+      "interval_step28e": [
+       -2.25,
+       230.24
+      ],
+      "width_ratio_refit_over_28e": 0.975,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 415.62,
+      "interval": [
+       229.05,
+       591.63
+      ],
+      "bootstrap_sd": 93.38
+     }
+    },
+    "4h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 528.13,
+      "interval": [
+       300.54,
+       784.53
+      ],
+      "bootstrap_sd": 127.6,
+      "interval_step28e": [
+       292.51,
+       803.13
+      ],
+      "width_ratio_refit_over_28e": 0.948,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 598.11,
+      "interval": [
+       343.54,
+       893.27
+      ],
+      "bootstrap_sd": 143.69,
+      "interval_step28e": [
+       335.03,
+       906.97
+      ],
+      "width_ratio_refit_over_28e": 0.961,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 224.94,
+      "interval": [
+       81.3,
+       398.24
+      ],
+      "bootstrap_sd": 80.86,
+      "interval_step28e": [
+       72.04,
+       396.71
+      ],
+      "width_ratio_refit_over_28e": 0.976,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 471.86,
+      "interval": [
+       138.15,
+       718.7
+      ],
+      "bootstrap_sd": 163.78
+     }
+    },
+    "8h": {
+     "n_irradiated": 26,
+     "declared": {
+      "effect": 547.3,
+      "interval": [
+       338.55,
+       778.04
+      ],
+      "bootstrap_sd": 111.75,
+      "interval_step28e": [
+       324.78,
+       778.78
+      ],
+      "width_ratio_refit_over_28e": 0.968,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 715.58,
+      "interval": [
+       484.56,
+       971.77
+      ],
+      "bootstrap_sd": 124.87,
+      "interval_step28e": [
+       460.52,
+       985.22
+      ],
+      "width_ratio_refit_over_28e": 0.929,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 165.73,
+      "interval": [
+       29.72,
+       319.79
+      ],
+      "bootstrap_sd": 75.07,
+      "interval_step28e": [
+       10.62,
+       344.06
+      ],
+      "width_ratio_refit_over_28e": 0.87,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 472.7,
+      "interval": [
+       220.11,
+       690.96
+      ],
+      "bootstrap_sd": 117.01
+     }
+    },
+    "24h": {
+     "n_irradiated": 22,
+     "declared": {
+      "effect": 309.44,
+      "interval": [
+       116.69,
+       511.21
+      ],
+      "bootstrap_sd": 101.27,
+      "interval_step28e": [
+       129.69,
+       523.6
+      ],
+      "width_ratio_refit_over_28e": 1.002,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 345.63,
+      "interval": [
+       132.0,
+       566.63
+      ],
+      "bootstrap_sd": 110.16,
+      "interval_step28e": [
+       147.01,
+       576.18
+      ],
+      "width_ratio_refit_over_28e": 1.013,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 116.0,
+      "interval": [
+       6.39,
+       260.65
+      ],
+      "bootstrap_sd": 65.72,
+      "interval_step28e": [
+       -0.75,
+       263.08
+      ],
+      "width_ratio_refit_over_28e": 0.964,
+      "call_changes": true
+     },
+     "pair": {
+      "effect": 209.29,
+      "interval": [
+       38.7,
+       384.7
+      ],
+      "bootstrap_sd": 88.51
+     }
+    }
+   }
+  },
+  "hahn/HGF/Mre11": {
+   "nuclei": 263,
+   "sham": 121,
+   "timepoints": {
+    "0.16h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": -27.64,
+      "interval": [
+       -94.39,
+       83.13
+      ],
+      "bootstrap_sd": 44.41,
+      "interval_step28e": [
+       -85.02,
+       72.85
+      ],
+      "width_ratio_refit_over_28e": 1.125,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 13.58,
+      "interval": [
+       -42.24,
+       110.58
+      ],
+      "bootstrap_sd": 39.46,
+      "interval_step28e": [
+       -40.21,
+       110.09
+      ],
+      "width_ratio_refit_over_28e": 1.017,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 10.4,
+      "interval": [
+       -76.41,
+       125.89
+      ],
+      "bootstrap_sd": 50.58,
+      "interval_step28e": [
+       -78.16,
+       116.36
+      ],
+      "width_ratio_refit_over_28e": 1.04,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -27.7,
+      "interval": [
+       -94.11,
+       83.27
+      ],
+      "bootstrap_sd": 44.83
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 26.37,
+      "interval": [
+       -4.41,
+       75.36
+      ],
+      "bootstrap_sd": 20.79,
+      "interval_step28e": [
+       -9.29,
+       71.56
+      ],
+      "width_ratio_refit_over_28e": 0.987,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 34.12,
+      "interval": [
+       -0.99,
+       88.46
+      ],
+      "bootstrap_sd": 23.46,
+      "interval_step28e": [
+       -5.37,
+       88.58
+      ],
+      "width_ratio_refit_over_28e": 0.952,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 19.72,
+      "interval": [
+       -16.84,
+       76.34
+      ],
+      "bootstrap_sd": 24.78,
+      "interval_step28e": [
+       -20.99,
+       73.76
+      ],
+      "width_ratio_refit_over_28e": 0.983,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 21.41,
+      "interval": [
+       -8.48,
+       67.2
+      ],
+      "bootstrap_sd": 19.8
+     }
+    },
+    "1h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": -3.15,
+      "interval": [
+       -41.58,
+       54.18
+      ],
+      "bootstrap_sd": 24.63,
+      "interval_step28e": [
+       -43.0,
+       54.48
+      ],
+      "width_ratio_refit_over_28e": 0.982,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": -0.16,
+      "interval": [
+       -40.6,
+       56.76
+      ],
+      "bootstrap_sd": 25.05,
+      "interval_step28e": [
+       -39.27,
+       56.35
+      ],
+      "width_ratio_refit_over_28e": 1.018,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 0.61,
+      "interval": [
+       -34.66,
+       49.95
+      ],
+      "bootstrap_sd": 21.61,
+      "interval_step28e": [
+       -37.14,
+       52.01
+      ],
+      "width_ratio_refit_over_28e": 0.949,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -4.93,
+      "interval": [
+       -45.63,
+       49.46
+      ],
+      "bootstrap_sd": 24.95
+     }
+    },
+    "2h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 13.0,
+      "interval": [
+       -28.16,
+       70.94
+      ],
+      "bootstrap_sd": 26.4,
+      "interval_step28e": [
+       -31.99,
+       71.25
+      ],
+      "width_ratio_refit_over_28e": 0.96,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 10.6,
+      "interval": [
+       -30.19,
+       68.98
+      ],
+      "bootstrap_sd": 27.05,
+      "interval_step28e": [
+       -34.35,
+       70.59
+      ],
+      "width_ratio_refit_over_28e": 0.945,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 13.07,
+      "interval": [
+       -25.17,
+       76.09
+      ],
+      "bootstrap_sd": 26.63,
+      "interval_step28e": [
+       -27.7,
+       75.75
+      ],
+      "width_ratio_refit_over_28e": 0.979,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 14.55,
+      "interval": [
+       -27.63,
+       72.5
+      ],
+      "bootstrap_sd": 26.14
+     }
+    },
+    "3h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 1.01,
+      "interval": [
+       -30.18,
+       48.15
+      ],
+      "bootstrap_sd": 19.42,
+      "interval_step28e": [
+       -28.87,
+       51.15
+      ],
+      "width_ratio_refit_over_28e": 0.979,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 0.91,
+      "interval": [
+       -29.66,
+       50.72
+      ],
+      "bootstrap_sd": 19.68,
+      "interval_step28e": [
+       -28.66,
+       52.96
+      ],
+      "width_ratio_refit_over_28e": 0.985,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": -4.15,
+      "interval": [
+       -33.2,
+       44.66
+      ],
+      "bootstrap_sd": 19.87,
+      "interval_step28e": [
+       -33.44,
+       47.14
+      ],
+      "width_ratio_refit_over_28e": 0.966,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 1.08,
+      "interval": [
+       -32.01,
+       46.84
+      ],
+      "bootstrap_sd": 19.77
+     }
+    },
+    "24h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 24.14,
+      "interval": [
+       -18.34,
+       80.53
+      ],
+      "bootstrap_sd": 26.41,
+      "interval_step28e": [
+       -23.86,
+       84.53
+      ],
+      "width_ratio_refit_over_28e": 0.912,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 26.19,
+      "interval": [
+       -23.5,
+       99.95
+      ],
+      "bootstrap_sd": 31.66,
+      "interval_step28e": [
+       -27.6,
+       99.93
+      ],
+      "width_ratio_refit_over_28e": 0.968,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 27.65,
+      "interval": [
+       -15.21,
+       98.46
+      ],
+      "bootstrap_sd": 28.73,
+      "interval_step28e": [
+       -17.39,
+       93.47
+      ],
+      "width_ratio_refit_over_28e": 1.025,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 22.98,
+      "interval": [
+       -17.4,
+       74.11
+      ],
+      "bootstrap_sd": 24.71
+     }
+    },
+    "48h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": -7.73,
+      "interval": [
+       -52.36,
+       54.64
+      ],
+      "bootstrap_sd": 27.47,
+      "interval_step28e": [
+       -56.06,
+       49.65
+      ],
+      "width_ratio_refit_over_28e": 1.012,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 26.46,
+      "interval": [
+       -29.06,
+       105.03
+      ],
+      "bootstrap_sd": 33.75,
+      "interval_step28e": [
+       -28.92,
+       103.96
+      ],
+      "width_ratio_refit_over_28e": 1.009,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 30.55,
+      "interval": [
+       -20.65,
+       96.17
+      ],
+      "bootstrap_sd": 30.34,
+      "interval_step28e": [
+       -21.2,
+       92.26
+      ],
+      "width_ratio_refit_over_28e": 1.03,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -11.55,
+      "interval": [
+       -57.44,
+       53.29
+      ],
+      "bootstrap_sd": 28.09
+     }
+    }
+   }
+  },
+  "hahn/HGF/yH2AX": {
+   "nuclei": 263,
+   "sham": 121,
+   "timepoints": {
+    "0.16h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 2016.36,
+      "interval": [
+       1819.61,
+       2194.49
+      ],
+      "bootstrap_sd": 97.71,
+      "interval_step28e": [
+       1848.09,
+       2179.57
+      ],
+      "width_ratio_refit_over_28e": 1.131,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 2198.13,
+      "interval": [
+       2030.03,
+       2368.23
+      ],
+      "bootstrap_sd": 87.36,
+      "interval_step28e": [
+       2034.23,
+       2367.42
+      ],
+      "width_ratio_refit_over_28e": 1.015,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 374.92,
+      "interval": [
+       177.7,
+       558.43
+      ],
+      "bootstrap_sd": 98.02,
+      "interval_step28e": [
+       162.45,
+       603.87
+      ],
+      "width_ratio_refit_over_28e": 0.863,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 1716.97,
+      "interval": [
+       1239.73,
+       1995.23
+      ],
+      "bootstrap_sd": 187.75
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 571.64,
+      "interval": [
+       438.52,
+       721.13
+      ],
+      "bootstrap_sd": 75.39,
+      "interval_step28e": [
+       434.98,
+       733.88
+      ],
+      "width_ratio_refit_over_28e": 0.945,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 570.84,
+      "interval": [
+       436.28,
+       722.26
+      ],
+      "bootstrap_sd": 75.88,
+      "interval_step28e": [
+       432.1,
+       732.79
+      ],
+      "width_ratio_refit_over_28e": 0.951,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 570.84,
+      "interval": [
+       436.28,
+       722.26
+      ],
+      "bootstrap_sd": 75.88,
+      "interval_step28e": [
+       432.1,
+       732.79
+      ],
+      "width_ratio_refit_over_28e": 0.951,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 571.35,
+      "interval": [
+       436.79,
+       720.27
+      ],
+      "bootstrap_sd": 75.49
+     }
+    },
+    "1h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 800.81,
+      "interval": [
+       622.65,
+       968.3
+      ],
+      "bootstrap_sd": 89.24,
+      "interval_step28e": [
+       632.05,
+       975.42
+      ],
+      "width_ratio_refit_over_28e": 1.007,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 863.76,
+      "interval": [
+       679.3,
+       1049.31
+      ],
+      "bootstrap_sd": 92.86,
+      "interval_step28e": [
+       688.55,
+       1046.58
+      ],
+      "width_ratio_refit_over_28e": 1.033,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 863.76,
+      "interval": [
+       679.3,
+       1049.31
+      ],
+      "bootstrap_sd": 92.86,
+      "interval_step28e": [
+       688.55,
+       1046.58
+      ],
+      "width_ratio_refit_over_28e": 1.033,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 807.8,
+      "interval": [
+       604.73,
+       980.13
+      ],
+      "bootstrap_sd": 94.29
+     }
+    },
+    "2h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 525.19,
+      "interval": [
+       390.86,
+       667.13
+      ],
+      "bootstrap_sd": 72.77,
+      "interval_step28e": [
+       399.41,
+       672.09
+      ],
+      "width_ratio_refit_over_28e": 1.013,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 556.73,
+      "interval": [
+       426.89,
+       713.85
+      ],
+      "bootstrap_sd": 73.87,
+      "interval_step28e": [
+       428.25,
+       707.0
+      ],
+      "width_ratio_refit_over_28e": 1.029,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 556.73,
+      "interval": [
+       426.89,
+       713.85
+      ],
+      "bootstrap_sd": 73.87,
+      "interval_step28e": [
+       428.25,
+       707.0
+      ],
+      "width_ratio_refit_over_28e": 1.029,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 538.79,
+      "interval": [
+       403.14,
+       691.5
+      ],
+      "bootstrap_sd": 74.13
+     }
+    },
+    "3h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 24.55,
+      "interval": [
+       -121.21,
+       140.05
+      ],
+      "bootstrap_sd": 63.46,
+      "interval_step28e": [
+       -78.24,
+       137.96
+      ],
+      "width_ratio_refit_over_28e": 1.208,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 218.13,
+      "interval": [
+       127.25,
+       316.14
+      ],
+      "bootstrap_sd": 49.11,
+      "interval_step28e": [
+       127.37,
+       325.36
+      ],
+      "width_ratio_refit_over_28e": 0.954,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 218.13,
+      "interval": [
+       127.25,
+       316.14
+      ],
+      "bootstrap_sd": 49.11,
+      "interval_step28e": [
+       127.37,
+       325.36
+      ],
+      "width_ratio_refit_over_28e": 0.954,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 136.29,
+      "interval": [
+       23.07,
+       256.06
+      ],
+      "bootstrap_sd": 58.89
+     }
+    },
+    "24h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 7.68,
+      "interval": [
+       -46.97,
+       99.95
+      ],
+      "bootstrap_sd": 37.75,
+      "interval_step28e": [
+       -45.03,
+       100.82
+      ],
+      "width_ratio_refit_over_28e": 1.007,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 10.78,
+      "interval": [
+       -42.17,
+       105.39
+      ],
+      "bootstrap_sd": 38.65,
+      "interval_step28e": [
+       -41.33,
+       105.73
+      ],
+      "width_ratio_refit_over_28e": 1.003,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 10.78,
+      "interval": [
+       -42.17,
+       105.39
+      ],
+      "bootstrap_sd": 38.65,
+      "interval_step28e": [
+       -41.33,
+       105.73
+      ],
+      "width_ratio_refit_over_28e": 1.003,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 9.43,
+      "interval": [
+       -44.63,
+       101.8
+      ],
+      "bootstrap_sd": 38.32
+     }
+    },
+    "48h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 294.22,
+      "interval": [
+       135.82,
+       493.51
+      ],
+      "bootstrap_sd": 86.92,
+      "interval_step28e": [
+       137.34,
+       462.83
+      ],
+      "width_ratio_refit_over_28e": 1.099,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 317.43,
+      "interval": [
+       163.36,
+       508.95
+      ],
+      "bootstrap_sd": 84.7,
+      "interval_step28e": [
+       161.46,
+       487.24
+      ],
+      "width_ratio_refit_over_28e": 1.061,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 317.43,
+      "interval": [
+       163.36,
+       508.95
+      ],
+      "bootstrap_sd": 84.7,
+      "interval_step28e": [
+       161.46,
+       487.24
+      ],
+      "width_ratio_refit_over_28e": 1.061,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 307.08,
+      "interval": [
+       152.99,
+       506.54
+      ],
+      "bootstrap_sd": 87.76
+     }
+    }
+   }
+  },
+  "hahn/MCF7/Mre11": {
+   "nuclei": 287,
+   "sham": 145,
+   "timepoints": {
+    "0.16h": {
+     "n_irradiated": 19,
+     "declared": {
+      "effect": 104.04,
+      "interval": [
+       35.05,
+       188.56
+      ],
+      "bootstrap_sd": 39.02,
+      "interval_step28e": [
+       35.92,
+       186.12
+      ],
+      "width_ratio_refit_over_28e": 1.022,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 123.54,
+      "interval": [
+       48.53,
+       220.21
+      ],
+      "bootstrap_sd": 43.53,
+      "interval_step28e": [
+       52.93,
+       213.81
+      ],
+      "width_ratio_refit_over_28e": 1.067,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 124.88,
+      "interval": [
+       55.53,
+       215.63
+      ],
+      "bootstrap_sd": 40.45,
+      "interval_step28e": [
+       56.72,
+       210.18
+      ],
+      "width_ratio_refit_over_28e": 1.043,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 103.63,
+      "interval": [
+       31.61,
+       186.0
+      ],
+      "bootstrap_sd": 39.13
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": 19.61,
+      "interval": [
+       -11.36,
+       73.51
+      ],
+      "bootstrap_sd": 20.98,
+      "interval_step28e": [
+       -13.01,
+       69.0
+      ],
+      "width_ratio_refit_over_28e": 1.035,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 21.11,
+      "interval": [
+       -13.67,
+       76.24
+      ],
+      "bootstrap_sd": 23.08,
+      "interval_step28e": [
+       -14.78,
+       72.92
+      ],
+      "width_ratio_refit_over_28e": 1.025,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 21.66,
+      "interval": [
+       -11.07,
+       73.24
+      ],
+      "bootstrap_sd": 21.84,
+      "interval_step28e": [
+       -12.32,
+       70.94
+      ],
+      "width_ratio_refit_over_28e": 1.013,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 19.49,
+      "interval": [
+       -10.81,
+       73.32
+      ],
+      "bootstrap_sd": 20.96
+     }
+    },
+    "1h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 82.9,
+      "interval": [
+       -28.94,
+       236.38
+      ],
+      "bootstrap_sd": 69.71,
+      "interval_step28e": [
+       -40.16,
+       236.04
+      ],
+      "width_ratio_refit_over_28e": 0.961,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 164.35,
+      "interval": [
+       73.99,
+       302.11
+      ],
+      "bootstrap_sd": 58.2,
+      "interval_step28e": [
+       76.36,
+       286.27
+      ],
+      "width_ratio_refit_over_28e": 1.087,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 157.96,
+      "interval": [
+       69.79,
+       295.22
+      ],
+      "bootstrap_sd": 58.07,
+      "interval_step28e": [
+       68.5,
+       282.2
+      ],
+      "width_ratio_refit_over_28e": 1.055,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 112.02,
+      "interval": [
+       13.42,
+       258.59
+      ],
+      "bootstrap_sd": 62.87
+     }
+    },
+    "2h": {
+     "n_irradiated": 19,
+     "declared": {
+      "effect": -30.36,
+      "interval": [
+       -89.24,
+       36.09
+      ],
+      "bootstrap_sd": 32.65,
+      "interval_step28e": [
+       -81.29,
+       49.14
+      ],
+      "width_ratio_refit_over_28e": 0.961,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 59.99,
+      "interval": [
+       9.96,
+       150.79
+      ],
+      "bootstrap_sd": 38.36,
+      "interval_step28e": [
+       5.07,
+       160.07
+      ],
+      "width_ratio_refit_over_28e": 0.909,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 53.6,
+      "interval": [
+       4.91,
+       145.59
+      ],
+      "bootstrap_sd": 38.05,
+      "interval_step28e": [
+       0.61,
+       153.28
+      ],
+      "width_ratio_refit_over_28e": 0.921,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -61.69,
+      "interval": [
+       -143.78,
+       10.96
+      ],
+      "bootstrap_sd": 39.15
+     }
+    },
+    "3h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 145.32,
+      "interval": [
+       36.99,
+       253.89
+      ],
+      "bootstrap_sd": 56.24,
+      "interval_step28e": [
+       37.77,
+       256.47
+      ],
+      "width_ratio_refit_over_28e": 0.992,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 194.89,
+      "interval": [
+       93.6,
+       312.24
+      ],
+      "bootstrap_sd": 53.78,
+      "interval_step28e": [
+       90.23,
+       305.86
+      ],
+      "width_ratio_refit_over_28e": 1.014,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 188.5,
+      "interval": [
+       89.34,
+       304.06
+      ],
+      "bootstrap_sd": 53.34,
+      "interval_step28e": [
+       83.41,
+       299.38
+      ],
+      "width_ratio_refit_over_28e": 0.994,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 149.77,
+      "interval": [
+       40.96,
+       261.43
+      ],
+      "bootstrap_sd": 55.35
+     }
+    },
+    "24h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 51.48,
+      "interval": [
+       4.76,
+       118.41
+      ],
+      "bootstrap_sd": 29.08,
+      "interval_step28e": [
+       3.58,
+       122.55
+      ],
+      "width_ratio_refit_over_28e": 0.955,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 49.78,
+      "interval": [
+       -0.41,
+       118.33
+      ],
+      "bootstrap_sd": 30.43,
+      "interval_step28e": [
+       -1.6,
+       121.66
+      ],
+      "width_ratio_refit_over_28e": 0.963,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 48.38,
+      "interval": [
+       0.81,
+       116.74
+      ],
+      "bootstrap_sd": 30.38,
+      "interval_step28e": [
+       -1.32,
+       120.59
+      ],
+      "width_ratio_refit_over_28e": 0.951,
+      "call_changes": true
+     },
+     "pair": {
+      "effect": 51.68,
+      "interval": [
+       6.22,
+       119.33
+      ],
+      "bootstrap_sd": 28.91
+     }
+    },
+    "48h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 8.43,
+      "interval": [
+       -40.94,
+       73.16
+      ],
+      "bootstrap_sd": 27.86,
+      "interval_step28e": [
+       -31.34,
+       63.36
+      ],
+      "width_ratio_refit_over_28e": 1.205,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 34.63,
+      "interval": [
+       -12.6,
+       98.52
+      ],
+      "bootstrap_sd": 27.51,
+      "interval_step28e": [
+       -9.16,
+       90.67
+      ],
+      "width_ratio_refit_over_28e": 1.113,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 34.46,
+      "interval": [
+       -6.78,
+       88.64
+      ],
+      "bootstrap_sd": 23.64,
+      "interval_step28e": [
+       -4.13,
+       79.98
+      ],
+      "width_ratio_refit_over_28e": 1.134,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 7.31,
+      "interval": [
+       -40.1,
+       69.74
+      ],
+      "bootstrap_sd": 27.64
+     }
+    }
+   }
+  },
+  "hahn/MCF7/yH2AX": {
+   "nuclei": 287,
+   "sham": 145,
+   "timepoints": {
+    "0.16h": {
+     "n_irradiated": 19,
+     "declared": {
+      "effect": 57.44,
+      "interval": [
+       -10.03,
+       146.65
+      ],
+      "bootstrap_sd": 39.7,
+      "interval_step28e": [
+       -5.72,
+       140.64
+      ],
+      "width_ratio_refit_over_28e": 1.071,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 77.55,
+      "interval": [
+       24.38,
+       160.4
+      ],
+      "bootstrap_sd": 35.22,
+      "interval_step28e": [
+       22.46,
+       157.02
+      ],
+      "width_ratio_refit_over_28e": 1.011,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 77.22,
+      "interval": [
+       24.08,
+       160.1
+      ],
+      "bootstrap_sd": 35.2,
+      "interval_step28e": [
+       21.86,
+       156.99
+      ],
+      "width_ratio_refit_over_28e": 1.007,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 39.08,
+      "interval": [
+       -34.71,
+       135.03
+      ],
+      "bootstrap_sd": 43.68
+     }
+    },
+    "0.5h": {
+     "n_irradiated": 23,
+     "declared": {
+      "effect": -17.07,
+      "interval": [
+       -81.11,
+       53.75
+      ],
+      "bootstrap_sd": 34.61,
+      "interval_step28e": [
+       -49.36,
+       33.24
+      ],
+      "width_ratio_refit_over_28e": 1.633,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 30.16,
+      "interval": [
+       -2.37,
+       79.18
+      ],
+      "bootstrap_sd": 20.55,
+      "interval_step28e": [
+       -0.88,
+       85.44
+      ],
+      "width_ratio_refit_over_28e": 0.945,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 29.82,
+      "interval": [
+       -2.63,
+       78.48
+      ],
+      "bootstrap_sd": 20.54,
+      "interval_step28e": [
+       -1.28,
+       84.64
+      ],
+      "width_ratio_refit_over_28e": 0.944,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": -19.12,
+      "interval": [
+       -75.53,
+       51.07
+      ],
+      "bootstrap_sd": 33.71
+     }
+    },
+    "1h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 35.7,
+      "interval": [
+       -51.08,
+       138.26
+      ],
+      "bootstrap_sd": 47.07,
+      "interval_step28e": [
+       -25.27,
+       121.69
+      ],
+      "width_ratio_refit_over_28e": 1.288,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 93.98,
+      "interval": [
+       44.36,
+       170.74
+      ],
+      "bootstrap_sd": 30.96,
+      "interval_step28e": [
+       47.65,
+       162.06
+      ],
+      "width_ratio_refit_over_28e": 1.105,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 93.64,
+      "interval": [
+       43.83,
+       170.25
+      ],
+      "bootstrap_sd": 30.96,
+      "interval_step28e": [
+       47.43,
+       161.87
+      ],
+      "width_ratio_refit_over_28e": 1.105,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 109.62,
+      "interval": [
+       51.25,
+       189.69
+      ],
+      "bootstrap_sd": 36.37
+     }
+    },
+    "2h": {
+     "n_irradiated": 19,
+     "declared": {
+      "effect": 323.12,
+      "interval": [
+       153.37,
+       513.6
+      ],
+      "bootstrap_sd": 95.07,
+      "interval_step28e": [
+       152.53,
+       545.67
+      ],
+      "width_ratio_refit_over_28e": 0.916,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 352.8,
+      "interval": [
+       184.19,
+       563.5
+      ],
+      "bootstrap_sd": 97.96,
+      "interval_step28e": [
+       175.84,
+       583.79
+      ],
+      "width_ratio_refit_over_28e": 0.93,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 352.47,
+      "interval": [
+       184.04,
+       563.31
+      ],
+      "bootstrap_sd": 98.01,
+      "interval_step28e": [
+       175.5,
+       583.21
+      ],
+      "width_ratio_refit_over_28e": 0.93,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 182.19,
+      "interval": [
+       29.39,
+       332.07
+      ],
+      "bootstrap_sd": 79.2
+     }
+    },
+    "3h": {
+     "n_irradiated": 21,
+     "declared": {
+      "effect": 118.67,
+      "interval": [
+       35.28,
+       202.36
+      ],
+      "bootstrap_sd": 41.64,
+      "interval_step28e": [
+       41.61,
+       203.43
+      ],
+      "width_ratio_refit_over_28e": 1.032,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 136.05,
+      "interval": [
+       60.56,
+       215.2
+      ],
+      "bootstrap_sd": 38.62,
+      "interval_step28e": [
+       64.77,
+       214.91
+      ],
+      "width_ratio_refit_over_28e": 1.03,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 135.71,
+      "interval": [
+       60.16,
+       214.78
+      ],
+      "bootstrap_sd": 38.59,
+      "interval_step28e": [
+       64.7,
+       214.72
+      ],
+      "width_ratio_refit_over_28e": 1.031,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 102.47,
+      "interval": [
+       8.9,
+       192.39
+      ],
+      "bootstrap_sd": 46.94
+     }
+    },
+    "24h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 253.86,
+      "interval": [
+       166.35,
+       361.06
+      ],
+      "bootstrap_sd": 48.79,
+      "interval_step28e": [
+       161.77,
+       361.15
+      ],
+      "width_ratio_refit_over_28e": 0.977,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 256.55,
+      "interval": [
+       166.96,
+       362.9
+      ],
+      "bootstrap_sd": 49.21,
+      "interval_step28e": [
+       162.17,
+       363.89
+      ],
+      "width_ratio_refit_over_28e": 0.971,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 257.25,
+      "interval": [
+       168.26,
+       363.05
+      ],
+      "bootstrap_sd": 49.22,
+      "interval_step28e": [
+       162.94,
+       364.16
+      ],
+      "width_ratio_refit_over_28e": 0.968,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 241.14,
+      "interval": [
+       157.07,
+       337.62
+      ],
+      "bootstrap_sd": 47.25
+     }
+    },
+    "48h": {
+     "n_irradiated": 20,
+     "declared": {
+      "effect": 367.56,
+      "interval": [
+       251.36,
+       499.49
+      ],
+      "bootstrap_sd": 65.91,
+      "interval_step28e": [
+       248.73,
+       506.24
+      ],
+      "width_ratio_refit_over_28e": 0.964,
+      "call_changes": false
+     },
+     "raw": {
+      "effect": 369.63,
+      "interval": [
+       253.34,
+       499.79
+      ],
+      "bootstrap_sd": 65.75,
+      "interval_step28e": [
+       251.83,
+       507.95
+      ],
+      "width_ratio_refit_over_28e": 0.962,
+      "call_changes": false
+     },
+     "capped": {
+      "effect": 370.17,
+      "interval": [
+       253.21,
+       500.12
+      ],
+      "bootstrap_sd": 65.75,
+      "interval_step28e": [
+       251.35,
+       508.98
+      ],
+      "width_ratio_refit_over_28e": 0.958,
+      "call_changes": false
+     },
+     "pair": {
+      "effect": 356.34,
+      "interval": [
+       242.54,
+       489.21
+      ],
+      "bootstrap_sd": 66.82
+     }
+    }
+   }
+  }
+ },
+ "contrasts": {
+  "kuentzelmann/53BP1": {
+   "cancer": "U87",
+   "normal": "NHDF",
+   "variants": {
+    "declared": {
+     "latest_timepoint": "24h",
+     "primary_difference": 623.45,
+     "primary_interval": [
+      314.57,
+      883.87
+     ],
+     "primary_supported": true,
+     "median_difference": 568.17,
+     "median_interval": [
+      255.99,
+      809.94
+     ],
+     "median_supported": true
+    },
+    "raw": {
+     "latest_timepoint": "24h",
+     "primary_difference": 846.91,
+     "primary_interval": [
+      552.2,
+      1106.0
+     ],
+     "primary_supported": true,
+     "median_difference": 633.73,
+     "median_interval": [
+      362.21,
+      926.5
+     ],
+     "median_supported": true
+    },
+    "capped": {
+     "latest_timepoint": "24h",
+     "primary_difference": -119.74,
+     "primary_interval": [
+      -372.41,
+      93.01
+     ],
+     "primary_supported": false,
+     "median_difference": -237.69,
+     "median_interval": [
+      -440.68,
+      -0.23
+     ],
+     "median_supported": true
+    },
+    "pair": {
+     "latest_timepoint": "24h",
+     "primary_difference": 358.75,
+     "primary_interval": [
+      33.69,
+      615.47
+     ],
+     "primary_supported": true,
+     "median_difference": 276.68,
+     "median_interval": [
+      72.06,
+      509.38
+     ],
+     "median_supported": true
+    }
+   }
+  },
+  "kuentzelmann/yH2AX": {
+   "cancer": "U87",
+   "normal": "NHDF",
+   "variants": {
+    "declared": {
+     "latest_timepoint": "24h",
+     "primary_difference": 327.64,
+     "primary_interval": [
+      120.49,
+      536.1
+     ],
+     "primary_supported": true,
+     "median_difference": 370.98,
+     "median_interval": [
+      194.64,
+      556.29
+     ],
+     "median_supported": true
+    },
+    "raw": {
+     "latest_timepoint": "24h",
+     "primary_difference": 352.45,
+     "primary_interval": [
+      127.26,
+      571.28
+     ],
+     "primary_supported": true,
+     "median_difference": 424.32,
+     "median_interval": [
+      209.47,
+      602.1
+     ],
+     "median_supported": true
+    },
+    "capped": {
+     "latest_timepoint": "24h",
+     "primary_difference": 118.42,
+     "primary_interval": [
+      -21.0,
+      269.01
+     ],
+     "primary_supported": false,
+     "median_difference": 76.94,
+     "median_interval": [
+      -26.55,
+      190.06
+     ],
+     "median_supported": false
+    },
+    "pair": {
+     "latest_timepoint": "24h",
+     "primary_difference": 227.99,
+     "primary_interval": [
+      38.54,
+      410.79
+     ],
+     "primary_supported": true,
+     "median_difference": 344.5,
+     "median_interval": [
+      142.27,
+      471.29
+     ],
+     "median_supported": true
+    }
+   }
+  },
+  "hahn/Mre11": {
+   "cancer": "MCF7",
+   "normal": "HGF",
+   "variants": {
+    "declared": {
+     "latest_timepoint": "48h",
+     "primary_difference": 16.16,
+     "primary_interval": [
+      -55.83,
+      95.31
+     ],
+     "primary_supported": false,
+     "median_difference": 50.47,
+     "median_interval": [
+      -7.81,
+      90.19
+     ],
+     "median_supported": false
+    },
+    "raw": {
+     "latest_timepoint": "48h",
+     "primary_difference": 8.17,
+     "primary_interval": [
+      -83.69,
+      96.85
+     ],
+     "primary_supported": false,
+     "median_difference": 46.41,
+     "median_interval": [
+      8.21,
+      113.85
+     ],
+     "median_supported": true
+    },
+    "capped": {
+     "latest_timepoint": "48h",
+     "primary_difference": 3.91,
+     "primary_interval": [
+      -79.59,
+      82.65
+     ],
+     "primary_supported": false,
+     "median_difference": 40.53,
+     "median_interval": [
+      10.42,
+      111.51
+     ],
+     "median_supported": true
+    },
+    "pair": {
+     "latest_timepoint": "48h",
+     "primary_difference": 18.86,
+     "primary_interval": [
+      -56.9,
+      96.45
+     ],
+     "primary_supported": false,
+     "median_difference": 50.6,
+     "median_interval": [
+      -0.13,
+      90.73
+     ],
+     "median_supported": false
+    }
+   }
+  },
+  "hahn/yH2AX": {
+   "cancer": "MCF7",
+   "normal": "HGF",
+   "variants": {
+    "declared": {
+     "latest_timepoint": "48h",
+     "primary_difference": 73.34,
+     "primary_interval": [
+      -135.56,
+      284.59
+     ],
+     "primary_supported": false,
+     "median_difference": -406.52,
+     "median_interval": [
+      -519.19,
+      -248.27
+     ],
+     "median_supported": true
+    },
+    "raw": {
+     "latest_timepoint": "48h",
+     "primary_difference": 52.2,
+     "primary_interval": [
+      -161.09,
+      258.23
+     ],
+     "primary_supported": false,
+     "median_difference": -420.68,
+     "median_interval": [
+      -523.22,
+      -255.37
+     ],
+     "median_supported": true
+    },
+    "capped": {
+     "latest_timepoint": "48h",
+     "primary_difference": 52.74,
+     "primary_interval": [
+      -160.54,
+      257.99
+     ],
+     "primary_supported": false,
+     "median_difference": -239.21,
+     "median_interval": [
+      -426.77,
+      -94.41
+     ],
+     "median_supported": true
+    },
+    "pair": {
+     "latest_timepoint": "48h",
+     "primary_difference": 49.26,
+     "primary_interval": [
+      -170.07,
+      264.59
+     ],
+     "primary_supported": false,
+     "median_difference": -429.17,
+     "median_interval": [
+      -530.87,
+      -260.26
+     ],
+     "median_supported": true
+    }
+   }
+  }
+ }
+}

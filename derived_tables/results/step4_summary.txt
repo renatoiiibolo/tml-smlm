@@ -1,0 +1,21 @@
+step4_robustness — summary
+======================================================================
+
+[Section A] CV-seed sensitivity (step3's own seed=42 anchor + 5 more)
+------------------------------------------------------------
+  hahn/Mre11/scale_C_noise/full: step3 anchor resid_ba=0.8330  mean across 6 seeds=0.8314  range=0.0056  flagged=False
+  hahn/Mre11/all_scales/full: step3 anchor resid_ba=0.8391  mean across 6 seeds=0.8376  range=0.0046  flagged=False
+  hahn/yH2AX/all_scales/full: step3 anchor resid_ba=0.9019  mean across 6 seeds=0.9000  range=0.0079  flagged=False
+  kuentzelmann/53BP1/all_scales/full: step3 anchor resid_ba=0.7448  mean across 6 seeds=0.7451  range=0.0047  flagged=False
+  kuentzelmann/yH2AX/all_scales/full: step3 anchor resid_ba=0.6812  mean across 6 seeds=0.6781  range=0.0068  flagged=False
+  hahn/Mre11/scale_C_noise/irr: step3 anchor resid_ba=0.8216  mean across 6 seeds=0.8219  range=0.0088  flagged=False
+  hahn/yH2AX/scale_C_noise/irr: step3 anchor resid_ba=0.8580  mean across 6 seeds=0.8559  range=0.0036  flagged=False
+
+[Section B] Leave-one-timepoint-out (step2-flagged quasi-separation timepoints)
+------------------------------------------------------------
+  kuentzelmann/yH2AX/drop_1h: full=0.6812  dropped=0.6916  delta=+0.0104  flagged=False
+  kuentzelmann/yH2AX/drop_4h: full=0.6812  dropped=0.6448  delta=-0.0364  flagged=False
+  hahn/yH2AX/drop_1h: full=0.9019  dropped=0.8944  delta=-0.0075  flagged=False
+  hahn/yH2AX/drop_3h: full=0.9019  dropped=0.8971  delta=-0.0048  flagged=False
+
+Deferred, not dropped: Scale C's subsampling seed (fixed at 42 in step1) is not re-examined here -- would require a full step1 rerun, same deferral AP2's own documentation already made for the same reason.

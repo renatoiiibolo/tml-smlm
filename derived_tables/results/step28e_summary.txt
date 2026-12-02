@@ -1,0 +1,87 @@
+step28e_effect_size_trajectories: energy statistic of each timepoint against the sham
+==============================================================================
+
+Effect in W2 units on the draw-averaged matrix after the declared linear count adjustment; 95% bootstrap interval over nuclei;
+range over the single draws in brackets; z = effect / SD of the permutation null.
+
+kuentzelmann/NHDF/53BP1 (nuclei 165, sham 20)
+    0.08h  n  28  declared     79.7 [-11.96, 224.25]  draws [69, 97]  z    4.0   raw     90.0   capped     89.4
+     0.5h  n  24  declared    281.7 [102.82, 491.21]  draws [258, 296]  z   10.6   raw    281.0   capped    281.0
+       1h  n  25  declared    389.0 [137.44, 662.71]  draws [373, 413]  z   10.3   raw    388.8   capped    388.8
+       4h  n  21  declared    291.3 [136.55, 475.0]  draws [274, 319]  z   11.3   raw    311.5   capped    310.3
+       8h  n  24  declared    426.6 [221.5, 653.74]  draws [403, 442]  z   15.0   raw    433.6   capped    433.3
+      24h  n  23  declared    125.5 [-5.45, 310.23]  draws [119, 130]  z    4.0   raw    122.7   capped    121.7
+
+kuentzelmann/NHDF/yH2AX (nuclei 165, sham 20)
+    0.08h  n  28  declared     53.1 [-23.93, 162.34]  draws [41, 62]  z    2.7   raw     52.8   capped     35.0
+     0.5h  n  24  declared     19.2 [-51.58, 142.92]  draws [7, 33]  z    0.8   raw     51.1   capped     36.9
+       1h  n  25  declared      0.1 [-93.01, 117.68]  draws [-8, 6]  z    0.0   raw    126.3   capped     86.7
+       4h  n  21  declared    181.2 [-8.9, 417.82]  draws [156, 209]  z    6.3   raw    263.1   capped    233.6
+       8h  n  24  declared     61.0 [-30.92, 211.84]  draws [47, 70]  z    2.7   raw     60.0   capped     67.6
+      24h  n  23  declared    -18.2 [-72.19, 69.59]  draws [-22, -10]  z   -0.7   raw     -6.8   capped     -2.4
+
+kuentzelmann/U87/53BP1 (nuclei 161, sham 22)
+    0.08h  n  22  declared    369.6 [168.07, 577.77]  draws [363, 375]  z   11.9   raw    417.3   capped   -244.0
+     0.5h  n  23  declared    876.0 [628.58, 1137.37]  draws [872, 882]  z   24.1   raw    948.1   capped     36.6
+       1h  n  26  declared    842.5 [563.42, 1134.63]  draws [835, 848]  z   22.8   raw    901.3   capped     79.3
+       4h  n  20  declared    869.5 [523.37, 1211.16]  draws [856, 877]  z   18.3   raw    911.9   capped    396.4
+       8h  n  26  declared    866.8 [602.71, 1123.59]  draws [861, 873]  z   25.5   raw   1140.7   capped    173.0
+      24h  n  22  declared    748.9 [530.87, 967.5]  draws [713, 782]  z   21.1   raw    969.6   capped      1.9
+
+kuentzelmann/U87/yH2AX (nuclei 161, sham 22)
+    0.08h  n  22  declared    232.7 [69.28, 437.6]  draws [225, 240]  z    9.0   raw    269.8   capped     39.9
+     0.5h  n  23  declared    393.9 [204.94, 613.74]  draws [380, 407]  z   15.0   raw    449.0   capped    142.3
+       1h  n  26  declared    420.4 [249.66, 607.27]  draws [411, 435]  z   19.2   raw    512.4   capped    101.1
+       4h  n  20  declared    528.1 [292.51, 803.13]  draws [522, 540]  z   15.2   raw    598.1   capped    224.9
+       8h  n  26  declared    547.3 [324.78, 778.78]  draws [543, 553]  z   16.2   raw    715.6   capped    165.7
+      24h  n  22  declared    309.4 [129.69, 523.6]  draws [301, 316]  z   11.5   raw    345.6   capped    116.0
+
+hahn/HGF/Mre11 (nuclei 263, sham 121)
+    0.16h  n  21  declared    -27.6 [-85.02, 72.85]  draws [-40, -20]  z   -1.4   raw     13.6   capped     10.4
+     0.5h  n  20  declared     26.4 [-9.29, 71.56]  draws [15, 35]  z    1.5   raw     34.1   capped     19.7
+       1h  n  20  declared     -3.1 [-43.0, 54.48]  draws [-15, 6]  z   -0.2   raw     -0.2   capped      0.6
+       2h  n  21  declared     13.0 [-31.99, 71.25]  draws [7, 18]  z    0.7   raw     10.6   capped     13.1
+       3h  n  20  declared      1.0 [-28.87, 51.15]  draws [-1, 4]  z    0.1   raw      0.9   capped     -4.2
+      24h  n  20  declared     24.1 [-23.86, 84.53]  draws [18, 34]  z    1.3   raw     26.2   capped     27.6
+      48h  n  20  declared     -7.7 [-56.06, 49.65]  draws [-9, -7]  z   -0.4   raw     26.5   capped     30.6
+
+hahn/HGF/yH2AX (nuclei 263, sham 121)
+    0.16h  n  21  declared   2016.4 [1848.09, 2179.57]  draws [2000, 2024]  z   69.8   raw   2198.1   capped    374.9
+     0.5h  n  20  declared    571.6 [434.98, 733.88]  draws [545, 611]  z   24.8   raw    570.8   capped    570.8
+       1h  n  20  declared    800.8 [632.05, 975.42]  draws [787, 836]  z   30.9   raw    863.8   capped    863.8
+       2h  n  21  declared    525.2 [399.41, 672.09]  draws [497, 547]  z   23.5   raw    556.7   capped    556.7
+       3h  n  20  declared     24.6 [-78.24, 137.96]  draws [2, 43]  z    1.0   raw    218.1   capped    218.1
+      24h  n  20  declared      7.7 [-45.03, 100.82]  draws [5, 14]  z    0.4   raw     10.8   capped     10.8
+      48h  n  20  declared    294.2 [137.34, 462.83]  draws [258, 340]  z   14.2   raw    317.4   capped    317.4
+
+hahn/MCF7/Mre11 (nuclei 287, sham 145)
+    0.16h  n  19  declared    104.0 [35.92, 186.12]  draws [82, 150]  z    7.5   raw    123.5   capped    124.9
+     0.5h  n  23  declared     19.6 [-13.01, 69.0]  draws [13, 25]  z    1.6   raw     21.1   capped     21.7
+       1h  n  20  declared     82.9 [-40.16, 236.04]  draws [73, 92]  z    6.4   raw    164.3   capped    158.0
+       2h  n  19  declared    -30.4 [-81.29, 49.14]  draws [-42, -17]  z   -2.1   raw     60.0   capped     53.6
+       3h  n  21  declared    145.3 [37.77, 256.47]  draws [127, 171]  z    9.5   raw    194.9   capped    188.5
+      24h  n  20  declared     51.5 [3.58, 122.55]  draws [44, 60]  z    3.7   raw     49.8   capped     48.4
+      48h  n  20  declared      8.4 [-31.34, 63.36]  draws [6, 11]  z    0.6   raw     34.6   capped     34.5
+
+hahn/MCF7/yH2AX (nuclei 287, sham 145)
+    0.16h  n  19  declared     57.4 [-5.72, 140.64]  draws [53, 62]  z    2.2   raw     77.5   capped     77.2
+     0.5h  n  23  declared    -17.1 [-49.36, 33.24]  draws [-30, -0]  z   -0.9   raw     30.2   capped     29.8
+       1h  n  20  declared     35.7 [-25.27, 121.69]  draws [25, 53]  z    1.4   raw     94.0   capped     93.6
+       2h  n  19  declared    323.1 [152.53, 545.67]  draws [303, 340]  z   12.8   raw    352.8   capped    352.5
+       3h  n  21  declared    118.7 [41.61, 203.43]  draws [112, 132]  z    5.5   raw    136.1   capped    135.7
+      24h  n  20  declared    253.9 [161.77, 361.15]  draws [233, 270]  z   10.4   raw    256.6   capped    257.2
+      48h  n  20  declared    367.6 [248.73, 506.24]  draws [356, 380]  z   18.5   raw    369.6   capped    370.2
+
+Contrasts, cancer minus normal line (primary: latest timepoint; secondary: median over timepoints); supported if the interval excludes zero
+   kuentzelmann/53BP1 (U87 minus NHDF), declared: 24h    623.5 [357.83, 897.03] supported; median    568.2 [275.69, 830.59] supported
+   kuentzelmann/53BP1 (U87 minus NHDF), raw: 24h    846.9 [574.64, 1120.77] supported; median    633.7 [375.25, 944.02] supported
+   kuentzelmann/53BP1 (U87 minus NHDF), capped: 24h   -119.7 [-342.38, 96.84] not supported; median   -237.7 [-432.17, 10.27] not supported
+   kuentzelmann/yH2AX (U87 minus NHDF), declared: 24h    327.6 [122.64, 550.11] supported; median    371.0 [193.65, 566.44] supported
+   kuentzelmann/yH2AX (U87 minus NHDF), raw: 24h    352.4 [133.25, 592.94] supported; median    424.3 [208.05, 624.89] supported
+   kuentzelmann/yH2AX (U87 minus NHDF), capped: 24h    118.4 [-24.65, 279.85] not supported; median     76.9 [-48.19, 204.89] not supported
+   hahn/Mre11 (MCF7 minus HGF), declared: 48h     16.2 [-52.04, 97.36] not supported; median     50.5 [-7.48, 91.17] not supported
+   hahn/Mre11 (MCF7 minus HGF), raw: 48h      8.2 [-75.36, 94.39] not supported; median     46.4 [11.82, 114.33] supported
+   hahn/Mre11 (MCF7 minus HGF), capped: 48h      3.9 [-73.23, 76.49] not supported; median     40.5 [10.92, 112.09] supported
+   hahn/yH2AX (MCF7 minus HGF), declared: 48h     73.3 [-138.42, 285.8] not supported; median   -406.5 [-524.15, -245.43] supported
+   hahn/yH2AX (MCF7 minus HGF), raw: 48h     52.2 [-154.84, 265.56] not supported; median   -420.7 [-514.66, -255.58] supported
+   hahn/yH2AX (MCF7 minus HGF), capped: 48h     52.7 [-154.86, 266.73] not supported; median   -239.2 [-414.68, -95.33] supported

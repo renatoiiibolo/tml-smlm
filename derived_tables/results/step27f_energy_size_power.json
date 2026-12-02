@@ -1,0 +1,783 @@
+{
+ "equal_null": {
+  "studies": 1000,
+  "median_count": [
+   116.5,
+   113.0
+  ],
+  "median_side_ratio": 1.0,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 0.042,
+     "mc_se": 0.006,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.042,
+     "mc_se": 0.006,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 0.815,
+     "median": 1.003,
+     "q25_q75": [
+      0.956,
+      1.051
+     ]
+    },
+    "observed_mean": -0.4,
+    "null_mean_mean": -0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 0.047,
+     "mc_se": 0.007,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.047,
+     "mc_se": 0.007,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.187,
+     "median": 1.0,
+     "q25_q75": [
+      0.951,
+      1.046
+     ]
+    },
+    "observed_mean": -0.5,
+    "null_mean_mean": -0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 0.047,
+     "mc_se": 0.007,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.047,
+     "mc_se": 0.007,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 0.103,
+     "median": 0.97,
+     "q25_q75": [
+      0.311,
+      1.361
+     ]
+    },
+    "observed_mean": -0.4,
+    "null_mean_mean": -0.1
+   }
+  },
+  "departure": {
+   "mean": -0.5,
+   "raw_mean": -0.4
+  },
+  "interval_excludes_zero": {
+   "rate": 0.001,
+   "mc_se": 0.001,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.0,
+   "mc_se": 0.0,
+   "n": 500
+  },
+  "null_cells": {
+   "none": "IN",
+   "linear": "IN",
+   "count_strat": "IN"
+  }
+ },
+ "above_cap_null": {
+  "studies": 1000,
+  "median_count": [
+   572.0,
+   1127.0
+  ],
+  "median_side_ratio": 1.0,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 0.077,
+     "mc_se": 0.008,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.077,
+     "mc_se": 0.008,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.082,
+     "median": 0.998,
+     "q25_q75": [
+      0.962,
+      1.036
+     ]
+    },
+    "observed_mean": 1.8,
+    "null_mean_mean": 0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 0.09,
+     "mc_se": 0.009,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.09,
+     "mc_se": 0.009,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 0.951,
+     "median": 1.003,
+     "q25_q75": [
+      0.973,
+      1.032
+     ]
+    },
+    "observed_mean": -6.2,
+    "null_mean_mean": -0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 0.042,
+     "mc_se": 0.006,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.042,
+     "mc_se": 0.006,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 0.941,
+    "share_remaining": {
+     "mean": -0.413,
+     "median": 0.722,
+     "q25_q75": [
+      0.296,
+      0.923
+     ]
+    },
+    "observed_mean": 1.8,
+    "null_mean_mean": 1.7
+   }
+  },
+  "departure": {
+   "mean": -6.2,
+   "raw_mean": 1.8
+  },
+  "interval_excludes_zero": {
+   "rate": 0.124,
+   "mc_se": 0.01,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.106,
+   "mc_se": 0.014,
+   "n": 500
+  },
+  "null_cells": {
+   "none": "LIBERAL",
+   "linear": "LIBERAL",
+   "count_strat": "IN"
+  }
+ },
+ "count_null": {
+  "studies": 1000,
+  "median_count": [
+   123.5,
+   243.0
+  ],
+  "median_side_ratio": 1.0,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 487.7,
+    "null_mean_mean": 0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 0.984,
+     "mc_se": 0.004,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.984,
+     "mc_se": 0.004,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.997,
+      1.002
+     ]
+    },
+    "observed_mean": 152.6,
+    "null_mean_mean": 0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 0.182,
+     "mc_se": 0.012,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.18,
+     "mc_se": 0.012,
+     "n": 987
+    },
+    "share_called": 0.987,
+    "free_share": 0.782,
+    "share_remaining": {
+     "mean": 0.064,
+     "median": 0.067,
+     "q25_q75": [
+      0.01,
+      0.122
+     ]
+    },
+    "observed_mean": 487.7,
+    "null_mean_mean": 453.7
+   }
+  },
+  "departure": {
+   "mean": 152.6,
+   "raw_mean": 487.7
+  },
+  "interval_excludes_zero": {
+   "rate": 0.749,
+   "mc_se": 0.014,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.13,
+   "mc_se": 0.015,
+   "n": 500
+  },
+  "null_cells": {
+   "linear": "LIBERAL",
+   "count_strat": "LIBERAL"
+  }
+ },
+ "disjoint_null": {
+  "studies": 1000,
+  "median_count": [
+   60.0,
+   836.5
+  ],
+  "median_side_ratio": 1.0,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      1.0,
+      1.0
+     ]
+    },
+    "observed_mean": 1890.8,
+    "null_mean_mean": -0.1
+   },
+   "linear": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 928.3,
+    "null_mean_mean": 0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 0.332,
+     "mc_se": 0.015,
+     "n": 1000
+    },
+    "called": null,
+    "share_called": 0.0,
+    "free_share": 0.084,
+    "share_remaining": null,
+    "observed_mean": 1890.8,
+    "null_mean_mean": 1762.5
+   }
+  },
+  "departure": {
+   "mean": 928.3,
+   "raw_mean": 1890.8
+  },
+  "interval_excludes_zero": {
+   "rate": 1.0,
+   "mc_se": 0.0,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.272,
+   "mc_se": 0.02,
+   "n": 500
+  },
+  "null_cells": {
+   "linear": "LIBERAL",
+   "count_strat": "not called"
+  }
+ },
+ "shape_equal": {
+  "studies": 1000,
+  "median_count": [
+   132.0,
+   127.0
+  ],
+  "median_side_ratio": 1.0,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.002
+     ]
+    },
+    "observed_mean": 319.1,
+    "null_mean_mean": -0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 318.9,
+    "null_mean_mean": 0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 0.999,
+     "median": 1.003,
+     "q25_q75": [
+      0.995,
+      1.007
+     ]
+    },
+    "observed_mean": 319.1,
+    "null_mean_mean": 0.9
+   }
+  },
+  "departure": {
+   "mean": 318.9,
+   "raw_mean": 319.1
+  },
+  "interval_excludes_zero": {
+   "rate": 0.998,
+   "mc_se": 0.001,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.052,
+   "mc_se": 0.01,
+   "n": 500
+  },
+  "null_cells": {}
+ },
+ "area_overlap_null": {
+  "studies": 1000,
+  "median_count": [
+   1330.5,
+   1140.0
+  ],
+  "median_side_ratio": 1.203,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 477.0,
+    "null_mean_mean": -0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 476.9,
+    "null_mean_mean": 0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 0.999,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 477.0,
+    "null_mean_mean": 0.0
+   },
+   "area_strat": {
+    "all": {
+     "rate": 0.169,
+     "mc_se": 0.012,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.169,
+     "mc_se": 0.012,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 0.927,
+    "share_remaining": {
+     "mean": 0.069,
+     "median": 0.075,
+     "q25_q75": [
+      0.014,
+      0.134
+     ]
+    },
+    "observed_mean": 476.9,
+    "null_mean_mean": 441.4
+   },
+   "area_strat10": {
+    "all": {
+     "rate": 0.065,
+     "mc_se": 0.008,
+     "n": 1000
+    },
+    "called": {
+     "rate": 0.065,
+     "mc_se": 0.008,
+     "n": 999
+    },
+    "share_called": 0.999,
+    "free_share": 0.784,
+    "share_remaining": {
+     "mean": 0.016,
+     "median": 0.021,
+     "q25_q75": [
+      -0.041,
+      0.075
+     ]
+    },
+    "observed_mean": 476.9,
+    "null_mean_mean": 466.8
+   }
+  },
+  "departure": {
+   "mean": 476.9,
+   "raw_mean": 477.0
+  },
+  "interval_excludes_zero": {
+   "rate": 1.0,
+   "mc_se": 0.0,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.05,
+   "mc_se": 0.01,
+   "n": 500
+  },
+  "null_cells": {
+   "area_strat": "LIBERAL",
+   "area_strat10": "IN*"
+  }
+ },
+ "area_overlap_shape": {
+  "studies": 1000,
+  "median_count": [
+   1236.5,
+   1281.0
+  ],
+  "median_side_ratio": 1.201,
+  "variants": {
+   "none": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 1634.7,
+    "null_mean_mean": -0.0
+   },
+   "linear": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 1.0,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 1634.5,
+    "null_mean_mean": -0.0
+   },
+   "count_strat": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 0.999,
+    "share_remaining": {
+     "mean": 1.0,
+     "median": 1.0,
+     "q25_q75": [
+      0.999,
+      1.001
+     ]
+    },
+    "observed_mean": 1634.7,
+    "null_mean_mean": -0.0
+   },
+   "area_strat": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "share_called": 1.0,
+    "free_share": 0.929,
+    "share_remaining": {
+     "mean": 0.705,
+     "median": 0.71,
+     "q25_q75": [
+      0.651,
+      0.764
+     ]
+    },
+    "observed_mean": 1634.5,
+    "null_mean_mean": 488.7
+   },
+   "area_strat10": {
+    "all": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 1000
+    },
+    "called": {
+     "rate": 1.0,
+     "mc_se": 0.0,
+     "n": 999
+    },
+    "share_called": 0.999,
+    "free_share": 0.793,
+    "share_remaining": {
+     "mean": 0.667,
+     "median": 0.67,
+     "q25_q75": [
+      0.614,
+      0.729
+     ]
+    },
+    "observed_mean": 1634.5,
+    "null_mean_mean": 551.0
+   }
+  },
+  "departure": {
+   "mean": 1634.5,
+   "raw_mean": 1634.7
+  },
+  "interval_excludes_zero": {
+   "rate": 1.0,
+   "mc_se": 0.0,
+   "n": 1000
+  },
+  "gap_interval_excludes_zero": {
+   "rate": 0.048,
+   "mc_se": 0.01,
+   "n": 500
+  },
+  "null_cells": {}
+ }
+}

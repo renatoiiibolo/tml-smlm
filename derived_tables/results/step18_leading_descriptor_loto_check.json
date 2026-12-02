@@ -1,0 +1,232 @@
+{
+  "kuentzelmann/53BP1": {
+    "manuscript_winner": "noise_h1_betti_mean",
+    "full_data_snr": 2.5113,
+    "full_data_monotonicity": -0.8579,
+    "formula_cross_check_full_data_argmax": "noise_h1_betti_var",
+    "formula_agrees_with_manuscript_pick": false,
+    "n_timepoints": 6,
+    "n_loto_drops_with_same_winner": 1,
+    "selection_stable_under_every_drop": false,
+    "loto_detail": [
+      {
+        "dropped_timepoint_h": 0.08,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.2926,
+        "winner_feature_mono_after_drop": -0.7966
+      },
+      {
+        "dropped_timepoint_h": 0.5,
+        "winner_unchanged": false,
+        "loto_winner": "scaleC_h1_betti_mean",
+        "winner_feature_snr_after_drop": 2.4635,
+        "winner_feature_mono_after_drop": -0.8317
+      },
+      {
+        "dropped_timepoint_h": 1.0,
+        "winner_unchanged": false,
+        "loto_winner": "scaleC_h1_betti_mean",
+        "winner_feature_snr_after_drop": 2.3828,
+        "winner_feature_mono_after_drop": -0.8344
+      },
+      {
+        "dropped_timepoint_h": 4.0,
+        "winner_unchanged": true,
+        "loto_winner": "noise_h1_betti_mean",
+        "winner_feature_snr_after_drop": 2.8962,
+        "winner_feature_mono_after_drop": -0.8111
+      },
+      {
+        "dropped_timepoint_h": 8.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.2945,
+        "winner_feature_mono_after_drop": -0.8948
+      },
+      {
+        "dropped_timepoint_h": 24.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.7759,
+        "winner_feature_mono_after_drop": -0.9262
+      }
+    ]
+  },
+  "kuentzelmann/yH2AX": {
+    "manuscript_winner": "scaleC_h1_betti_var",
+    "full_data_snr": 2.707,
+    "full_data_monotonicity": -0.2293,
+    "formula_cross_check_full_data_argmax": "noise_h1_betti_var",
+    "formula_agrees_with_manuscript_pick": false,
+    "n_timepoints": 6,
+    "n_loto_drops_with_same_winner": 0,
+    "selection_stable_under_every_drop": false,
+    "loto_detail": [
+      {
+        "dropped_timepoint_h": 0.08,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.5563,
+        "winner_feature_mono_after_drop": -0.1605
+      },
+      {
+        "dropped_timepoint_h": 0.5,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.7972,
+        "winner_feature_mono_after_drop": -0.1437
+      },
+      {
+        "dropped_timepoint_h": 1.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.4986,
+        "winner_feature_mono_after_drop": -0.0922
+      },
+      {
+        "dropped_timepoint_h": 4.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 3.1212,
+        "winner_feature_mono_after_drop": -0.0999
+      },
+      {
+        "dropped_timepoint_h": 8.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.6137,
+        "winner_feature_mono_after_drop": -0.0516
+      },
+      {
+        "dropped_timepoint_h": 24.0,
+        "winner_unchanged": false,
+        "loto_winner": "noise_h1_betti_var",
+        "winner_feature_snr_after_drop": 2.7228,
+        "winner_feature_mono_after_drop": -0.7996
+      }
+    ]
+  },
+  "hahn/Mre11": {
+    "manuscript_winner": "scaleC_h1_landscape_peak_t",
+    "full_data_snr": 2.1233,
+    "full_data_monotonicity": 0.5801,
+    "formula_cross_check_full_data_argmax": "scaleC_h1_landscape_peak_t",
+    "formula_agrees_with_manuscript_pick": true,
+    "n_timepoints": 7,
+    "n_loto_drops_with_same_winner": 7,
+    "selection_stable_under_every_drop": true,
+    "loto_detail": [
+      {
+        "dropped_timepoint_h": 0.16,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 2.3909,
+        "winner_feature_mono_after_drop": 0.3061
+      },
+      {
+        "dropped_timepoint_h": 0.5,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 2.3404,
+        "winner_feature_mono_after_drop": 0.4221
+      },
+      {
+        "dropped_timepoint_h": 1.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 1.9371,
+        "winner_feature_mono_after_drop": 0.7119
+      },
+      {
+        "dropped_timepoint_h": 2.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 2.2367,
+        "winner_feature_mono_after_drop": 0.5932
+      },
+      {
+        "dropped_timepoint_h": 3.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 1.8114,
+        "winner_feature_mono_after_drop": 0.5598
+      },
+      {
+        "dropped_timepoint_h": 24.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 1.9109,
+        "winner_feature_mono_after_drop": 0.5497
+      },
+      {
+        "dropped_timepoint_h": 48.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h1_landscape_peak_t",
+        "winner_feature_snr_after_drop": 2.2367,
+        "winner_feature_mono_after_drop": 0.8245
+      }
+    ]
+  },
+  "hahn/yH2AX": {
+    "manuscript_winner": "scaleC_h0_betti_var",
+    "full_data_snr": 11.0869,
+    "full_data_monotonicity": 0.7552,
+    "formula_cross_check_full_data_argmax": "scaleC_h0_betti_var",
+    "formula_agrees_with_manuscript_pick": true,
+    "n_timepoints": 7,
+    "n_loto_drops_with_same_winner": 7,
+    "selection_stable_under_every_drop": true,
+    "loto_detail": [
+      {
+        "dropped_timepoint_h": 0.16,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 3.8215,
+        "winner_feature_mono_after_drop": 0.9314
+      },
+      {
+        "dropped_timepoint_h": 0.5,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 11.6159,
+        "winner_feature_mono_after_drop": 0.7686
+      },
+      {
+        "dropped_timepoint_h": 1.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 12.0541,
+        "winner_feature_mono_after_drop": 0.7807
+      },
+      {
+        "dropped_timepoint_h": 2.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 12.3414,
+        "winner_feature_mono_after_drop": 0.7871
+      },
+      {
+        "dropped_timepoint_h": 3.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 12.0659,
+        "winner_feature_mono_after_drop": 0.7869
+      },
+      {
+        "dropped_timepoint_h": 24.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 13.3082,
+        "winner_feature_mono_after_drop": 0.7629
+      },
+      {
+        "dropped_timepoint_h": 48.0,
+        "winner_unchanged": true,
+        "loto_winner": "scaleC_h0_betti_var",
+        "winner_feature_snr_after_drop": 12.7457,
+        "winner_feature_mono_after_drop": 0.775
+      }
+    ]
+  }
+}

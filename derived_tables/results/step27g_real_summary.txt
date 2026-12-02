@@ -1,0 +1,105 @@
+step27g_count_stratified_energy (real tests): the departure among nuclei of equal count
+====================================================================================================
+
+Raw matrix; labels permuted within quantile bins of m = min(n_localisations, 2000); 999 permutations; energy statistic in W2 units.
+observed = departure; null mean = what the composition of the counts alone gives; excess = observed - null mean; share = excess / observed;
+free = share of the nuclei in a bin that holds both groups (identified from 0.5); regime: AT-CAP = both medians at the cap, MATCHED = at the cap or the ratio of the medians of m within (0.8, 1.25), ELSE = other.
+State of the ten-bin test at a count ratio of two in the validation: IN*.
+
+Section B (timepoints against the unirradiated nuclei)
+  kuentzelmann/NHDF/53BP1: beyond count at ten bins ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; at five bins ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; holds at both ['0.08h', '0.5h', '1h', '24h', '4h', '8h']; Holm survivors ten bins ['0.08h', '0.5h', '1h', '24h', '4h', '8h'], five bins ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      0.08h median m   2000 vs   2000 AT-CAP   observed     90.0  null mean     2.1  excess     87.9 (share 0.976)  p 0.0060  free 0.90 ID  bins 2   | 5 bins: excess     87.9 p 0.0100 free 0.90 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed    281.0  null mean     1.5  excess    279.6 (share 0.995)  p 0.0010  free 0.95 ID  bins 2   | 5 bins: excess    282.2 p 0.0010 free 0.95 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    388.8  null mean    -0.3  excess    389.1 (share 1.001)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    390.0 p 0.0010 free 1.00 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed    122.7  null mean    10.7  excess    112.0 (share 0.913)  p 0.0150  free 0.93 ID  bins 2   | 5 bins: excess    110.3 p 0.0150 free 0.93 ID 
+         4h median m   2000 vs   2000 AT-CAP   observed    311.5  null mean     4.7  excess    306.8 (share 0.985)  p 0.0010  free 0.93 ID  bins 2   | 5 bins: excess    308.7 p 0.0010 free 0.93 ID 
+         8h median m   2000 vs   2000 AT-CAP   observed    433.6  null mean     2.7  excess    430.9 (share 0.994)  p 0.0010  free 0.93 ID  bins 2   | 5 bins: excess    429.9 p 0.0010 free 0.93 ID 
+  kuentzelmann/NHDF/yH2AX: beyond count at ten bins ['4h', '8h']; at five bins ['4h']; holds at both ['4h']; Holm survivors ten bins ['4h', '8h'], five bins ['4h']
+      0.08h median m   2000 vs   2000 AT-CAP   observed     52.8  null mean    24.2  excess     28.5 (share 0.541)  p 0.1320  free 0.90 ID  bins 4   | 5 bins: excess     34.0 p 0.1030 free 1.00 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed     51.1  null mean    40.1  excess     11.0 (share 0.215)  p 0.3080  free 0.93 ID  bins 4   | 5 bins: excess     14.5 p 0.2760 free 0.93 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    126.3  null mean    90.5  excess     35.8 (share 0.284)  p 0.1960  free 0.80 ID  bins 3   | 5 bins: excess     37.0 p 0.1680 free 0.80 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed     -6.8  null mean    -9.3  excess      2.5 (share None)  p 0.3760  free 1.00 ID  bins 5   | 5 bins: excess      1.5 p 0.3730 free 1.00 ID 
+         4h median m   2000 vs   2000 AT-CAP   observed    263.1  null mean    78.2  excess    184.9 (share 0.703)  p 0.0050  free 0.85 ID  bins 4   | 5 bins: excess    183.9 p 0.0080 free 0.95 ID 
+         8h median m   1947 vs   2000 MATCHED  observed     60.0  null mean    -7.3  excess     67.3 (share 1.121)  p 0.0090  free 1.00 ID  bins 6   | 5 bins: excess     69.2 p 0.0100 free 1.00 ID 
+  kuentzelmann/U87/53BP1: beyond count at ten bins []; at five bins []; holds at both []; Holm survivors ten bins [], five bins []
+      0.08h median m   2000 vs    244 ELSE     observed    417.3  null mean   430.2  excess    -12.9 (share -0.031)  p 0.6640  free 0.18 NOT bins 8   | 5 bins: excess    -13.9 p 0.5920 free 0.39 NOT
+       0.5h median m   2000 vs    244 ELSE     observed    948.1  null mean   948.1  excess     -0.0 (share -0.0)  p 1.0000  free 0.00 NOT bins 7   | 5 bins: excess    110.7 p 0.0940 free 0.16 NOT
+         1h median m   2000 vs    244 ELSE     observed    901.3  null mean   903.1  excess     -1.8 (share -0.002)  p 0.5300  free 0.10 NOT bins 7   | 5 bins: excess     54.6 p 0.1370 free 0.19 NOT
+        24h median m   2000 vs    244 ELSE     observed    969.6  null mean   969.6  excess      0.0 (share 0.0)  p 1.0000  free 0.00 NOT bins 6   | 5 bins: excess      0.0 p 1.0000 free 0.00 NOT
+         4h median m   2000 vs    244 ELSE     observed    911.9  null mean   904.4  excess      7.5 (share 0.008)  p 0.4780  free 0.10 NOT bins 9   | 5 bins: excess      1.9 p 0.4270 free 0.19 NOT
+         8h median m   2000 vs    244 ELSE     observed   1140.7  null mean  1140.7  excess     -0.0 (share -0.0)  p 1.0000  free 0.00 NOT bins 6   | 5 bins: excess     -0.0 p 1.0000 free 0.00 NOT
+  kuentzelmann/U87/yH2AX: beyond count at ten bins []; at five bins []; holds at both []; Holm survivors ten bins [], five bins []
+      0.08h median m   1526 vs    354 ELSE     observed    269.8  null mean   218.7  excess     51.1 (share 0.189)  p 0.0340  free 0.48 NOT bins 10   | 5 bins: excess     59.5 p 0.0150 free 0.59 ID 
+       0.5h median m   1942 vs    354 ELSE     observed    449.0  null mean   397.0  excess     52.0 (share 0.116)  p 0.0750  free 0.40 NOT bins 9   | 5 bins: excess     77.4 p 0.0410 free 0.56 ID 
+         1h median m   2000 vs    354 ELSE     observed    512.4  null mean   486.8  excess     25.6 (share 0.05)  p 0.2160  free 0.31 NOT bins 8   | 5 bins: excess     -4.4 p 0.5190 free 0.40 NOT
+        24h median m   1412 vs    354 ELSE     observed    345.6  null mean   301.7  excess     43.9 (share 0.127)  p 0.1530  free 0.41 NOT bins 10   | 5 bins: excess     50.2 p 0.1060 free 0.59 ID 
+         4h median m   2000 vs    354 ELSE     observed    598.1  null mean   487.6  excess    110.5 (share 0.185)  p 0.0150  free 0.29 NOT bins 9   | 5 bins: excess    104.8 p 0.0380 free 0.31 NOT
+         8h median m   2000 vs    354 ELSE     observed    715.6  null mean   731.3  excess    -15.8 (share -0.022)  p 0.7110  free 0.19 NOT bins 6   | 5 bins: excess     -3.2 p 0.4810 free 0.29 NOT
+  hahn/HGF/Mre11: beyond count at ten bins []; at five bins []; holds at both []; Holm survivors ten bins [], five bins []
+      0.16h median m   2000 vs   2000 AT-CAP   observed     13.6  null mean     1.0  excess     12.5 (share 0.924)  p 0.1960  free 1.00 ID  bins 3   | 5 bins: excess     14.1 p 0.1800 free 1.00 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed     34.1  null mean    11.5  excess     22.6 (share 0.663)  p 0.1060  free 0.90 ID  bins 3   | 5 bins: excess     29.8 p 0.0680 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed     -0.2  null mean     2.5  excess     -2.7 (share None)  p 0.4730  free 0.97 ID  bins 3   | 5 bins: excess     -5.0 p 0.5500 free 1.00 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed     26.2  null mean     1.9  excess     24.3 (share 0.928)  p 0.0830  free 0.97 ID  bins 3   | 5 bins: excess     22.2 p 0.1070 free 1.00 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed     10.6  null mean    -1.4  excess     12.0 (share 1.13)  p 0.1850  free 1.00 ID  bins 3   | 5 bins: excess     13.8 p 0.1610 free 1.00 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed      0.9  null mean    -2.6  excess      3.5 (share 3.892)  p 0.3260  free 1.00 ID  bins 3   | 5 bins: excess      5.4 p 0.2870 free 1.00 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed     26.5  null mean    -2.0  excess     28.5 (share 1.076)  p 0.0630  free 1.00 ID  bins 3   | 5 bins: excess     31.8 p 0.0400 free 1.00 ID 
+  hahn/HGF/yH2AX: beyond count at ten bins ['0.5h', '1h', '2h', '3h', '48h']; at five bins ['0.5h', '1h', '2h', '3h', '48h']; holds at both ['0.5h', '1h', '2h', '3h', '48h']; Holm survivors ten bins ['0.5h', '1h', '2h', '3h', '48h'], five bins ['0.5h', '1h', '2h', '3h', '48h']
+      0.16h median m    410 vs   2000 ELSE     observed   2198.1  null mean  2198.1  excess      0.0 (share 0.0)  p 1.0000  free 0.00 NOT bins 3   | 5 bins: excess      0.0 p 1.0000 free 0.00 NOT
+       0.5h median m   2000 vs   2000 AT-CAP   observed    570.8  null mean    -1.4  excess    572.2 (share 1.002)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    571.2 p 0.0010 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    863.8  null mean    -1.0  excess    864.7 (share 1.001)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    864.0 p 0.0010 free 1.00 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed     10.8  null mean    -0.0  excess     10.8 (share 1.002)  p 0.2290  free 1.00 ID  bins 1   | 5 bins: excess     10.4 p 0.2150 free 1.00 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed    556.7  null mean    -0.7  excess    557.4 (share 1.001)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    557.5 p 0.0010 free 1.00 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed    218.1  null mean     0.4  excess    217.8 (share 0.998)  p 0.0020  free 1.00 ID  bins 1   | 5 bins: excess    218.5 p 0.0010 free 1.00 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed    317.4  null mean     0.2  excess    317.2 (share 0.999)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    317.3 p 0.0010 free 1.00 ID 
+  hahn/MCF7/Mre11: beyond count at ten bins ['0.16h', '1h', '24h', '2h', '3h', '48h']; at five bins ['0.16h', '1h', '24h', '2h', '3h']; holds at both ['0.16h', '1h', '24h', '2h', '3h']; Holm survivors ten bins ['0.16h', '1h', '24h', '2h', '3h', '48h'], five bins ['0.16h', '1h', '24h', '2h', '3h']
+      0.16h median m   2000 vs   2000 AT-CAP   observed    123.5  null mean     0.5  excess    123.1 (share 0.996)  p 0.0010  free 1.00 ID  bins 3   | 5 bins: excess    121.6 p 0.0020 free 1.00 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed     21.1  null mean     1.8  excess     19.3 (share 0.914)  p 0.0810  free 0.98 ID  bins 3   | 5 bins: excess     18.4 p 0.0830 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    164.3  null mean     9.3  excess    155.1 (share 0.944)  p 0.0010  free 0.88 ID  bins 3   | 5 bins: excess    155.4 p 0.0010 free 0.88 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed     49.8  null mean    -0.5  excess     50.2 (share 1.009)  p 0.0090  free 1.00 ID  bins 3   | 5 bins: excess     51.2 p 0.0080 free 1.00 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed     60.0  null mean     8.9  excess     51.1 (share 0.851)  p 0.0100  free 0.88 ID  bins 3   | 5 bins: excess     50.9 p 0.0110 free 0.88 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed    194.9  null mean    10.3  excess    184.6 (share 0.947)  p 0.0010  free 0.88 ID  bins 3   | 5 bins: excess    185.4 p 0.0010 free 0.88 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed     34.6  null mean    -0.9  excess     35.5 (share 1.025)  p 0.0180  free 1.00 ID  bins 3   | 5 bins: excess     34.4 p 0.0280 free 1.00 ID 
+  hahn/MCF7/yH2AX: beyond count at ten bins ['0.16h', '1h', '24h', '2h', '3h', '48h']; at five bins ['0.16h', '1h', '24h', '2h', '3h', '48h']; holds at both ['0.16h', '1h', '24h', '2h', '3h', '48h']; Holm survivors ten bins ['0.16h', '1h', '24h', '2h', '3h', '48h'], five bins ['0.16h', '1h', '24h', '2h', '3h', '48h']
+      0.16h median m   2000 vs   2000 AT-CAP   observed     77.5  null mean     0.7  excess     76.8 (share 0.991)  p 0.0220  free 0.94 ID  bins 2   | 5 bins: excess     76.5 p 0.0160 free 0.94 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed     30.2  null mean     0.7  excess     29.5 (share 0.977)  p 0.0850  free 0.95 ID  bins 2   | 5 bins: excess     29.1 p 0.0900 free 0.95 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed     94.0  null mean    -0.9  excess     94.9 (share 1.01)  p 0.0040  free 0.94 ID  bins 2   | 5 bins: excess     94.2 p 0.0090 free 0.94 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed    256.6  null mean     0.6  excess    255.9 (share 0.998)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    258.3 p 0.0010 free 1.00 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed    352.8  null mean     0.8  excess    352.0 (share 0.998)  p 0.0010  free 0.94 ID  bins 2   | 5 bins: excess    352.7 p 0.0010 free 0.94 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed    136.1  null mean     0.3  excess    135.8 (share 0.998)  p 0.0010  free 0.95 ID  bins 2   | 5 bins: excess    136.3 p 0.0010 free 0.95 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed    369.6  null mean    -1.4  excess    371.0 (share 1.004)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    369.8 p 0.0010 free 1.00 ID 
+
+Section A (two cell lines; p < 0.05 as in Table I, Holm over the timepoints beside it)
+  hahn/Mre11 (HGF against MCF7): p < 0.05, identified, ten bins ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']; five bins ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']; holds at both ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']; Holm survivors (ten bins) ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']
+     pooled median m   2000 vs   2000 AT-CAP   observed    204.1  null mean    -0.5  excess    204.7 (share 1.003)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    204.7 p 0.0010 free 1.00 ID 
+      0.16h median m   2000 vs   2000 AT-CAP   observed    323.7  null mean   -11.4  excess    335.1 (share 1.035)  p 0.0010  free 0.95 ID  bins 4   | 5 bins: excess    334.0 p 0.0010 free 0.95 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed    177.5  null mean    -2.5  excess    180.0 (share 1.014)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    178.2 p 0.0010 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    635.2  null mean     0.3  excess    634.9 (share 1.0)  p 0.0010  free 0.97 ID  bins 2   | 5 bins: excess    634.3 p 0.0010 free 0.97 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed    333.5  null mean    -2.4  excess    335.9 (share 1.007)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    337.2 p 0.0010 free 1.00 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed     96.9  null mean     6.1  excess     90.7 (share 0.937)  p 0.0230  free 0.95 ID  bins 2   | 5 bins: excess     91.7 p 0.0160 free 0.95 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed    572.9  null mean     4.0  excess    568.9 (share 0.993)  p 0.0010  free 0.95 ID  bins 2   | 5 bins: excess    571.1 p 0.0010 free 0.95 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed    302.3  null mean     4.1  excess    298.2 (share 0.986)  p 0.0010  free 1.00 ID  bins 3   | 5 bins: excess    297.1 p 0.0010 free 1.00 ID 
+  hahn/yH2AX (HGF against MCF7): p < 0.05, identified, ten bins ['0.5h', '1h', '24h', '3h', '48h']; five bins ['0.5h', '1h', '24h', '3h', '48h']; holds at both ['0.5h', '1h', '24h', '3h', '48h']; Holm survivors (ten bins) ['0.5h', '1h', '24h', '3h', '48h']
+     pooled median m   2000 vs   2000 AT-CAP   observed    256.0  null mean    16.2  excess    239.8 (share 0.937)  p 0.0010  free 1.00 ID  bins 2   | 5 bins: excess    239.9 p 0.0010 free 1.00 ID 
+      0.16h median m    410 vs   2000 ELSE     observed   1817.5  null mean  1817.5  excess      0.0 (share 0.0)  p 1.0000  free 0.00 NOT bins 7   | 5 bins: excess      0.0 p 1.0000 free 0.00 NOT
+       0.5h median m   2000 vs   2000 AT-CAP   observed    476.3  null mean     1.1  excess    475.3 (share 0.998)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    474.7 p 0.0010 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed    972.2  null mean     0.8  excess    971.4 (share 0.999)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    972.3 p 0.0010 free 1.00 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed    475.5  null mean     3.4  excess    472.1 (share 0.993)  p 0.0010  free 0.95 ID  bins 2   | 5 bins: excess    471.8 p 0.0010 free 0.95 ID 
+         2h median m   2000 vs   2000 AT-CAP   observed     53.2  null mean     0.2  excess     53.0 (share 0.996)  p 0.0680  free 1.00 ID  bins 1   | 5 bins: excess     54.1 p 0.0580 free 1.00 ID 
+         3h median m   2000 vs   2000 AT-CAP   observed    579.6  null mean    -0.0  excess    579.6 (share 1.0)  p 0.0010  free 1.00 ID  bins 1   | 5 bins: excess    579.4 p 0.0010 free 1.00 ID 
+        48h median m   2000 vs   2000 AT-CAP   observed    457.6  null mean     1.0  excess    456.6 (share 0.998)  p 0.0010  free 0.95 ID  bins 2   | 5 bins: excess    455.9 p 0.0010 free 0.95 ID 
+  kuentzelmann/53BP1 (NHDF against U87): p < 0.05, identified, ten bins ['0.08h', '1h', '8h']; five bins ['0.08h', '1h', '8h']; holds at both ['0.08h', '1h', '8h']; Holm survivors (ten bins) ['0.08h', '8h']
+     pooled median m   2000 vs   2000 AT-CAP   observed      8.6  null mean     1.4  excess      7.2 (share 0.843)  p 0.0800  free 1.00 ID  bins 3   | 5 bins: excess      7.8 p 0.0770 free 1.00 ID 
+      0.08h median m   2000 vs   2000 AT-CAP   observed    230.3  null mean    11.1  excess    219.2 (share 0.952)  p 0.0010  free 1.00 ID  bins 4   | 5 bins: excess    223.6 p 0.0010 free 1.00 ID 
+       0.5h median m   2000 vs   2000 AT-CAP   observed      8.8  null mean    -0.6  excess      9.3 (share 1.063)  p 0.2450  free 1.00 ID  bins 2   | 5 bins: excess      9.8 p 0.2480 free 1.00 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed     58.0  null mean     5.2  excess     52.9 (share 0.911)  p 0.0340  free 0.88 ID  bins 3   | 5 bins: excess     53.6 p 0.0340 free 0.88 ID 
+        24h median m   2000 vs   2000 AT-CAP   observed     22.9  null mean    10.6  excess     12.4 (share 0.539)  p 0.2810  free 0.93 ID  bins 2   | 5 bins: excess     13.5 p 0.2490 free 0.93 ID 
+         4h median m   2000 vs   2000 AT-CAP   observed    105.3  null mean    44.6  excess     60.7 (share 0.576)  p 0.1350  free 0.90 ID  bins 4   | 5 bins: excess     68.3 p 0.1340 free 1.00 ID 
+         8h median m   2000 vs   2000 AT-CAP   observed    258.3  null mean     1.6  excess    256.6 (share 0.994)  p 0.0010  free 0.94 ID  bins 2   | 5 bins: excess    257.0 p 0.0010 free 0.94 ID 
+  kuentzelmann/yH2AX (NHDF against U87): p < 0.05, identified, ten bins ['0.08h', '0.5h', '1h', '8h']; five bins ['0.08h', '0.5h', '1h', '8h']; holds at both ['0.08h', '0.5h', '1h', '8h']; Holm survivors (ten bins) ['0.08h', '8h']
+     pooled median m   2000 vs   2000 AT-CAP   observed     19.1  null mean    15.1  excess      4.0 (share 0.21)  p 0.2710  free 1.00 ID  bins 5   | 5 bins: excess      3.8 p 0.2820 free 1.00 ID 
+      0.08h median m   2000 vs   1526 ELSE     observed    282.9  null mean    48.8  excess    234.1 (share 0.827)  p 0.0010  free 0.78 ID  bins 6   | 5 bins: excess    259.8 p 0.0010 free 0.98 ID 
+       0.5h median m   2000 vs   1942 MATCHED  observed     66.4  null mean    17.6  excess     48.9 (share 0.736)  p 0.0220  free 0.89 ID  bins 5   | 5 bins: excess     52.3 p 0.0230 free 0.89 ID 
+         1h median m   2000 vs   2000 AT-CAP   observed     75.9  null mean    24.1  excess     51.8 (share 0.682)  p 0.0470  free 0.82 ID  bins 3   | 5 bins: excess     51.8 p 0.0390 free 0.82 ID 
+        24h median m   2000 vs   1412 ELSE     observed     47.6  null mean     5.4  excess     42.1 (share 0.886)  p 0.1100  free 0.78 ID  bins 7   | 5 bins: excess     41.2 p 0.1070 free 0.80 ID 
+         4h median m   2000 vs   2000 AT-CAP   observed    -24.4  null mean    38.2  excess    -62.5 (share None)  p 0.9610  free 0.88 ID  bins 4   | 5 bins: excess    -52.7 p 0.9520 free 0.98 ID 
+         8h median m   1947 vs   2000 MATCHED  observed    199.8  null mean    46.0  excess    153.8 (share 0.77)  p 0.0060  free 0.92 ID  bins 4   | 5 bins: excess    151.6 p 0.0090 free 0.92 ID 

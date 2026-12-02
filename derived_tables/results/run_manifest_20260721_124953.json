@@ -1,0 +1,16 @@
+{
+  "run_id": "20260721_124953",
+  "started_at": "20260721_124953",
+  "args": {
+    "root": "../data",
+    "out_dir": "data",
+    "results_dir": "results",
+    "limit": "None",
+    "smoke_test": "False"
+  },
+  "per_source_nucleus_counts": {
+    "kuentzelmann": 652,
+    "hahn": 1100
+  },
+  "note": "log file path is caller-controlled via the run command's tee redirect, not tracked internally"
+}

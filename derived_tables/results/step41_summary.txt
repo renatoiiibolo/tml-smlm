@@ -1,0 +1,46 @@
+step41_matched_sham: photon departures from the control with the sham of the same timepoint instead of the pooled sham
+====================================================================================================
+999 permutations; ten-bin energy test on the raw matrix; Holm over the timepoints of a stratum; state of the count null: IN*.
+
+Departures compared: 28; same call under the two control structures: 22.
+
+hahn/HGF/Mre11: matched sham ['0.16h'] | pooled sham [] | sham nuclei per timepoint {'0.16h': 18, '0.5h': 19, '1h': 17, '24h': 20, '2h': 14, '3h': 13, '48h': 20}
+     0.16h matched: p 0.001 free 0.97 ID | pooled: p 0.196 free 1.00 ID
+      0.5h matched: p 0.362 free 1.00 ID | pooled: p 0.106 free 0.90 ID
+        1h matched: p 0.918 free 1.00 ID | pooled: p 0.473 free 0.97 ID
+       24h matched: p 0.303 free 1.00 ID | pooled: p 0.083 free 0.97 ID
+        2h matched: p 0.382 free 0.97 ID | pooled: p 0.185 free 1.00 ID
+        3h matched: p 0.295 free 0.97 ID | pooled: p 0.326 free 1.00 ID
+       48h matched: p 0.059 free 0.95 ID | pooled: p 0.063 free 1.00 ID
+hahn/HGF/yH2AX: matched sham ['0.5h', '1h', '2h', '3h', '48h'] | pooled sham ['0.5h', '1h', '2h', '3h', '48h'] | sham nuclei per timepoint {'0.16h': 18, '0.5h': 19, '1h': 17, '24h': 20, '2h': 14, '3h': 13, '48h': 20}
+     0.16h matched: p 1.000 free 0.00 NOT | pooled: p 1.000 free 0.00 NOT
+      0.5h matched: p 0.001 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+        1h matched: p 0.001 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+       24h matched: p 0.138 free 1.00 ID | pooled: p 0.229 free 1.00 ID
+        2h matched: p 0.001 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+        3h matched: p 0.001 free 1.00 ID | pooled: p 0.002 free 1.00 ID
+       48h matched: p 0.011 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+hahn/MCF7/Mre11: matched sham ['0.16h', '1h', '24h', '2h', '3h'] | pooled sham ['0.16h', '1h', '24h', '2h', '3h', '48h'] | sham nuclei per timepoint {'0.16h': 21, '0.5h': 21, '1h': 21, '24h': 20, '2h': 21, '3h': 21, '48h': 20}
+     0.16h matched: p 0.009 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+      0.5h matched: p 0.056 free 1.00 ID | pooled: p 0.081 free 0.98 ID
+        1h matched: p 0.001 free 1.00 ID | pooled: p 0.001 free 0.88 ID
+       24h matched: p 0.013 free 0.95 ID | pooled: p 0.009 free 1.00 ID
+        2h matched: p 0.002 free 0.70 ID | pooled: p 0.010 free 0.88 ID
+        3h matched: p 0.004 free 0.95 ID | pooled: p 0.001 free 0.88 ID
+       48h matched: p 0.232 free 0.90 ID | pooled: p 0.018 free 1.00 ID
+hahn/MCF7/yH2AX: matched sham ['0.16h', '0.5h', '1h', '2h'] | pooled sham ['0.16h', '1h', '24h', '2h', '3h', '48h'] | sham nuclei per timepoint {'0.16h': 21, '0.5h': 21, '1h': 21, '24h': 20, '2h': 21, '3h': 21, '48h': 20}
+     0.16h matched: p 0.004 free 0.97 ID | pooled: p 0.022 free 0.94 ID
+      0.5h matched: p 0.001 free 1.00 ID | pooled: p 0.085 free 0.95 ID
+        1h matched: p 0.001 free 1.00 ID | pooled: p 0.004 free 0.94 ID
+       24h matched: p 0.024 free 0.95 ID | pooled: p 0.001 free 1.00 ID
+        2h matched: p 0.011 free 0.97 ID | pooled: p 0.001 free 0.94 ID
+        3h matched: p 0.037 free 0.88 ID | pooled: p 0.001 free 0.95 ID
+       48h matched: p 0.193 free 1.00 ID | pooled: p 0.001 free 1.00 ID
+
+Called under one control structure and not the other:
+  hahn/HGF/Mre11/0.16h: matched only (p matched 0.001, pooled 0.196)
+  hahn/MCF7/Mre11/48h: pooled only (p matched 0.232, pooled 0.018)
+  hahn/MCF7/yH2AX/0.5h: matched only (p matched 0.001, pooled 0.085)
+  hahn/MCF7/yH2AX/24h: pooled only (p matched 0.024, pooled 0.001)
+  hahn/MCF7/yH2AX/3h: pooled only (p matched 0.037, pooled 0.001)
+  hahn/MCF7/yH2AX/48h: pooled only (p matched 0.193, pooled 0.001)

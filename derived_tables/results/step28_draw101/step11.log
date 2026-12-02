@@ -1,0 +1,169 @@
+18:02:13 [INFO] ======================================================================
+18:02:13 [INFO] step11_sparse_localization_temporal — View 2, T3
+18:02:13 [INFO] ======================================================================
+18:02:13 [INFO] Panels: ['scaleC_h0/hahn/Mre11', 'scaleC_h1/kuentzelmann/yH2AX', 'noise_h1/hahn/yH2AX']
+18:02:13 [INFO] 
+============================================================
+hahn/Mre11/scaleC_h0/lambda1
+============================================================
+18:02:15 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6696 n_nz=4 indices=[207, 209, 230, 299]
+18:02:16 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6964 n_nz=3 indices=[210, 230, 299]
+18:02:17 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.7071 n_nz=3 indices=[209, 230, 299]
+18:02:18 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.7500 n_nz=3 indices=[207, 232, 299]
+18:02:19 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6839 n_nz=3 indices=[207, 232, 299]
+18:02:20 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.6821 n_nz=3 indices=[209, 230, 299]
+18:02:20 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 0.16h: n=79 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6982 (jaccard=0.46)
+18:02:23 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6248 n_nz=1 indices=[292]
+18:02:26 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6002 n_nz=1 indices=[292]
+18:02:30 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.5784 n_nz=1 indices=[292]
+18:02:35 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.6048 n_nz=1 indices=[291]
+18:02:37 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6413 n_nz=1 indices=[292]
+18:02:41 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.6377 n_nz=1 indices=[295]
+18:02:41 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 0.5h: n=83 core=[] [contested, 6/6 informative] resid_ba_mean=0.6145 (jaccard=0.4)
+18:02:42 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6409 n_nz=1 indices=[299]
+18:02:42 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6563 n_nz=1 indices=[299]
+18:02:42 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.6181 n_nz=1 indices=[299]
+18:02:42 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.6510 n_nz=1 indices=[299]
+18:02:42 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6524 n_nz=1 indices=[299]
+18:02:43 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.6260 n_nz=1 indices=[299]
+18:02:43 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 1h: n=78 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6408 (jaccard=1.0)
+18:02:43 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.8000 n_nz=1 indices=[299]
+18:02:43 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.7875 n_nz=1 indices=[299]
+18:02:43 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.8000 n_nz=1 indices=[299]
+18:02:43 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.8000 n_nz=1 indices=[299]
+18:02:44 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.7875 n_nz=1 indices=[299]
+18:02:44 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.8125 n_nz=1 indices=[299]
+18:02:44 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 24h: n=80 core=[299] [stable, 6/6 informative] resid_ba_mean=0.7979 (jaccard=1.0)
+18:02:45 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.5357 n_nz=1 indices=[299]
+18:02:45 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.5482 n_nz=1 indices=[299]
+18:02:45 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.5179 n_nz=1 indices=[299]
+18:02:45 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.5196 n_nz=1 indices=[299]
+18:02:46 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.5196 n_nz=1 indices=[299]
+18:02:46 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.5464 n_nz=1 indices=[299]
+18:02:46 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 2h: n=75 core=[299] [stable, 6/6 informative] resid_ba_mean=0.5313 (jaccard=1.0)
+18:02:47 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6625 n_nz=1 indices=[299]
+18:02:48 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6911 n_nz=1 indices=[299]
+18:02:48 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.6952 n_nz=1 indices=[299]
+18:02:49 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.7063 n_nz=1 indices=[299]
+18:02:50 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6976 n_nz=1 indices=[299]
+18:02:51 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.7038 n_nz=1 indices=[299]
+18:02:51 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 3h: n=75 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6928 (jaccard=1.0)
+18:02:52 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6375 n_nz=1 indices=[299]
+18:02:52 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6250 n_nz=1 indices=[299]
+18:02:53 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.6375 n_nz=1 indices=[299]
+18:02:53 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.6125 n_nz=1 indices=[299]
+18:02:53 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6500 n_nz=1 indices=[299]
+18:02:53 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.6375 n_nz=1 indices=[299]
+18:02:53 [INFO]   hahn/Mre11/scaleC_h0/lambda1 @ 48h: n=80 core=[299] [stable, 6/6 informative] resid_ba_mean=0.6333 (jaccard=1.0)
+18:02:53 [INFO] 
+============================================================
+kuentzelmann/yH2AX/scaleC_h1/lambda1
+============================================================
+18:02:54 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.5933 n_nz=2 indices=[250, 294]
+18:02:54 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.6000 n_nz=2 indices=[250, 294]
+18:02:54 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.6117 n_nz=3 indices=[250, 251, 294]
+18:02:55 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.6100 n_nz=2 indices=[250, 294]
+18:02:55 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.6233 n_nz=2 indices=[250, 294]
+18:02:55 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.6650 n_nz=2 indices=[250, 294]
+18:02:55 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 0.08h: n=50 core=[250, 294] [stable, 6/6 informative] resid_ba_mean=0.6172 (jaccard=0.8889)
+18:02:56 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.5250 n_nz=1 indices=[280]
+18:02:56 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5000 n_nz=0 indices=[]
+18:02:56 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5900 n_nz=2 indices=[160, 281]
+18:02:56 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.5100 n_nz=1 indices=[280]
+18:02:57 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.5100 n_nz=1 indices=[280]
+18:02:57 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.6100 n_nz=1 indices=[280]
+18:02:57 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 0.5h: n=47 core=[] [contested, 5/6 informative] resid_ba_mean=0.5408 (jaccard=0.4)
+18:02:57 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.5933 n_nz=4 indices=[155, 164, 212, 255]
+18:02:58 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5000 n_nz=0 indices=[]
+18:02:58 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5733 n_nz=2 indices=[155, 164]
+18:02:58 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.5367 n_nz=3 indices=[155, 156, 164]
+18:02:58 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.5533 n_nz=3 indices=[155, 156, 164]
+18:02:59 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.5700 n_nz=2 indices=[155, 164]
+18:02:59 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 1h: n=51 core=[155, 164] [stable, 5/6 informative] resid_ba_mean=0.5544 (jaccard=0.4311)
+18:02:59 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.5050 n_nz=1 indices=[266]
+18:02:59 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5050 n_nz=1 indices=[266]
+18:02:59 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5050 n_nz=0 indices=[]
+18:03:00 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:00 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.5050 n_nz=1 indices=[266]
+18:03:00 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.5350 n_nz=1 indices=[266]
+18:03:00 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 24h: n=45 core=[266] [stable, 4/6 informative] resid_ba_mean=0.5092 (jaccard=0.4667)
+18:03:00 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:00 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:01 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:01 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:01 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:01 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.5000 n_nz=0 indices=[]
+18:03:01 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 4h: n=41 core=[] [NO SIGNAL, 0/6 informative] resid_ba_mean=0.5000 (jaccard=1.0)
+18:03:01 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.6183 n_nz=2 indices=[162, 276]
+18:03:02 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5400 n_nz=1 indices=[276]
+18:03:02 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5400 n_nz=1 indices=[276]
+18:03:02 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.6433 n_nz=2 indices=[162, 276]
+18:03:02 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.6783 n_nz=2 indices=[162, 276]
+18:03:03 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.6350 n_nz=2 indices=[162, 276]
+18:03:03 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ 8h: n=50 core=[276] [stable, 6/6 informative] resid_ba_mean=0.6092 (jaccard=0.7333)
+18:03:03 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.6550 n_nz=1 indices=[172]
+18:03:03 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.7000 n_nz=1 indices=[172]
+18:03:03 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.7350 n_nz=1 indices=[172]
+18:03:03 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.6400 n_nz=1 indices=[172]
+18:03:04 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.6500 n_nz=1 indices=[172]
+18:03:04 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.7000 n_nz=1 indices=[172]
+18:03:04 [INFO]   kuentzelmann/yH2AX/scaleC_h1/lambda1 @ control: n=42 core=[172] [stable, 6/6 informative] resid_ba_mean=0.6800 (jaccard=1.0)
+18:03:04 [INFO] 
+============================================================
+hahn/yH2AX/noise_h1/lambda2
+============================================================
+18:03:06 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.8250 n_nz=3 indices=[164, 271, 287]
+18:03:06 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.7839 n_nz=3 indices=[164, 271, 287]
+18:03:07 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.8071 n_nz=3 indices=[164, 271, 287]
+18:03:08 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.7911 n_nz=3 indices=[164, 271, 287]
+18:03:09 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.8000 n_nz=3 indices=[164, 271, 287]
+18:03:10 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.7500 n_nz=3 indices=[164, 271, 287]
+18:03:10 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 0.16h: n=79 core=[164, 271, 287] [stable, 6/6 informative] resid_ba_mean=0.7929 (jaccard=1.0)
+18:03:11 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.6974 n_nz=3 indices=[244, 245, 255]
+18:03:13 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.7135 n_nz=1 indices=[248]
+18:03:14 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.7135 n_nz=1 indices=[248]
+18:03:15 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.7260 n_nz=2 indices=[245, 255]
+18:03:16 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.6863 n_nz=1 indices=[248]
+18:03:18 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.7113 n_nz=1 indices=[248]
+18:03:18 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 0.5h: n=83 core=[] [contested, 6/6 informative] resid_ba_mean=0.7080 (jaccard=0.4444)
+18:03:19 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.5641 n_nz=1 indices=[262]
+18:03:21 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.5613 n_nz=1 indices=[262]
+18:03:22 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.5694 n_nz=2 indices=[260, 262]
+18:03:23 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.5653 n_nz=1 indices=[262]
+18:03:24 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.5508 n_nz=2 indices=[260, 262]
+18:03:25 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.5913 n_nz=1 indices=[262]
+18:03:25 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 1h: n=78 core=[262] [stable, 6/6 informative] resid_ba_mean=0.5670 (jaccard=0.7333)
+18:03:26 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.8500 n_nz=2 indices=[258, 269]
+18:03:27 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.8000 n_nz=1 indices=[269]
+18:03:27 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.8375 n_nz=2 indices=[258, 269]
+18:03:28 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.8250 n_nz=1 indices=[269]
+18:03:28 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.8500 n_nz=2 indices=[258, 269]
+18:03:29 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.8500 n_nz=1 indices=[269]
+18:03:29 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 24h: n=80 core=[269] [stable, 6/6 informative] resid_ba_mean=0.8354 (jaccard=0.7)
+18:03:30 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.7732 n_nz=1 indices=[243]
+18:03:31 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.7750 n_nz=2 indices=[243, 248]
+18:03:32 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.7625 n_nz=2 indices=[243, 248]
+18:03:32 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.7875 n_nz=1 indices=[243]
+18:03:33 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.7750 n_nz=1 indices=[243]
+18:03:34 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.7750 n_nz=1 indices=[243]
+18:03:34 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 2h: n=75 core=[243] [stable, 6/6 informative] resid_ba_mean=0.7747 (jaccard=0.7333)
+18:03:35 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.6504 n_nz=3 indices=[166, 182, 264]
+18:03:35 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.6470 n_nz=3 indices=[166, 182, 263]
+18:03:36 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.6204 n_nz=3 indices=[166, 182, 264]
+18:03:36 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.5895 n_nz=3 indices=[166, 182, 263]
+18:03:37 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.6504 n_nz=3 indices=[166, 182, 263]
+18:03:37 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.6333 n_nz=3 indices=[166, 182, 263]
+18:03:37 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 3h: n=75 core=[166, 182] [stable, 6/6 informative] resid_ba_mean=0.6318 (jaccard=0.7333)
+18:03:38 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.6125 n_nz=1 indices=[281]
+18:03:39 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.6500 n_nz=2 indices=[275, 284]
+18:03:40 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.6375 n_nz=1 indices=[281]
+18:03:41 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.6000 n_nz=1 indices=[281]
+18:03:42 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.6125 n_nz=1 indices=[281]
+18:03:43 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.6250 n_nz=2 indices=[279, 281]
+18:03:43 [INFO]   hahn/yH2AX/noise_h1/lambda2 @ 48h: n=80 core=[] [contested, 6/6 informative] resid_ba_mean=0.6229 (jaccard=0.5333)
+18:03:43 [INFO] 
+Results -> results_draw101/step11_temporal_position.json
+18:03:43 [INFO] Summary -> results_draw101/step11_summary.txt
+18:03:43 [INFO] ======================================================================
+18:03:43 [INFO] step11 complete.
+18:03:43 [INFO] ======================================================================

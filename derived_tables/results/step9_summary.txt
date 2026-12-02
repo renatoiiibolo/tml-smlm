@@ -1,0 +1,47 @@
+step9_size_confound_audit — summary
+======================================================================
+
+kuentzelmann/53BP1: 21 meaningful of 40 features (baseline=0.0250) -- excluded=0 flagged=1 clean=20
+    [tested_flagged] scaleC_h1_landscape_integral: rho=0.3073 imp=0.027239
+  Known Issue A cross-check:
+    scaleC_h0_landscape_integral: rho=0.2021 tier=clean
+    scaleC_h0_landscape_peak_t: rho=0.2007 tier=clean
+    noise_h0_landscape_integral: rho=0.0606 tier=clean
+    noise_h0_landscape_peak_t: rho=0.0516 tier=clean
+
+kuentzelmann/yH2AX: 19 meaningful of 40 features (baseline=0.0250) -- excluded=0 flagged=0 clean=19
+  Known Issue A cross-check:
+    scaleC_h0_landscape_integral: rho=0.0208 tier=clean
+    scaleC_h0_landscape_peak_t: rho=0.0244 tier=clean
+    noise_h0_landscape_integral: rho=-0.0606 tier=clean
+    noise_h0_landscape_peak_t: rho=-0.0574 tier=clean
+
+hahn/Mre11: 14 meaningful of 40 features (baseline=0.0250) -- excluded=0 flagged=10 clean=4
+    [tested_flagged] scaleC_h1_landscape_peak_t: rho=0.5031 imp=0.051157
+    [tested_flagged] scaleC_h0_landscape_integral: rho=0.4272 imp=0.093061
+    [tested_flagged] scaleC_h1_persistent_entropy: rho=0.4211 imp=0.029376
+    [tested_flagged] noise_h1_persistent_entropy: rho=0.4152 imp=0.026019
+    [tested_flagged] scaleC_h0_landscape_peak_t: rho=0.4128 imp=0.052655
+    [tested_flagged] noise_h1_betti_var: rho=0.3882 imp=0.026031
+    [tested_flagged] scaleC_h0_betti_var: rho=0.3562 imp=0.064766
+    [tested_flagged] scaleC_h1_betti_var: rho=0.3318 imp=0.027556
+    [tested_flagged] noise_h1_landscape_peak_t: rho=0.3174 imp=0.049382
+    [tested_flagged] scaleC_h0_betti_mean: rho=0.3159 imp=0.04342
+  Known Issue A cross-check:
+    scaleC_h0_landscape_integral: rho=0.4272 tier=tested_flagged
+    scaleC_h0_landscape_peak_t: rho=0.4128 tier=tested_flagged
+    noise_h0_landscape_integral: rho=0.2596 tier=clean
+    noise_h0_landscape_peak_t: rho=0.2469 tier=clean
+
+hahn/yH2AX: 17 meaningful of 40 features (baseline=0.0250) -- excluded=0 flagged=6 clean=11
+    [tested_flagged] scaleC_h0_landscape_peak_t: rho=0.4832 imp=0.0318
+    [tested_flagged] scaleC_h0_landscape_integral: rho=0.4821 imp=0.048484
+    [tested_flagged] noise_h1_betti_var: rho=0.4222 imp=0.033462
+    [tested_flagged] scaleB_h0_betti_var: rho=0.3247 imp=0.030081
+    [tested_flagged] scaleC_h1_betti_var: rho=0.3085 imp=0.036434
+    [tested_flagged] scaleC_h0_betti_var: rho=0.3042 imp=0.05729
+  Known Issue A cross-check:
+    scaleC_h0_landscape_integral: rho=0.4821 tier=tested_flagged
+    scaleC_h0_landscape_peak_t: rho=0.4832 tier=tested_flagged
+    noise_h0_landscape_integral: rho=0.2792 tier=clean
+

@@ -1,0 +1,1153 @@
+{
+ "validation_state_disjoint_null": "IN",
+ "n_permutations": 999,
+ "draws": 5,
+ "depths_percentile": [
+  20,
+  50
+ ],
+ "markers": {
+  "53BP1": {
+   "p20": {
+    "mstar": 114,
+    "retained": {
+     "NHDF/irradiated": 145,
+     "NHDF/sham": 20,
+     "U87/irradiated": 139,
+     "U87/sham": 18
+    },
+    "excluded": 4,
+    "A": {
+     "tests": {
+      "pooled": {
+       "n_first": 145,
+       "n_second": 139,
+       "observed": 13.22,
+       "null_mean": -0.12,
+       "null_sd": 2.23,
+       "excess": 13.34,
+       "share_remaining": 1.009,
+       "p": 0.003,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.08h": {
+       "n_first": 28,
+       "n_second": 22,
+       "observed": 114.41,
+       "null_mean": 0.13,
+       "null_sd": 14.3,
+       "excess": 114.28,
+       "share_remaining": 0.999,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.5h": {
+       "n_first": 24,
+       "n_second": 23,
+       "observed": 38.0,
+       "null_mean": -0.07,
+       "null_sd": 11.29,
+       "excess": 38.07,
+       "share_remaining": 1.002,
+       "p": 0.009,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "1h": {
+       "n_first": 25,
+       "n_second": 26,
+       "observed": 22.25,
+       "null_mean": 0.57,
+       "null_sd": 13.28,
+       "excess": 21.68,
+       "share_remaining": 0.974,
+       "p": 0.062,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "24h": {
+       "n_first": 23,
+       "n_second": 22,
+       "observed": 19.5,
+       "null_mean": -0.53,
+       "null_sd": 13.87,
+       "excess": 20.03,
+       "share_remaining": 1.027,
+       "p": 0.075,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "4h": {
+       "n_first": 21,
+       "n_second": 20,
+       "observed": 60.63,
+       "null_mean": 0.19,
+       "null_sd": 13.61,
+       "excess": 60.44,
+       "share_remaining": 0.997,
+       "p": 0.004,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "8h": {
+       "n_first": 24,
+       "n_second": 26,
+       "observed": 52.72,
+       "null_mean": -0.03,
+       "null_sd": 12.27,
+       "excess": 52.75,
+       "share_remaining": 1.001,
+       "p": 0.004,
+       "free_share": 1.0,
+       "identified": true
+      }
+     },
+     "p05": [
+      "0.08h",
+      "0.5h",
+      "4h",
+      "8h"
+     ],
+     "holm_survivors": [
+      "0.08h",
+      "0.5h",
+      "4h",
+      "8h"
+     ]
+    },
+    "B": {
+     "NHDF": {
+      "tests": {
+       "0.08h": {
+        "n_first": 28,
+        "n_second": 20,
+        "observed": 16.11,
+        "null_mean": -0.15,
+        "null_sd": 13.85,
+        "excess": 16.26,
+        "share_remaining": 1.009,
+        "p": 0.099,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 129.66,
+        "null_mean": 0.45,
+        "null_sd": 16.92,
+        "excess": 129.21,
+        "share_remaining": 0.997,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 25,
+        "n_second": 20,
+        "observed": 144.49,
+        "null_mean": 0.92,
+        "null_sd": 17.76,
+        "excess": 143.57,
+        "share_remaining": 0.994,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 23,
+        "n_second": 20,
+        "observed": 39.13,
+        "null_mean": -0.4,
+        "null_sd": 14.9,
+        "excess": 39.53,
+        "share_remaining": 1.01,
+        "p": 0.028,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 21,
+        "n_second": 20,
+        "observed": 66.83,
+        "null_mean": 0.36,
+        "null_sd": 12.52,
+        "excess": 66.47,
+        "share_remaining": 0.995,
+        "p": 0.005,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 185.42,
+        "null_mean": 0.01,
+        "null_sd": 16.29,
+        "excess": 185.41,
+        "share_remaining": 1.0,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.5h",
+       "1h",
+       "4h",
+       "8h"
+      ]
+     },
+     "U87": {
+      "tests": {
+       "0.08h": {
+        "n_first": 22,
+        "n_second": 18,
+        "observed": 57.01,
+        "null_mean": 0.51,
+        "null_sd": 17.28,
+        "excess": 56.5,
+        "share_remaining": 0.991,
+        "p": 0.008,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 23,
+        "n_second": 18,
+        "observed": 33.37,
+        "null_mean": -0.45,
+        "null_sd": 14.2,
+        "excess": 33.82,
+        "share_remaining": 1.014,
+        "p": 0.029,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 26,
+        "n_second": 18,
+        "observed": 11.0,
+        "null_mean": 0.04,
+        "null_sd": 14.51,
+        "excess": 10.96,
+        "share_remaining": 0.996,
+        "p": 0.183,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 22,
+        "n_second": 18,
+        "observed": 51.58,
+        "null_mean": -1.13,
+        "null_sd": 15.6,
+        "excess": 52.71,
+        "share_remaining": 1.022,
+        "p": 0.011,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 20,
+        "n_second": 18,
+        "observed": 70.03,
+        "null_mean": -1.8,
+        "null_sd": 17.09,
+        "excess": 71.83,
+        "share_remaining": 1.026,
+        "p": 0.006,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 26,
+        "n_second": 18,
+        "observed": 49.27,
+        "null_mean": -0.31,
+        "null_sd": 13.87,
+        "excess": 49.58,
+        "share_remaining": 1.006,
+        "p": 0.01,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "24h",
+       "4h",
+       "8h"
+      ]
+     }
+    }
+   },
+   "p50": {
+    "mstar": 154,
+    "retained": {
+     "NHDF/irradiated": 145,
+     "NHDF/sham": 20,
+     "U87/irradiated": 139,
+     "U87/sham": 12
+    },
+    "excluded": 10,
+    "A": {
+     "tests": {
+      "pooled": {
+       "n_first": 145,
+       "n_second": 139,
+       "observed": 9.92,
+       "null_mean": -0.08,
+       "null_sd": 2.17,
+       "excess": 10.0,
+       "share_remaining": 1.008,
+       "p": 0.002,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.08h": {
+       "n_first": 28,
+       "n_second": 22,
+       "observed": 117.72,
+       "null_mean": -0.47,
+       "null_sd": 12.75,
+       "excess": 118.2,
+       "share_remaining": 1.004,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.5h": {
+       "n_first": 24,
+       "n_second": 23,
+       "observed": 20.93,
+       "null_mean": 0.31,
+       "null_sd": 13.84,
+       "excess": 20.62,
+       "share_remaining": 0.985,
+       "p": 0.073,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "1h": {
+       "n_first": 25,
+       "n_second": 26,
+       "observed": 25.67,
+       "null_mean": -0.22,
+       "null_sd": 13.92,
+       "excess": 25.89,
+       "share_remaining": 1.009,
+       "p": 0.049,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "24h": {
+       "n_first": 23,
+       "n_second": 22,
+       "observed": 26.17,
+       "null_mean": -0.99,
+       "null_sd": 16.12,
+       "excess": 27.16,
+       "share_remaining": 1.038,
+       "p": 0.06,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "4h": {
+       "n_first": 21,
+       "n_second": 20,
+       "observed": 105.97,
+       "null_mean": -0.27,
+       "null_sd": 13.99,
+       "excess": 106.24,
+       "share_remaining": 1.003,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "8h": {
+       "n_first": 24,
+       "n_second": 26,
+       "observed": 29.36,
+       "null_mean": -0.39,
+       "null_sd": 12.01,
+       "excess": 29.75,
+       "share_remaining": 1.013,
+       "p": 0.034,
+       "free_share": 1.0,
+       "identified": true
+      }
+     },
+     "p05": [
+      "0.08h",
+      "1h",
+      "4h",
+      "8h"
+     ],
+     "holm_survivors": [
+      "0.08h",
+      "4h"
+     ]
+    },
+    "B": {
+     "NHDF": {
+      "tests": {
+       "0.08h": {
+        "n_first": 28,
+        "n_second": 20,
+        "observed": 14.32,
+        "null_mean": 1.49,
+        "null_sd": 14.06,
+        "excess": 12.83,
+        "share_remaining": 0.896,
+        "p": 0.135,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 131.6,
+        "null_mean": -0.32,
+        "null_sd": 17.44,
+        "excess": 131.92,
+        "share_remaining": 1.002,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 25,
+        "n_second": 20,
+        "observed": 156.3,
+        "null_mean": -0.79,
+        "null_sd": 18.7,
+        "excess": 157.08,
+        "share_remaining": 1.005,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 23,
+        "n_second": 20,
+        "observed": 56.24,
+        "null_mean": 0.15,
+        "null_sd": 17.84,
+        "excess": 56.09,
+        "share_remaining": 0.997,
+        "p": 0.017,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 21,
+        "n_second": 20,
+        "observed": 62.0,
+        "null_mean": 0.57,
+        "null_sd": 13.15,
+        "excess": 61.42,
+        "share_remaining": 0.991,
+        "p": 0.002,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 176.04,
+        "null_mean": -0.43,
+        "null_sd": 16.1,
+        "excess": 176.47,
+        "share_remaining": 1.002,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.5h",
+       "1h",
+       "24h",
+       "4h",
+       "8h"
+      ]
+     },
+     "U87": {
+      "tests": {
+       "0.08h": {
+        "n_first": 22,
+        "n_second": 12,
+        "observed": 114.09,
+        "null_mean": -0.41,
+        "null_sd": 24.71,
+        "excess": 114.5,
+        "share_remaining": 1.004,
+        "p": 0.002,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 23,
+        "n_second": 12,
+        "observed": 45.67,
+        "null_mean": 0.1,
+        "null_sd": 22.1,
+        "excess": 45.57,
+        "share_remaining": 0.998,
+        "p": 0.043,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 26,
+        "n_second": 12,
+        "observed": 35.8,
+        "null_mean": -0.04,
+        "null_sd": 19.96,
+        "excess": 35.85,
+        "share_remaining": 1.001,
+        "p": 0.059,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 22,
+        "n_second": 12,
+        "observed": 70.3,
+        "null_mean": 1.34,
+        "null_sd": 26.91,
+        "excess": 68.96,
+        "share_remaining": 0.981,
+        "p": 0.025,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 20,
+        "n_second": 12,
+        "observed": 120.19,
+        "null_mean": -0.21,
+        "null_sd": 23.45,
+        "excess": 120.4,
+        "share_remaining": 1.002,
+        "p": 0.002,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 26,
+        "n_second": 12,
+        "observed": 64.67,
+        "null_mean": -0.25,
+        "null_sd": 19.47,
+        "excess": 64.92,
+        "share_remaining": 1.004,
+        "p": 0.01,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "4h",
+       "8h"
+      ]
+     }
+    }
+   },
+   "stand_at_both_depths": {
+    "A": [
+     "0.08h",
+     "4h",
+     "8h"
+    ],
+    "A_holm": [
+     "0.08h",
+     "4h"
+    ],
+    "B_NHDF": [
+     "0.5h",
+     "1h",
+     "4h",
+     "8h"
+    ],
+    "B_U87": [
+     "0.08h",
+     "4h",
+     "8h"
+    ]
+   }
+  },
+  "yH2AX": {
+   "p20": {
+    "mstar": 147,
+    "retained": {
+     "NHDF/irradiated": 145,
+     "NHDF/sham": 20,
+     "U87/irradiated": 139,
+     "U87/sham": 18
+    },
+    "excluded": 4,
+    "A": {
+     "tests": {
+      "pooled": {
+       "n_first": 145,
+       "n_second": 139,
+       "observed": 16.26,
+       "null_mean": -0.07,
+       "null_sd": 2.12,
+       "excess": 16.33,
+       "share_remaining": 1.004,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.08h": {
+       "n_first": 28,
+       "n_second": 22,
+       "observed": 209.25,
+       "null_mean": 0.15,
+       "null_sd": 13.86,
+       "excess": 209.1,
+       "share_remaining": 0.999,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.5h": {
+       "n_first": 24,
+       "n_second": 23,
+       "observed": 1.23,
+       "null_mean": 0.11,
+       "null_sd": 12.61,
+       "excess": 1.12,
+       "share_remaining": 0.908,
+       "p": 0.369,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "1h": {
+       "n_first": 25,
+       "n_second": 26,
+       "observed": 22.72,
+       "null_mean": -0.14,
+       "null_sd": 11.64,
+       "excess": 22.86,
+       "share_remaining": 1.006,
+       "p": 0.042,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "24h": {
+       "n_first": 23,
+       "n_second": 22,
+       "observed": 12.42,
+       "null_mean": -0.23,
+       "null_sd": 13.01,
+       "excess": 12.66,
+       "share_remaining": 1.019,
+       "p": 0.154,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "4h": {
+       "n_first": 21,
+       "n_second": 20,
+       "observed": -5.85,
+       "null_mean": -0.22,
+       "null_sd": 11.44,
+       "excess": -5.63,
+       "share_remaining": null,
+       "p": 0.654,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "8h": {
+       "n_first": 24,
+       "n_second": 26,
+       "observed": 31.52,
+       "null_mean": -0.53,
+       "null_sd": 11.71,
+       "excess": 32.05,
+       "share_remaining": 1.017,
+       "p": 0.022,
+       "free_share": 1.0,
+       "identified": true
+      }
+     },
+     "p05": [
+      "0.08h",
+      "1h",
+      "8h"
+     ],
+     "holm_survivors": [
+      "0.08h"
+     ]
+    },
+    "B": {
+     "NHDF": {
+      "tests": {
+       "0.08h": {
+        "n_first": 28,
+        "n_second": 20,
+        "observed": 46.62,
+        "null_mean": -0.37,
+        "null_sd": 12.97,
+        "excess": 46.98,
+        "share_remaining": 1.008,
+        "p": 0.009,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 23.73,
+        "null_mean": 0.06,
+        "null_sd": 13.93,
+        "excess": 23.67,
+        "share_remaining": 0.997,
+        "p": 0.062,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 25,
+        "n_second": 20,
+        "observed": 46.29,
+        "null_mean": 0.48,
+        "null_sd": 15.58,
+        "excess": 45.82,
+        "share_remaining": 0.99,
+        "p": 0.019,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 23,
+        "n_second": 20,
+        "observed": 24.2,
+        "null_mean": 0.0,
+        "null_sd": 14.73,
+        "excess": 24.2,
+        "share_remaining": 1.0,
+        "p": 0.073,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 21,
+        "n_second": 20,
+        "observed": 20.98,
+        "null_mean": -0.14,
+        "null_sd": 12.59,
+        "excess": 21.12,
+        "share_remaining": 1.007,
+        "p": 0.057,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 69.87,
+        "null_mean": -0.07,
+        "null_sd": 15.05,
+        "excess": 69.94,
+        "share_remaining": 1.001,
+        "p": 0.004,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "8h"
+      ]
+     },
+     "U87": {
+      "tests": {
+       "0.08h": {
+        "n_first": 22,
+        "n_second": 18,
+        "observed": 130.08,
+        "null_mean": -0.22,
+        "null_sd": 19.45,
+        "excess": 130.31,
+        "share_remaining": 1.002,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 23,
+        "n_second": 18,
+        "observed": 110.4,
+        "null_mean": 1.28,
+        "null_sd": 20.69,
+        "excess": 109.12,
+        "share_remaining": 0.988,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 26,
+        "n_second": 18,
+        "observed": 99.5,
+        "null_mean": -0.24,
+        "null_sd": 14.95,
+        "excess": 99.74,
+        "share_remaining": 1.002,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 22,
+        "n_second": 18,
+        "observed": 74.61,
+        "null_mean": 0.15,
+        "null_sd": 19.37,
+        "excess": 74.47,
+        "share_remaining": 0.998,
+        "p": 0.005,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 20,
+        "n_second": 18,
+        "observed": 187.64,
+        "null_mean": -0.6,
+        "null_sd": 22.19,
+        "excess": 188.25,
+        "share_remaining": 1.003,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 26,
+        "n_second": 18,
+        "observed": 148.57,
+        "null_mean": -0.03,
+        "null_sd": 19.02,
+        "excess": 148.6,
+        "share_remaining": 1.0,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "0.5h",
+       "1h",
+       "24h",
+       "4h",
+       "8h"
+      ]
+     }
+    }
+   },
+   "p50": {
+    "mstar": 353,
+    "retained": {
+     "NHDF/irradiated": 145,
+     "NHDF/sham": 20,
+     "U87/irradiated": 138,
+     "U87/sham": 12
+    },
+    "excluded": 11,
+    "A": {
+     "tests": {
+      "pooled": {
+       "n_first": 145,
+       "n_second": 138,
+       "observed": 13.11,
+       "null_mean": 0.14,
+       "null_sd": 3.0,
+       "excess": 12.96,
+       "share_remaining": 0.989,
+       "p": 0.007,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.08h": {
+       "n_first": 28,
+       "n_second": 21,
+       "observed": 233.44,
+       "null_mean": -0.22,
+       "null_sd": 15.87,
+       "excess": 233.66,
+       "share_remaining": 1.001,
+       "p": 0.001,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "0.5h": {
+       "n_first": 24,
+       "n_second": 23,
+       "observed": 10.05,
+       "null_mean": -0.55,
+       "null_sd": 14.34,
+       "excess": 10.6,
+       "share_remaining": 1.054,
+       "p": 0.177,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "1h": {
+       "n_first": 25,
+       "n_second": 26,
+       "observed": 35.46,
+       "null_mean": -0.23,
+       "null_sd": 13.98,
+       "excess": 35.69,
+       "share_remaining": 1.007,
+       "p": 0.025,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "24h": {
+       "n_first": 23,
+       "n_second": 22,
+       "observed": 18.33,
+       "null_mean": 0.33,
+       "null_sd": 17.51,
+       "excess": 18.0,
+       "share_remaining": 0.982,
+       "p": 0.133,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "4h": {
+       "n_first": 21,
+       "n_second": 20,
+       "observed": 10.4,
+       "null_mean": -1.19,
+       "null_sd": 16.94,
+       "excess": 11.58,
+       "share_remaining": 1.114,
+       "p": 0.181,
+       "free_share": 1.0,
+       "identified": true
+      },
+      "8h": {
+       "n_first": 24,
+       "n_second": 26,
+       "observed": 56.72,
+       "null_mean": -0.64,
+       "null_sd": 16.34,
+       "excess": 57.37,
+       "share_remaining": 1.011,
+       "p": 0.012,
+       "free_share": 1.0,
+       "identified": true
+      }
+     },
+     "p05": [
+      "0.08h",
+      "1h",
+      "8h"
+     ],
+     "holm_survivors": [
+      "0.08h"
+     ]
+    },
+    "B": {
+     "NHDF": {
+      "tests": {
+       "0.08h": {
+        "n_first": 28,
+        "n_second": 20,
+        "observed": 57.56,
+        "null_mean": 0.05,
+        "null_sd": 13.93,
+        "excess": 57.51,
+        "share_remaining": 0.999,
+        "p": 0.005,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 23.48,
+        "null_mean": 0.22,
+        "null_sd": 17.28,
+        "excess": 23.25,
+        "share_remaining": 0.99,
+        "p": 0.093,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 25,
+        "n_second": 20,
+        "observed": 47.46,
+        "null_mean": -0.14,
+        "null_sd": 17.04,
+        "excess": 47.61,
+        "share_remaining": 1.003,
+        "p": 0.025,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 23,
+        "n_second": 20,
+        "observed": 4.33,
+        "null_mean": -0.59,
+        "null_sd": 16.9,
+        "excess": 4.92,
+        "share_remaining": 1.135,
+        "p": 0.289,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 21,
+        "n_second": 20,
+        "observed": 57.62,
+        "null_mean": 0.84,
+        "null_sd": 17.22,
+        "excess": 56.78,
+        "share_remaining": 0.985,
+        "p": 0.015,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 24,
+        "n_second": 20,
+        "observed": 75.44,
+        "null_mean": -0.14,
+        "null_sd": 16.98,
+        "excess": 75.58,
+        "share_remaining": 1.002,
+        "p": 0.005,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "8h"
+      ]
+     },
+     "U87": {
+      "tests": {
+       "0.08h": {
+        "n_first": 21,
+        "n_second": 12,
+        "observed": 209.79,
+        "null_mean": -0.9,
+        "null_sd": 30.08,
+        "excess": 210.68,
+        "share_remaining": 1.004,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "0.5h": {
+        "n_first": 23,
+        "n_second": 12,
+        "observed": 174.61,
+        "null_mean": -0.75,
+        "null_sd": 27.05,
+        "excess": 175.36,
+        "share_remaining": 1.004,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "1h": {
+        "n_first": 26,
+        "n_second": 12,
+        "observed": 190.41,
+        "null_mean": -0.33,
+        "null_sd": 23.9,
+        "excess": 190.74,
+        "share_remaining": 1.002,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "24h": {
+        "n_first": 22,
+        "n_second": 12,
+        "observed": 136.89,
+        "null_mean": 0.45,
+        "null_sd": 27.95,
+        "excess": 136.44,
+        "share_remaining": 0.997,
+        "p": 0.003,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "4h": {
+        "n_first": 20,
+        "n_second": 12,
+        "observed": 275.04,
+        "null_mean": -1.77,
+        "null_sd": 32.75,
+        "excess": 276.81,
+        "share_remaining": 1.006,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       },
+       "8h": {
+        "n_first": 26,
+        "n_second": 12,
+        "observed": 283.67,
+        "null_mean": -0.15,
+        "null_sd": 30.43,
+        "excess": 283.82,
+        "share_remaining": 1.001,
+        "p": 0.001,
+        "free_share": 1.0,
+        "identified": true
+       }
+      },
+      "holm_survivors": [
+       "0.08h",
+       "0.5h",
+       "1h",
+       "24h",
+       "4h",
+       "8h"
+      ]
+     }
+    }
+   },
+   "stand_at_both_depths": {
+    "A": [
+     "0.08h",
+     "1h",
+     "8h"
+    ],
+    "A_holm": [
+     "0.08h"
+    ],
+    "B_NHDF": [
+     "0.08h",
+     "8h"
+    ],
+    "B_U87": [
+     "0.08h",
+     "0.5h",
+     "1h",
+     "24h",
+     "4h",
+     "8h"
+    ]
+   }
+  }
+ }
+}

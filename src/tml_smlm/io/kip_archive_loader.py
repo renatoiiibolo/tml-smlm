@@ -507,7 +507,7 @@ def main() -> int:
     manifest_path = args.out_dir / "manifest.csv"
     pd.DataFrame([asdict(r) for r in all_records]).to_csv(manifest_path, index=False)
     if not all_records:
-        logger.warning(f"  manifest.csv written with ZERO rows — check per-source warnings/errors above")
+        logger.warning("  manifest.csv written with ZERO rows — check per-source warnings/errors above")
     logger.info(f"\nManifest -> {manifest_path} ({len(all_records)} nuclei)")
 
     capability = build_capability_manifest(all_records)

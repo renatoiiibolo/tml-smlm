@@ -1,0 +1,20 @@
+step34_family_wide_fdr: Benjamini-Hochberg and Benjamini-Yekutieli over the claim-bearing tests, q = 0.05
+====================================================================================================
+component  tests  raw<.05  BH within  BH over C  BY over C
+C1             5        1          0          0          0
+C2            64       44         42         42         30
+C3            52       12          8          9          8
+C4             3        3          3          3          2
+C5            20       15         15         13         11
+C            144       75         67         67         51
+global inventory: 506 tests, 301 with p < 0.05, 288 with BH q < 0.05
+
+Tests of C with p < 0.05 that do not pass BH over C (8):
+  C1 coupling view2 hahn MCF7 vs HGF: p 0.02542, q_BH 0.05382, q_BY 0.2987
+  C2 A/kuentzelmann/53BP1/1h: p 0.034, q_BH 0.06707, q_BY 0.3723
+  C2 A/kuentzelmann/yH2AX/1h: p 0.047, q_BH 0.09024, q_BY 0.5009
+  C3 /kuentzelmann/U87/yH2AX/residualized_holm/<tp> #20: p 0.03796, q_BH 0.07387, q_BY 0.41
+  C3 /hahn/MCF7/Mre11/residualized_holm/<tp> #38: p 0.02597, q_BH 0.05421, q_BY 0.3009
+  C3 /hahn/MCF7/yH2AX/residualized_holm/<tp> #45: p 0.02797, q_BH 0.05754, q_BY 0.3194
+  C5 /probe1_leading_feature_temporal/kuentzelmann/yH2AX/*/interaction_f_test #8: p 0.03098, q_BH 0.06283, q_BY 0.3487
+  C5 /probe1_leading_feature_temporal/kuentzelmann/yH2AX/*/interaction_f_test #9: p 0.03242, q_BH 0.06483, q_BY 0.3598

@@ -1,0 +1,51 @@
+step8_paired_cross_marker — summary
+======================================================================
+
+kuentzelmann/NHDF (53BP1 vs yH2AX), n=165:
+  Primary (timepoint-resid): rho=0.2404 p=0.001865
+  Primary (timepoint+count-resid): rho=0.1539 p=0.048363
+  Raw pooled (confounded, descriptive only): rho=0.3639 p=1.555e-06
+  0.08h: n=28 rho=0.4275 p=0.023268
+  0.5h: n=24 rho=0.4878 p=0.015596
+  1h: n=25 rho=0.1677 p=0.422997
+  24h: n=23 rho=0.4575 p=0.02816
+  4h: n=21 rho=-0.5481 p=0.010108
+  8h: n=24 rho=0.113 p=0.59894
+  control: n=20 rho=0.3053 p=0.190609
+
+kuentzelmann/U87 (53BP1 vs yH2AX), n=161:
+  Primary (timepoint-resid): rho=0.648 p=1.53e-20
+  Primary (timepoint+count-resid): rho=0.5352 p=2.585e-13
+  Raw pooled (confounded, descriptive only): rho=0.7442 p=1.164e-29
+  0.08h: n=22 rho=0.5246 p=0.012199
+  0.5h: n=23 rho=0.7935 p=6.26e-06
+  1h: n=26 rho=0.6246 p=0.0006475
+  24h: n=22 rho=0.6217 p=0.002011
+  4h: n=20 rho=0.5068 p=0.022588
+  8h: n=26 rho=0.7224 p=3.084e-05
+  control: n=22 rho=0.6601 p=0.0008292
+
+hahn/HGF (Mre11 vs yH2AX), n=263:
+  Primary (timepoint-resid): rho=0.1452 p=0.018473
+  Primary (timepoint+count-resid): rho=0.1543 p=0.012232
+  Raw pooled (confounded, descriptive only): rho=0.1822 p=0.003015
+  0.16h: n=39 rho=0.0984 p=0.551278
+  0.5h: n=39 rho=0.2322 p=0.154925
+  1h: n=37 rho=0.1178 p=0.487339
+  24h: n=40 rho=0.4328 p=0.005278
+  2h: n=35 rho=0.1571 p=0.367309
+  3h: n=33 rho=0.3907 p=0.024569
+  48h: n=40 rho=0.2081 p=0.197621
+
+hahn/MCF7 (Mre11 vs yH2AX), n=287:
+  Primary (timepoint-resid): rho=0.2862 p=8.18e-07
+  Primary (timepoint+count-resid): rho=0.2803 p=1.4e-06
+  Raw pooled (confounded, descriptive only): rho=0.244 p=2.936e-05
+  0.16h: n=40 rho=0.346 p=0.028763
+  0.5h: n=44 rho=0.1191 p=0.441294
+  1h: n=41 rho=0.0328 p=0.83891
+  24h: n=40 rho=0.2433 p=0.130265
+  2h: n=40 rho=0.4056 p=0.009411
+  3h: n=42 rho=0.1202 p=0.448432
+  48h: n=40 rho=0.5045 p=0.0009016
+

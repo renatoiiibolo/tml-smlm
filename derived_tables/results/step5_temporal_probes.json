@@ -1,0 +1,5863 @@
+{
+  "probe1_leading_feature_temporal": {
+    "kuentzelmann": {
+      "53BP1": {
+        "features_tested": [
+          "scaleC_h0_betti_var",
+          "scaleC_h0_betti_mean",
+          "noise_h1_betti_var",
+          "scaleC_h1_betti_mean",
+          "noise_h1_betti_mean"
+        ],
+        "results": {
+          "scaleC_h0_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 22994.522996,
+                "se": 750.513878,
+                "median": 23565.51595
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 24168.843395,
+                "se": 376.087268,
+                "median": 24418.477475
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 23707.247981,
+                "se": 286.262609,
+                "median": 23769.1
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 21108.809202,
+                "se": 859.501851,
+                "median": 22180.448975
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 22626.197154,
+                "se": 669.646833,
+                "median": 22798.441087
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 22521.244403,
+                "se": 1348.821109,
+                "median": 23814.700975
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 18259.260356,
+                "se": 1574.567704,
+                "median": 22161.7757
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 22912.970726,
+                "se": 677.925138,
+                "median": 23234.269375
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 21396.491512,
+                "se": 1010.882059,
+                "median": 22893.888275
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 19389.479434,
+                "se": 2272.764649,
+                "median": 25190.285687
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 25365.353915,
+                "se": 431.629463,
+                "median": 25441.043075
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 24667.842133,
+                "se": 327.028463,
+                "median": 24398.829275
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 242.386738,
+                "se": 584.706018,
+                "median": 577.53135
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 251.715672,
+                "se": 499.900614,
+                "median": 56.543153
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -795.957267,
+                "se": 447.984763,
+                "median": -348.018104
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -1285.726238,
+                "se": 667.79353,
+                "median": -571.208903
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -495.7487,
+                "se": 526.733249,
+                "median": 347.51735
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -1568.528893,
+                "se": 1064.776063,
+                "median": -504.536742
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -2200.813237,
+                "se": 1445.9777,
+                "median": 1212.198711
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 2276.930413,
+                "se": 606.214195,
+                "median": 2962.930054
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 831.599991,
+                "se": 923.560547,
+                "median": 2617.932841
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": -1130.649852,
+                "se": 2086.976498,
+                "median": 3920.64871
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 1591.926299,
+                "se": 408.393276,
+                "median": 1832.13706
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 1713.414383,
+                "se": 309.16481,
+                "median": 1390.021443
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 2.6744,
+              "df_diff": 5.0,
+              "p_value": 0.022231,
+              "holm_adjusted_p": 0.022231,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleC_h0_betti_mean": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 17.781786,
+                "se": 0.337637,
+                "median": 17.9
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 18.634375,
+                "se": 0.277754,
+                "median": 18.9575
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 18.2442,
+                "se": 0.225664,
+                "median": 17.965
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 16.74619,
+                "se": 0.3751,
+                "median": 17.005
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 17.725417,
+                "se": 0.358638,
+                "median": 17.8425
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 17.427609,
+                "se": 0.66785,
+                "median": 17.98
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 15.364318,
+                "se": 0.777633,
+                "median": 16.3525
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 18.386087,
+                "se": 0.351521,
+                "median": 18.54
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 17.894231,
+                "se": 0.446697,
+                "median": 18.24
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 17.41025,
+                "se": 0.920269,
+                "median": 18.9675
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 19.423846,
+                "se": 0.303739,
+                "median": 19.915
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 18.773409,
+                "se": 0.321585,
+                "median": 18.6825
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -0.173614,
+                "se": 0.270644,
+                "median": -0.228816
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 0.186028,
+                "se": 0.306017,
+                "median": 0.499325
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -0.452137,
+                "se": 0.236975,
+                "median": -0.393773
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -1.057896,
+                "se": 0.310775,
+                "median": -1.139023
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -0.386462,
+                "se": 0.281804,
+                "median": -0.359895
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -1.093791,
+                "se": 0.540426,
+                "median": -0.451786
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -1.621232,
+                "se": 0.729325,
+                "median": -0.509874
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1.32608,
+                "se": 0.325357,
+                "median": 1.722578
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 0.864329,
+                "se": 0.410446,
+                "median": 1.34664
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 0.399289,
+                "se": 0.840497,
+                "median": 1.798863
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 1.036303,
+                "se": 0.276893,
+                "median": 1.207641
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 0.732413,
+                "se": 0.30679,
+                "median": 0.713768
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 4.1376,
+              "df_diff": 5.0,
+              "p_value": 0.001224,
+              "holm_adjusted_p": 0.002448,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "noise_h1_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 130.208648,
+                "se": 15.442503,
+                "median": 118.098687
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 175.867981,
+                "se": 18.246588,
+                "median": 166.493287
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 149.160936,
+                "se": 13.62412,
+                "median": 149.070775
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 99.639669,
+                "se": 12.679888,
+                "median": 98.6459
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 114.708173,
+                "se": 19.843032,
+                "median": 89.706187
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 179.955025,
+                "se": 24.750838,
+                "median": 167.123775
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 55.18143,
+                "se": 12.596568,
+                "median": 42.432175
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 90.633475,
+                "se": 12.451965,
+                "median": 76.358975
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 80.313897,
+                "se": 13.180924,
+                "median": 49.772837
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 163.929552,
+                "se": 32.914704,
+                "median": 139.53275
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 218.888889,
+                "se": 22.465589,
+                "median": 208.77875
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 177.744678,
+                "se": 15.933261,
+                "median": 172.525938
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -13.098243,
+                "se": 5.745969,
+                "median": -22.265974
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": -0.267064,
+                "se": 13.509573,
+                "median": -10.537884
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -43.489117,
+                "se": 11.571386,
+                "median": -38.113165
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -33.590431,
+                "se": 8.430005,
+                "median": -40.296122
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -39.019538,
+                "se": 12.557767,
+                "median": -38.588361
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -1.044979,
+                "se": 9.432608,
+                "median": -4.322235
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -23.537703,
+                "se": 7.459755,
+                "median": -37.568046
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 6.955797,
+                "se": 8.992359,
+                "median": -9.739573
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": -1.358888,
+                "se": 9.564519,
+                "median": -20.502722
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 83.518117,
+                "se": 25.912751,
+                "median": 68.685146
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 46.803152,
+                "se": 18.424717,
+                "median": 49.323868
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 28.73744,
+                "se": 10.646713,
+                "median": 12.452854
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 6.987,
+              "df_diff": 5.0,
+              "p_value": 4e-06,
+              "holm_adjusted_p": 1.6e-05,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleC_h1_betti_mean": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 1.280893,
+                "se": 0.048622,
+                "median": 1.275
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 1.397708,
+                "se": 0.047347,
+                "median": 1.4275
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 1.331,
+                "se": 0.039185,
+                "median": 1.34
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 1.11119,
+                "se": 0.048396,
+                "median": 1.095
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 1.216667,
+                "se": 0.064771,
+                "median": 1.2175
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 1.31,
+                "se": 0.072787,
+                "median": 1.345
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 0.974318,
+                "se": 0.077077,
+                "median": 0.9875
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1.325652,
+                "se": 0.051798,
+                "median": 1.36
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 1.265385,
+                "se": 0.057183,
+                "median": 1.2175
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 1.45175,
+                "se": 0.096444,
+                "median": 1.55
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 1.536346,
+                "se": 0.05225,
+                "median": 1.52
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 1.423864,
+                "se": 0.052117,
+                "median": 1.4025
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -0.037371,
+                "se": 0.034951,
+                "median": -0.039519
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 0.0102,
+                "se": 0.045883,
+                "median": 0.054038
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -0.091343,
+                "se": 0.038638,
+                "median": -0.070487
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -0.185819,
+                "se": 0.042116,
+                "median": -0.222071
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -0.123578,
+                "se": 0.04936,
+                "median": -0.137047
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -0.08777,
+                "se": 0.053371,
+                "median": -0.039433
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -0.207711,
+                "se": 0.070172,
+                "median": -0.177227
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 0.133164,
+                "se": 0.048059,
+                "median": 0.125252
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 0.077125,
+                "se": 0.05185,
+                "median": 0.05264
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 0.266151,
+                "se": 0.086258,
+                "median": 0.299686
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 0.157379,
+                "se": 0.043767,
+                "median": 0.183418
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 0.093576,
+                "se": 0.045759,
+                "median": 0.09177
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 7.865,
+              "df_diff": 5.0,
+              "p_value": 1e-06,
+              "holm_adjusted_p": 5e-06,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "noise_h1_betti_mean": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 1.689286,
+                "se": 0.088151,
+                "median": 1.78
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 2.014167,
+                "se": 0.092408,
+                "median": 2.12
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 1.9608,
+                "se": 0.06914,
+                "median": 1.925
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 1.579048,
+                "se": 0.09544,
+                "median": 1.71
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 1.67875,
+                "se": 0.114026,
+                "median": 1.72
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 1.827609,
+                "se": 0.130414,
+                "median": 1.965
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 1.161364,
+                "se": 0.113825,
+                "median": 1.165
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1.645,
+                "se": 0.094686,
+                "median": 1.605
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 1.547885,
+                "se": 0.103545,
+                "median": 1.415
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 1.817,
+                "se": 0.178437,
+                "median": 1.815
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 2.207885,
+                "se": 0.089788,
+                "median": 2.2475
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 2.022045,
+                "se": 0.086056,
+                "median": 1.935
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -0.113487,
+                "se": 0.046143,
+                "median": -0.129324
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 0.034472,
+                "se": 0.072439,
+                "median": 0.103961
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -0.1079,
+                "se": 0.057224,
+                "median": -0.11421
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -0.169418,
+                "se": 0.065719,
+                "median": -0.245293
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -0.180184,
+                "se": 0.071029,
+                "median": -0.109719
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -0.178305,
+                "se": 0.07887,
+                "median": -0.098903
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -0.293324,
+                "se": 0.090371,
+                "median": -0.336099
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 0.163589,
+                "se": 0.077531,
+                "median": 0.102863
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 0.077279,
+                "se": 0.082773,
+                "median": -0.027554
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 0.353192,
+                "se": 0.144513,
+                "median": 0.402735
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 0.250013,
+                "se": 0.065878,
+                "median": 0.260053
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 0.188552,
+                "se": 0.067296,
+                "median": 0.167348
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 5.3948,
+              "df_diff": 5.0,
+              "p_value": 9.5e-05,
+              "holm_adjusted_p": 0.000285,
+              "significant_at_0.05_holm": true
+            }
+          }
+        },
+        "_note": "Feature list is kuentzelmann/53BP1's own top-5 by mean importance in step3's corrected all_scales run (Section 13), not a list shared across sources. Holm correction over 5 features within this source/marker. Irradiated rows only (is_control==False)."
+      },
+      "yH2AX": {
+        "features_tested": [
+          "noise_h1_betti_var",
+          "scaleC_h1_landscape_peak_t",
+          "scaleC_h1_betti_var",
+          "scaleC_h1_landscape_integral",
+          "noise_h1_landscape_integral"
+        ],
+        "results": {
+          "noise_h1_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 19.219547,
+                "se": 2.450489,
+                "median": 16.280387
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 43.294346,
+                "se": 5.85555,
+                "median": 39.341375
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 59.487229,
+                "se": 6.335135,
+                "median": 52.22
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 48.791896,
+                "se": 6.965563,
+                "median": 39.2324
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 17.12925,
+                "se": 4.352203,
+                "median": 10.063438
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 43.609028,
+                "se": 11.380949,
+                "median": 18.4019
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 7.725592,
+                "se": 1.58764,
+                "median": 5.7387
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 15.90545,
+                "se": 2.914992,
+                "median": 13.609375
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 19.12955,
+                "se": 3.039708,
+                "median": 17.652175
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 40.745054,
+                "se": 8.243431,
+                "median": 32.81415
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 40.965831,
+                "se": 7.852792,
+                "median": 35.16755
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 9.605052,
+                "se": 1.458066,
+                "median": 8.04175
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -4.774355,
+                "se": 1.346907,
+                "median": -5.644638
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 0.942268,
+                "se": 4.131213,
+                "median": -1.033509
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -6.170774,
+                "se": 4.614203,
+                "median": -4.912106
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -3.812309,
+                "se": 4.187438,
+                "median": -4.069583
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -1.358255,
+                "se": 1.928001,
+                "median": -3.306771
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -0.525551,
+                "se": 5.336788,
+                "median": -6.187845
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -5.285733,
+                "se": 0.597067,
+                "median": -4.84462
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": -0.400233,
+                "se": 1.839219,
+                "median": -1.592348
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": -3.931039,
+                "se": 1.701505,
+                "median": -3.428702
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 22.417236,
+                "se": 5.846979,
+                "median": 14.98456
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 8.826443,
+                "se": 4.845661,
+                "median": 2.788532
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": -2.729664,
+                "se": 1.388848,
+                "median": -2.418425
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 4.3845,
+              "df_diff": 5.0,
+              "p_value": 0.000743,
+              "holm_adjusted_p": 0.002972,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleC_h1_landscape_peak_t": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 1542.520811,
+                "se": 46.329954,
+                "median": 1532.208449
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 1487.296214,
+                "se": 64.69749,
+                "median": 1422.936152
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 1432.330875,
+                "se": 52.50526,
+                "median": 1383.493889
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 1276.101906,
+                "se": 92.730779,
+                "median": 1173.873752
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 1832.515142,
+                "se": 110.94277,
+                "median": 1665.695874
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 1560.70489,
+                "se": 94.979229,
+                "median": 1421.151869
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 1376.79363,
+                "se": 91.943978,
+                "median": 1240.857672
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1540.835753,
+                "se": 92.89157,
+                "median": 1449.816237
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 1624.809701,
+                "se": 121.731905,
+                "median": 1450.000081
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 1326.928507,
+                "se": 121.569146,
+                "median": 1110.854252
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 1396.984684,
+                "se": 66.214222,
+                "median": 1311.531894
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 1596.154869,
+                "se": 64.729775,
+                "median": 1524.89734
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 10.953822,
+                "se": 44.734483,
+                "median": 21.075238
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 33.14727,
+                "se": 62.191259,
+                "median": -22.03296
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 76.465072,
+                "se": 61.789049,
+                "median": 59.428336
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -134.812911,
+                "se": 89.318901,
+                "median": -288.530856
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 277.72719,
+                "se": 108.433718,
+                "median": 109.911285
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 114.072913,
+                "se": 84.098121,
+                "median": 0.781892
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -201.087858,
+                "se": 90.909943,
+                "median": -302.787124
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": -23.153135,
+                "se": 90.382852,
+                "median": -111.958029
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 89.306849,
+                "se": 117.612979,
+                "median": -57.913953
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": -228.532862,
+                "se": 117.505895,
+                "median": -390.221534
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": -100.232075,
+                "se": 61.405415,
+                "median": -175.853261
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 15.420064,
+                "se": 64.201648,
+                "median": -66.94329
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 1.4124,
+              "df_diff": 5.0,
+              "p_value": 0.219892,
+              "holm_adjusted_p": 0.219892,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "scaleC_h1_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 13.005208,
+                "se": 0.939543,
+                "median": 12.993675
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 19.760256,
+                "se": 2.592591,
+                "median": 16.10115
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 24.246153,
+                "se": 2.28122,
+                "median": 20.7156
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 22.225886,
+                "se": 2.999674,
+                "median": 17.0756
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 11.50957,
+                "se": 1.93366,
+                "median": 8.254875
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 21.798588,
+                "se": 4.557471,
+                "median": 13.0779
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 6.419999,
+                "se": 0.984598,
+                "median": 5.791338
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 12.568317,
+                "se": 1.936962,
+                "median": 11.769375
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 13.134043,
+                "se": 1.495388,
+                "median": 11.108188
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 29.707258,
+                "se": 4.165877,
+                "median": 31.567188
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 22.328106,
+                "se": 2.800752,
+                "median": 19.506438
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 9.174911,
+                "se": 1.361309,
+                "median": 7.956937
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -1.853886,
+                "se": 0.977003,
+                "median": -1.306877
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": -1.347576,
+                "se": 2.143353,
+                "median": -2.881578
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": -4.794528,
+                "se": 2.194997,
+                "median": -6.740571
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -2.371556,
+                "se": 2.152427,
+                "median": -3.658023
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": -1.475261,
+                "se": 1.147184,
+                "median": -3.095609
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 0.08403,
+                "se": 2.376805,
+                "median": -4.226504
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -4.700855,
+                "se": 0.586127,
+                "median": -5.255577
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 0.326133,
+                "se": 1.621382,
+                "median": -2.56649
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": -1.40737,
+                "se": 0.977605,
+                "median": -2.551656
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 16.77678,
+                "se": 3.490613,
+                "median": 18.770725
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 4.696459,
+                "se": 1.765855,
+                "median": 4.547613
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": -1.715639,
+                "se": 1.256361,
+                "median": -2.633548
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 8.821,
+              "df_diff": 5.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleC_h1_landscape_integral": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 526043.406997,
+                "se": 38468.883918,
+                "median": 486237.094802
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 510290.608116,
+                "se": 35681.699378,
+                "median": 506985.679649
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 550884.040201,
+                "se": 44713.725222,
+                "median": 485841.772518
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 373566.836465,
+                "se": 37721.834548,
+                "median": 381642.254696
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 649722.519227,
+                "se": 46732.306937,
+                "median": 616866.522456
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 473110.932472,
+                "se": 46638.241122,
+                "median": 412199.55669
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 425663.130046,
+                "se": 75101.802444,
+                "median": 337548.274868
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 579769.428017,
+                "se": 51500.12901,
+                "median": 453424.992209
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 519164.236136,
+                "se": 39770.568543,
+                "median": 490221.228685
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 450986.551563,
+                "se": 66494.755901,
+                "median": 393577.837006
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 428739.085649,
+                "se": 27494.655604,
+                "median": 402624.713606
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 550394.03446,
+                "se": 61997.023991,
+                "median": 509619.563292
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 14943.510913,
+                "se": 37996.35272,
+                "median": -17300.54696
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 15501.504873,
+                "se": 37140.825193,
+                "median": 5318.372849
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 76801.685348,
+                "se": 46421.974722,
+                "median": 52810.86443
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -112113.500156,
+                "se": 36753.948456,
+                "median": -110957.559081
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 133730.322812,
+                "se": 46753.83436,
+                "median": 96549.226292
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -20094.461239,
+                "se": 44670.173471,
+                "median": -48435.15362
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -95194.519489,
+                "se": 75232.832076,
+                "median": -184172.178657
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 61838.735808,
+                "se": 51244.121615,
+                "median": -62207.820918
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 7235.114197,
+                "se": 39306.551981,
+                "median": -15078.900863
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": -65147.523124,
+                "se": 65525.643264,
+                "median": -122561.237796
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": -75123.744489,
+                "se": 26709.987206,
+                "median": -85994.043932
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 28935.234697,
+                "se": 62328.533083,
+                "median": -11032.115584
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 2.5011,
+              "df_diff": 5.0,
+              "p_value": 0.030979,
+              "holm_adjusted_p": 0.092937,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "noise_h1_landscape_integral": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": 476213.528878,
+                "se": 34894.797544,
+                "median": 460358.736443
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": 439532.133299,
+                "se": 29559.158939,
+                "median": 409431.925464
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 431750.31315,
+                "se": 34911.906693,
+                "median": 419091.302666
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": 336385.149008,
+                "se": 35741.634192,
+                "median": 328213.891002
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 631186.253483,
+                "se": 46707.974694,
+                "median": 602924.028576
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": 441923.618667,
+                "se": 50178.228116,
+                "median": 391905.416767
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": 414750.974233,
+                "se": 68170.235323,
+                "median": 338512.632431
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 569802.003252,
+                "se": 51989.254776,
+                "median": 452830.100507
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 499772.415347,
+                "se": 40570.555516,
+                "median": 455536.534808
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": 441690.505221,
+                "se": 66520.790356,
+                "median": 382881.758412
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": 406940.131742,
+                "se": 27061.513327,
+                "median": 386564.115037
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 554507.551427,
+                "se": 64607.425667,
+                "median": 509408.907754
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 28,
+                "mean": -8775.751786,
+                "se": 33238.525099,
+                "median": -24279.527213
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 24,
+                "mean": -6518.711434,
+                "se": 31432.139294,
+                "median": -16059.857295
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 25,
+                "mean": 35132.282837,
+                "se": 38230.379701,
+                "median": 6825.322768
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 21,
+                "mean": -87920.51577,
+                "se": 34999.252986,
+                "median": -130609.830806
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 24,
+                "mean": 134517.680167,
+                "se": 46302.714116,
+                "median": 111855.055797
+              },
+              {
+                "cell_type": "NHDF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 23,
+                "mean": -346.467353,
+                "se": 45729.620425,
+                "median": -44504.382562
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.08,
+                "timepoint_label": "0.08h",
+                "n": 22,
+                "mean": -93532.799917,
+                "se": 68469.527938,
+                "median": -171830.896766
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 68505.696935,
+                "se": 51077.279915,
+                "median": -62094.517623
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 26,
+                "mean": 12803.540058,
+                "se": 38629.105098,
+                "median": -20489.1292
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 4.0,
+                "timepoint_label": "4h",
+                "n": 20,
+                "mean": -55316.771312,
+                "se": 64432.057851,
+                "median": -93265.054472
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 8.0,
+                "timepoint_label": "8h",
+                "n": 26,
+                "mean": -60772.243291,
+                "se": 24996.102266,
+                "median": -74673.645011
+              },
+              {
+                "cell_type": "U87",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 22,
+                "mean": 44788.663125,
+                "se": 65469.513532,
+                "median": 1616.84332
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 6,
+              "f_statistic": 2.4773,
+              "df_diff": 5.0,
+              "p_value": 0.032416,
+              "holm_adjusted_p": 0.092937,
+              "significant_at_0.05_holm": false
+            }
+          }
+        },
+        "_note": "Feature list is kuentzelmann/yH2AX's own top-5 by mean importance in step3's corrected all_scales run (Section 13), not a list shared across sources. Holm correction over 5 features within this source/marker. Irradiated rows only (is_control==False)."
+      }
+    },
+    "hahn": {
+      "Mre11": {
+        "features_tested": [
+          "scaleC_h0_landscape_integral",
+          "scaleC_h0_betti_var",
+          "scaleC_h0_persistent_entropy",
+          "scaleC_h0_landscape_peak_t",
+          "scaleC_h1_landscape_peak_t"
+        ],
+        "results": {
+          "scaleC_h0_landscape_integral": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 379095.769439,
+                "se": 57273.008384,
+                "median": 295358.487567
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 475139.034722,
+                "se": 65143.755771,
+                "median": 359570.829843
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 401448.319807,
+                "se": 67468.368655,
+                "median": 324808.515213
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 492123.458917,
+                "se": 90325.869194,
+                "median": 322723.464097
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 372097.907742,
+                "se": 43719.358758,
+                "median": 350574.342579
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 457720.854894,
+                "se": 125097.519428,
+                "median": 295204.129987
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 404178.629381,
+                "se": 48831.425551,
+                "median": 334002.200957
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 259889.3612,
+                "se": 20624.962105,
+                "median": 221855.451932
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 466543.181047,
+                "se": 144940.358171,
+                "median": 263091.934436
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 331724.29084,
+                "se": 54513.661591,
+                "median": 264493.432
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 390577.4181,
+                "se": 63945.464464,
+                "median": 261160.486094
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 203943.813271,
+                "se": 22650.426673,
+                "median": 164939.50108
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 222378.78845,
+                "se": 13662.518967,
+                "median": 214512.354987
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 395410.637547,
+                "se": 54812.953809,
+                "median": 317554.429174
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -40237.443867,
+                "se": 55848.317337,
+                "median": -126346.299542
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 89095.284907,
+                "se": 60825.395968,
+                "median": -42188.885533
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 47222.612201,
+                "se": 63527.796758,
+                "median": -31069.59991
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 130255.680453,
+                "se": 85144.755913,
+                "median": -469.554459
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 13622.438883,
+                "se": 39898.603187,
+                "median": -12606.912406
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 129623.975078,
+                "se": 117579.754832,
+                "median": -25044.010029
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 129924.04683,
+                "se": 42348.567963,
+                "median": 117343.088793
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -161296.507178,
+                "se": 20025.0031,
+                "median": -191844.162153
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 65122.536385,
+                "se": 143199.853556,
+                "median": -141536.752617
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -41744.445837,
+                "se": 53062.15601,
+                "median": -115195.891941
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 17181.778106,
+                "se": 64512.245033,
+                "median": -115575.21431
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -178268.752506,
+                "se": 23432.838586,
+                "median": -209691.63177
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -186374.532881,
+                "se": 15114.606902,
+                "median": -202664.612169
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -26688.261687,
+                "se": 54369.130266,
+                "median": -105896.898914
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 0.8275,
+              "df_diff": 6.0,
+              "p_value": 0.549406,
+              "holm_adjusted_p": 1.0,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "scaleC_h0_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 21341.783008,
+                "se": 2084.326677,
+                "median": 25932.154775
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 23998.83979,
+                "se": 352.270242,
+                "median": 23840.88775
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 23722.146446,
+                "se": 1220.88218,
+                "median": 24807.96195
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 23071.765193,
+                "se": 1251.129275,
+                "median": 24730.767775
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 23848.31541,
+                "se": 872.038388,
+                "median": 25108.954987
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 25363.150182,
+                "se": 1403.225061,
+                "median": 26570.131375
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 25574.700212,
+                "se": 1506.630614,
+                "median": 27721.5969
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 20575.273768,
+                "se": 1561.508452,
+                "median": 23623.59
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 24175.886134,
+                "se": 1137.550529,
+                "median": 25150.639975
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 25796.993259,
+                "se": 304.098894,
+                "median": 25939.352275
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 26330.777537,
+                "se": 276.313764,
+                "median": 26549.263775
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 25095.56635,
+                "se": 256.300812,
+                "median": 25185.149975
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 23504.026141,
+                "se": 742.607906,
+                "median": 24326.510375
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 20218.563799,
+                "se": 1422.396901,
+                "median": 23049.330875
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -632.056095,
+                "se": 2004.651593,
+                "median": 3828.028009
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 644.169639,
+                "se": 181.661227,
+                "median": 504.894514
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -952.3209,
+                "se": 1039.018223,
+                "median": 210.028152
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": -1285.712704,
+                "se": 1032.545573,
+                "median": 235.918312
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": -649.873869,
+                "se": 634.640299,
+                "median": 70.733257
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -395.128462,
+                "se": 1161.596658,
+                "median": 1101.387854
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -2416.931209,
+                "se": 1168.912287,
+                "median": -845.59127
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -1321.718087,
+                "se": 1500.081461,
+                "median": 1657.090908
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1459.042238,
+                "se": 1037.440477,
+                "median": 2794.763457
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 1920.717569,
+                "se": 165.447479,
+                "median": 1873.025107
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 2451.469831,
+                "se": 164.644638,
+                "median": 2493.752668
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 1581.980515,
+                "se": 188.171132,
+                "median": 1672.50147
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 1091.338172,
+                "se": 648.119255,
+                "median": 1641.249337
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -1640.555973,
+                "se": 1364.218364,
+                "median": 1207.662644
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 0.9942,
+              "df_diff": 6.0,
+              "p_value": 0.42949,
+              "holm_adjusted_p": 1.0,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "scaleC_h0_persistent_entropy": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 6.903873,
+                "se": 0.146633,
+                "median": 7.177501
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 7.027046,
+                "se": 0.038549,
+                "median": 7.050902
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 7.007903,
+                "se": 0.099844,
+                "median": 7.115343
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 6.958361,
+                "se": 0.103652,
+                "median": 7.146188
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 7.082835,
+                "se": 0.051103,
+                "median": 7.154469
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 7.056982,
+                "se": 0.184304,
+                "median": 7.27566
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 7.157348,
+                "se": 0.096838,
+                "median": 7.308269
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 6.835487,
+                "se": 0.081644,
+                "median": 6.951506
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 7.0414,
+                "se": 0.112816,
+                "median": 7.176714
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 7.214984,
+                "se": 0.014539,
+                "median": 7.219044
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 7.206743,
+                "se": 0.012572,
+                "median": 7.219025
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 7.150235,
+                "se": 0.020548,
+                "median": 7.166758
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 7.038682,
+                "se": 0.039653,
+                "median": 7.059305
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 6.814581,
+                "se": 0.071119,
+                "median": 6.937291
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -0.00907,
+                "se": 0.14183,
+                "median": 0.27406
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 0.019451,
+                "se": 0.020592,
+                "median": 0.01337
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -0.090161,
+                "se": 0.08773,
+                "median": 0.004485
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": -0.117974,
+                "se": 0.086153,
+                "median": -0.016674
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": -0.003146,
+                "se": 0.031723,
+                "median": 0.032449
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -0.115374,
+                "se": 0.169277,
+                "median": 0.072089
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -0.168098,
+                "se": 0.082099,
+                "median": -0.077157
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -0.072189,
+                "se": 0.077141,
+                "median": 0.057435
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 0.077525,
+                "se": 0.106617,
+                "median": 0.193371
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 0.171634,
+                "se": 0.013639,
+                "median": 0.177686
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 0.163185,
+                "se": 0.008579,
+                "median": 0.165813
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 0.131746,
+                "se": 0.012643,
+                "median": 0.137434
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 0.095656,
+                "se": 0.031899,
+                "median": 0.137486
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -0.090499,
+                "se": 0.066977,
+                "median": 0.034491
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 1.0738,
+              "df_diff": 6.0,
+              "p_value": 0.378459,
+              "holm_adjusted_p": 1.0,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "scaleC_h0_landscape_peak_t": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 580.496173,
+                "se": 38.389741,
+                "median": 517.811417
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 659.609507,
+                "se": 45.332174,
+                "median": 599.373383
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 603.434419,
+                "se": 43.941813,
+                "median": 546.022562
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 656.90261,
+                "se": 56.622818,
+                "median": 586.899428
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 586.973343,
+                "se": 35.625239,
+                "median": 567.900712
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 621.350603,
+                "se": 61.781509,
+                "median": 537.054288
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 614.701901,
+                "se": 36.219863,
+                "median": 597.459885
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 505.616805,
+                "se": 20.043311,
+                "median": 477.775034
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 605.18086,
+                "se": 71.92485,
+                "median": 516.451345
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 550.277688,
+                "se": 41.005146,
+                "median": 510.828242
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 583.311436,
+                "se": 45.257365,
+                "median": 517.793002
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 439.772283,
+                "se": 22.37241,
+                "median": 419.850951
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 468.049829,
+                "se": 15.914467,
+                "median": 473.138795
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 605.763935,
+                "se": 39.80651,
+                "median": 564.34633
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -24.464908,
+                "se": 37.447278,
+                "median": -77.206152
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 75.831027,
+                "se": 42.464337,
+                "median": 14.454972
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 39.902253,
+                "se": 41.218644,
+                "median": -17.840409
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 88.507676,
+                "se": 53.033577,
+                "median": 26.398402
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 20.736988,
+                "se": 32.860737,
+                "median": 11.863678
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 74.444616,
+                "se": 56.039267,
+                "median": 10.73924
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 102.056602,
+                "se": 30.657285,
+                "median": 96.834741
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -100.523149,
+                "se": 19.670403,
+                "median": -123.214537
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 11.617824,
+                "se": 70.832958,
+                "median": -67.255373
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -25.499116,
+                "se": 39.991851,
+                "median": -70.060652
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 7.581145,
+                "se": 45.67964,
+                "median": -61.665326
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -141.568355,
+                "se": 22.709111,
+                "median": -158.739052
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -130.179103,
+                "se": 16.643847,
+                "median": -121.252498
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -0.956995,
+                "se": 39.56773,
+                "median": -46.632536
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 0.8122,
+              "df_diff": 6.0,
+              "p_value": 0.561207,
+              "holm_adjusted_p": 1.0,
+              "significant_at_0.05_holm": false
+            }
+          },
+          "scaleC_h1_landscape_peak_t": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 1355.140449,
+                "se": 107.75029,
+                "median": 1180.83156
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 1380.744697,
+                "se": 110.410108,
+                "median": 1275.86262
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 1578.894824,
+                "se": 149.367589,
+                "median": 1447.29494
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 1421.83135,
+                "se": 118.79639,
+                "median": 1239.560164
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 1444.501915,
+                "se": 80.036179,
+                "median": 1404.914032
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 1635.334055,
+                "se": 163.60208,
+                "median": 1463.278713
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 1569.443965,
+                "se": 117.533057,
+                "median": 1511.995748
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 1378.004327,
+                "se": 39.736076,
+                "median": 1403.914184
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 1267.700068,
+                "se": 78.638424,
+                "median": 1135.50877
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 1108.003803,
+                "se": 31.659673,
+                "median": 1058.716056
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 1231.189487,
+                "se": 59.652072,
+                "median": 1158.949185
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 995.867022,
+                "se": 30.676311,
+                "median": 970.11791
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 1111.465705,
+                "se": 44.707613,
+                "median": 1088.128744
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 1342.351626,
+                "se": 91.913428,
+                "median": 1196.973795
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -20.207283,
+                "se": 106.591865,
+                "median": -200.329601
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 30.519021,
+                "se": 108.928306,
+                "median": -60.129271
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 252.680789,
+                "se": 146.294863,
+                "median": 116.053258
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 89.850188,
+                "se": 115.635619,
+                "median": -84.344264
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 115.080777,
+                "se": 79.894739,
+                "median": 32.821037
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 328.838267,
+                "se": 156.008983,
+                "median": 194.477761
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 303.580529,
+                "se": 107.929656,
+                "median": 215.520022
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 1.25848,
+                "se": 39.547696,
+                "median": 23.557186
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": -94.129856,
+                "se": 77.470354,
+                "median": -234.116001
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -232.732078,
+                "se": 33.874894,
+                "median": -272.543433
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": -109.491231,
+                "se": 61.233883,
+                "median": -167.512131
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -351.467432,
+                "se": 31.80785,
+                "median": -380.840762
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -255.89786,
+                "se": 45.98331,
+                "median": -286.437137
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -35.083244,
+                "se": 92.27237,
+                "median": -179.71756
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 2.6763,
+              "df_diff": 6.0,
+              "p_value": 0.015378,
+              "holm_adjusted_p": 0.07689,
+              "significant_at_0.05_holm": false
+            }
+          }
+        },
+        "_note": "Feature list is hahn/Mre11's own top-5 by mean importance in step3's corrected all_scales run (Section 13), not a list shared across sources. Holm correction over 5 features within this source/marker. Irradiated rows only (is_control==False)."
+      },
+      "yH2AX": {
+        "features_tested": [
+          "scaleC_h0_betti_var",
+          "noise_h0_landscape_integral",
+          "scaleC_h0_landscape_integral",
+          "scaleA_h1_landscape_peak_t_mean",
+          "scaleA_h0_betti_mean_mean"
+        ],
+        "results": {
+          "scaleC_h0_betti_var": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 1709.735669,
+                "se": 301.27345,
+                "median": 1335.914375
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 22903.026708,
+                "se": 148.497788,
+                "median": 22831.73255
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 22846.374465,
+                "se": 200.342028,
+                "median": 22964.233437
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 22955.364296,
+                "se": 168.725706,
+                "median": 22798.1179
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 23738.254486,
+                "se": 201.452911,
+                "median": 23600.705938
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 24887.838697,
+                "se": 257.568722,
+                "median": 24761.76155
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 24078.881185,
+                "se": 193.213049,
+                "median": 24174.614175
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 24337.170918,
+                "se": 234.981662,
+                "median": 24026.673975
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 24563.814048,
+                "se": 232.236322,
+                "median": 24525.7316
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 23867.153908,
+                "se": 247.522574,
+                "median": 23749.9518
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 23292.668046,
+                "se": 275.990029,
+                "median": 23049.3256
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 23392.811457,
+                "se": 172.16999,
+                "median": 23299.8964
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 21366.70576,
+                "se": 705.300788,
+                "median": 22022.963387
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 21290.822967,
+                "se": 565.835671,
+                "median": 21763.620988
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": -17607.750586,
+                "se": 293.443279,
+                "median": -17978.626313
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 462.605824,
+                "se": 350.580436,
+                "median": 587.656656
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -1172.524776,
+                "se": 415.745073,
+                "median": -846.411784
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": -354.439294,
+                "se": 358.312036,
+                "median": -594.982361
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": -2558.83016,
+                "se": 557.172448,
+                "median": -2421.051782
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 2547.754344,
+                "se": 357.660993,
+                "median": 2533.556218
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 3043.747512,
+                "se": 230.594935,
+                "median": 3104.472117
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 3457.201656,
+                "se": 221.208762,
+                "median": 3432.823725
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 3124.079043,
+                "se": 244.550319,
+                "median": 3012.802687
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 2030.125886,
+                "se": 215.149649,
+                "median": 1875.800379
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 2084.07957,
+                "se": 167.779661,
+                "median": 2398.187803
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 2619.360912,
+                "se": 170.850915,
+                "median": 2592.240702
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 1511.698465,
+                "se": 675.094562,
+                "median": 1996.739101
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 1388.485258,
+                "se": 525.8099,
+                "median": 1956.608669
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 210.235,
+              "df_diff": 6.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "noise_h0_landscape_integral": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 1193488.3041,
+                "se": 105805.401428,
+                "median": 999901.69407
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 187978.617533,
+                "se": 14453.599248,
+                "median": 163046.46441
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 184629.582776,
+                "se": 17816.111898,
+                "median": 172330.498458
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 173584.535167,
+                "se": 13466.256529,
+                "median": 157247.819602
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 142308.533507,
+                "se": 10663.099813,
+                "median": 128335.617926
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 153725.206841,
+                "se": 9970.433833,
+                "median": 145927.607763
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 220341.833914,
+                "se": 13008.834981,
+                "median": 213335.685715
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 98599.332382,
+                "se": 4743.858898,
+                "median": 101533.135413
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 182762.505186,
+                "se": 38244.17355,
+                "median": 116426.372707
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 126673.094187,
+                "se": 12193.831247,
+                "median": 111410.221632
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 229352.798105,
+                "se": 23523.669663,
+                "median": 191884.982698
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 110091.686716,
+                "se": 6201.47515,
+                "median": 108313.331639
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 204790.718284,
+                "se": 12494.732721,
+                "median": 188321.828438
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 248096.542591,
+                "se": 16963.609377,
+                "median": 244001.110027
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 842951.605709,
+                "se": 105675.78312,
+                "median": 650361.909177
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": -33024.053964,
+                "se": 17266.585272,
+                "median": -52020.509918
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 29099.513976,
+                "se": 24367.009487,
+                "median": -2702.598345
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": -11357.617497,
+                "se": 21789.708287,
+                "median": -18715.647279
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 81273.727871,
+                "se": 33905.188408,
+                "median": 45404.807372
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -71439.253572,
+                "se": 16293.699113,
+                "median": -93030.712734
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -58949.765444,
+                "se": 14869.183868,
+                "median": -73494.08091
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -187128.223338,
+                "se": 7628.514014,
+                "median": -184574.864405
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": -79746.917787,
+                "se": 38312.247885,
+                "median": -113527.659177
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -119357.288898,
+                "se": 16033.965331,
+                "median": -121338.569184
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": -42744.190504,
+                "se": 26512.812046,
+                "median": -75035.976806
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -180054.084553,
+                "se": 8707.535174,
+                "median": -185569.415372
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -123450.519871,
+                "se": 11459.305128,
+                "median": -138831.703512
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -78181.510335,
+                "se": 18650.161028,
+                "median": -84712.001761
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 50.0811,
+              "df_diff": 6.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleC_h0_landscape_integral": {
+            "residualised_against": "n_localisations",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 1193488.3041,
+                "se": 105805.401428,
+                "median": 999901.69407
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 400152.430664,
+                "se": 30320.591827,
+                "median": 353014.802013
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 418468.268943,
+                "se": 26388.925238,
+                "median": 420266.589987
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 357512.739193,
+                "se": 22414.10952,
+                "median": 342738.481897
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 299219.177095,
+                "se": 22353.222475,
+                "median": 293238.957624
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 239462.742974,
+                "se": 14495.894428,
+                "median": 235410.069104
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 389137.097637,
+                "se": 29337.170795,
+                "median": 346192.305524
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 180804.565914,
+                "se": 13535.529902,
+                "median": 173925.377848
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 307953.820852,
+                "se": 47654.321903,
+                "median": 271571.568484
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 240003.822993,
+                "se": 18674.305388,
+                "median": 226915.56855
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 335891.757347,
+                "se": 24216.986418,
+                "median": 334517.221586
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 194945.83517,
+                "se": 10992.65628,
+                "median": 200219.607664
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": 265376.568681,
+                "se": 18324.442533,
+                "median": 233823.348989
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 281410.660716,
+                "se": 12231.041555,
+                "median": 277615.445194
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 21,
+                "mean": 779727.725974,
+                "se": 105745.377323,
+                "median": 586601.922959
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 46266.845063,
+                "se": 34487.547162,
+                "median": -7418.552959
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 94846.326734,
+                "se": 28967.014014,
+                "median": 84545.430337
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 20295.540635,
+                "se": 24912.989994,
+                "median": 16629.015406
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 19276.13001,
+                "se": 27544.521054,
+                "median": 6234.949618
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -116346.561716,
+                "se": 17474.922759,
+                "median": -126000.822537
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 8308.405242,
+                "se": 30314.128403,
+                "median": -32535.101269
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -202999.042403,
+                "se": 14210.131452,
+                "median": -204874.321327
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": -65117.584059,
+                "se": 48231.970738,
+                "median": -113149.37477
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": -125450.414338,
+                "se": 21089.319064,
+                "median": -145324.990812
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": -41611.343501,
+                "se": 24705.165997,
+                "median": -51022.832021
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -190900.021267,
+                "se": 11141.939562,
+                "median": -199502.001798
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 20,
+                "mean": -138078.296368,
+                "se": 19030.036229,
+                "median": -166853.494108
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -121136.753961,
+                "se": 12905.926648,
+                "median": -127067.174659
+              }
+            ],
+            "interaction_f_test": {
+              "n": 284,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 35.5572,
+              "df_diff": 6.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleA_h1_landscape_peak_t_mean": {
+            "residualised_against": "n_clusters",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 97.726429,
+                "se": 2.373828,
+                "median": 100.662384
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 97.107624,
+                "se": 1.781139,
+                "median": 98.713983
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 94.610355,
+                "se": 2.000507,
+                "median": 95.014546
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 87.458942,
+                "se": 2.021154,
+                "median": 88.236186
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 19,
+                "mean": 57.20379,
+                "se": 3.193699,
+                "median": 58.417085
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 70.171874,
+                "se": 7.298573,
+                "median": 74.434673
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 96.372869,
+                "se": 2.659763,
+                "median": 99.246231
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 102.264125,
+                "se": 2.222599,
+                "median": 100.690955
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 94.902991,
+                "se": 1.294356,
+                "median": 95.911543
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 83.585684,
+                "se": 2.763954,
+                "median": 83.752094
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 83.204217,
+                "se": 3.969872,
+                "median": 77.575377
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 15,
+                "mean": 92.099386,
+                "se": 7.519383,
+                "median": 92.336683
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 16,
+                "mean": 88.800027,
+                "se": 7.050176,
+                "median": 90.452261
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 9.031458,
+                "se": 2.350858,
+                "median": 11.939365
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 7.473842,
+                "se": 1.840212,
+                "median": 9.133253
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 5.618115,
+                "se": 2.048159,
+                "median": 5.89146
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": -2.820838,
+                "se": 2.032208,
+                "median": -2.748688
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 19,
+                "mean": -31.146734,
+                "se": 3.209573,
+                "median": -29.154936
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -17.333737,
+                "se": 7.31123,
+                "median": -12.92604
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 8.702343,
+                "se": 2.643988,
+                "median": 11.734583
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 14.293112,
+                "se": 2.245042,
+                "median": 12.394449
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 6.645728,
+                "se": 1.312129,
+                "median": 7.947093
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": -4.36129,
+                "se": 2.801449,
+                "median": -4.240126
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -4.543175,
+                "se": 3.979482,
+                "median": -10.399348
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 15,
+                "mean": 4.885581,
+                "se": 7.510802,
+                "median": 5.126904
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 16,
+                "mean": 1.54874,
+                "se": 7.051511,
+                "median": 3.302855
+              }
+            ],
+            "interaction_f_test": {
+              "n": 253,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 8.7455,
+              "df_diff": 5.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          },
+          "scaleA_h0_betti_mean_mean": {
+            "residualised_against": "n_clusters",
+            "trajectory_raw": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 11.480272,
+                "se": 0.659051,
+                "median": 11.129848
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 14.436759,
+                "se": 0.542768,
+                "median": 14.522029
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 13.548669,
+                "se": 0.734901,
+                "median": 13.162742
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 14.664598,
+                "se": 0.519846,
+                "median": 15.049459
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 19,
+                "mean": 6.939498,
+                "se": 0.806362,
+                "median": 5.798056
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": 8.332307,
+                "se": 0.978783,
+                "median": 6.75
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": 8.703952,
+                "se": 0.55312,
+                "median": 8.504091
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 9.985913,
+                "se": 0.612083,
+                "median": 9.630909
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 12.459455,
+                "se": 0.444098,
+                "median": 12.570006
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": 8.091918,
+                "se": 0.669192,
+                "median": 7.082833
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": 7.230593,
+                "se": 0.429412,
+                "median": 6.586
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 15,
+                "mean": 10.552533,
+                "se": 1.277949,
+                "median": 7.818
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 16,
+                "mean": 8.882511,
+                "se": 1.066869,
+                "median": 7.79875
+              }
+            ],
+            "trajectory_residualised": [
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 20,
+                "mean": 0.38933,
+                "se": 0.486242,
+                "median": 0.148168
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 1.800983,
+                "se": 0.620535,
+                "median": 2.046329
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 21,
+                "mean": 1.968565,
+                "se": 0.677837,
+                "median": 1.359143
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 20,
+                "mean": 0.965817,
+                "se": 0.792225,
+                "median": 1.435122
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 19,
+                "mean": -3.584648,
+                "se": 0.861663,
+                "median": -4.750525
+              },
+              {
+                "cell_type": "HGF",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 20,
+                "mean": -0.801513,
+                "se": 1.017231,
+                "median": -2.090447
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.16,
+                "timepoint_label": "0.16h",
+                "n": 19,
+                "mean": -0.70124,
+                "se": 0.500007,
+                "median": -1.412698
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 0.5,
+                "timepoint_label": "0.5h",
+                "n": 23,
+                "mean": 0.086262,
+                "se": 0.552843,
+                "median": 0.089769
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 1.0,
+                "timepoint_label": "1h",
+                "n": 20,
+                "mean": 2.088774,
+                "se": 0.45453,
+                "median": 1.913712
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 2.0,
+                "timepoint_label": "2h",
+                "n": 19,
+                "mean": -1.768176,
+                "se": 0.719469,
+                "median": -2.910903
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 3.0,
+                "timepoint_label": "3h",
+                "n": 21,
+                "mean": -2.301085,
+                "se": 0.455062,
+                "median": -2.968575
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 24.0,
+                "timepoint_label": "24h",
+                "n": 15,
+                "mean": 1.898887,
+                "se": 1.284285,
+                "median": -1.127062
+              },
+              {
+                "cell_type": "MCF7",
+                "timepoint_h": 48.0,
+                "timepoint_label": "48h",
+                "n": 16,
+                "mean": 0.167187,
+                "se": 1.078722,
+                "median": -0.872793
+              }
+            ],
+            "interaction_f_test": {
+              "n": 253,
+              "n_groups": 2,
+              "n_timepoints": 7,
+              "f_statistic": 9.6286,
+              "df_diff": 5.0,
+              "p_value": 0.0,
+              "holm_adjusted_p": 0.0,
+              "significant_at_0.05_holm": true
+            }
+          }
+        },
+        "_note": "Feature list is hahn/yH2AX's own top-5 by mean importance in step3's corrected all_scales run (Section 13), not a list shared across sources. Holm correction over 5 features within this source/marker. Irradiated rows only (is_control==False)."
+      }
+    },
+    "_interpretation": "Tests whether the cell-line gap in each stratum's own leading classification feature(s) is constant across the repair timecourse or changes shape. A significant interaction after Holm correction means step3's classification signal for that feature is not a flat offset -- compare trajectory_residualised against AP2's own K\u00fcntzelmann finding (closed NHDF loop vs. open U87 loop by 24h) for the two features this project shares with AP2's design."
+  },
+  "probe2_kuentzelmann_yH2AX_flagged_timepoints": {
+    "features_tested": [
+      "noise_h1_betti_var",
+      "scaleC_h1_landscape_peak_t",
+      "scaleC_h1_betti_var",
+      "scaleC_h1_landscape_integral",
+      "noise_h1_landscape_integral"
+    ],
+    "flagged_timepoints": [
+      "1h",
+      "4h"
+    ],
+    "results": {
+      "noise_h1_betti_var": {
+        "residualised_against": "n_localisations",
+        "trajectory_all_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 28,
+            "mean": -4.774355,
+            "se": 1.346907,
+            "median": -5.644638
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 24,
+            "mean": 0.942268,
+            "se": 4.131213,
+            "median": -1.033509
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": -6.170774,
+            "se": 4.614203,
+            "median": -4.912106
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -3.812309,
+            "se": 4.187438,
+            "median": -4.069583
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 24,
+            "mean": -1.358255,
+            "se": 1.928001,
+            "median": -3.306771
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 23,
+            "mean": -0.525551,
+            "se": 5.336788,
+            "median": -6.187845
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 22,
+            "mean": -5.285733,
+            "se": 0.597067,
+            "median": -4.84462
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 23,
+            "mean": -0.400233,
+            "se": 1.839219,
+            "median": -1.592348
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": -3.931039,
+            "se": 1.701505,
+            "median": -3.428702
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": 22.417236,
+            "se": 5.846979,
+            "median": 14.98456
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 26,
+            "mean": 8.826443,
+            "se": 4.845661,
+            "median": 2.788532
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 22,
+            "mean": -2.729664,
+            "se": 1.388848,
+            "median": -2.418425
+          }
+        ],
+        "trajectory_at_flagged_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": -6.170774,
+            "se": 4.614203,
+            "median": -4.912106
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -3.812309,
+            "se": 4.187438,
+            "median": -4.069583
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": -3.931039,
+            "se": 1.701505,
+            "median": -3.428702
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": 22.417236,
+            "se": 5.846979,
+            "median": 14.98456
+          }
+        ],
+        "interaction_f_test": {
+          "n": 284,
+          "n_groups": 2,
+          "n_timepoints": 6,
+          "f_statistic": 4.3845,
+          "df_diff": 5.0,
+          "p_value": 0.000743,
+          "holm_adjusted_p": 0.002972,
+          "significant_at_0.05_holm": true
+        }
+      },
+      "scaleC_h1_landscape_peak_t": {
+        "residualised_against": "n_localisations",
+        "trajectory_all_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 28,
+            "mean": 10.953822,
+            "se": 44.734483,
+            "median": 21.075238
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 24,
+            "mean": 33.14727,
+            "se": 62.191259,
+            "median": -22.03296
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 76.465072,
+            "se": 61.789049,
+            "median": 59.428336
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -134.812911,
+            "se": 89.318901,
+            "median": -288.530856
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 24,
+            "mean": 277.72719,
+            "se": 108.433718,
+            "median": 109.911285
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 23,
+            "mean": 114.072913,
+            "se": 84.098121,
+            "median": 0.781892
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 22,
+            "mean": -201.087858,
+            "se": 90.909943,
+            "median": -302.787124
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 23,
+            "mean": -23.153135,
+            "se": 90.382852,
+            "median": -111.958029
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 89.306849,
+            "se": 117.612979,
+            "median": -57.913953
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -228.532862,
+            "se": 117.505895,
+            "median": -390.221534
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 26,
+            "mean": -100.232075,
+            "se": 61.405415,
+            "median": -175.853261
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 22,
+            "mean": 15.420064,
+            "se": 64.201648,
+            "median": -66.94329
+          }
+        ],
+        "trajectory_at_flagged_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 76.465072,
+            "se": 61.789049,
+            "median": 59.428336
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -134.812911,
+            "se": 89.318901,
+            "median": -288.530856
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 89.306849,
+            "se": 117.612979,
+            "median": -57.913953
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -228.532862,
+            "se": 117.505895,
+            "median": -390.221534
+          }
+        ],
+        "interaction_f_test": {
+          "n": 284,
+          "n_groups": 2,
+          "n_timepoints": 6,
+          "f_statistic": 1.4124,
+          "df_diff": 5.0,
+          "p_value": 0.219892,
+          "holm_adjusted_p": 0.219892,
+          "significant_at_0.05_holm": false
+        }
+      },
+      "scaleC_h1_betti_var": {
+        "residualised_against": "n_localisations",
+        "trajectory_all_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 28,
+            "mean": -1.853886,
+            "se": 0.977003,
+            "median": -1.306877
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 24,
+            "mean": -1.347576,
+            "se": 2.143353,
+            "median": -2.881578
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": -4.794528,
+            "se": 2.194997,
+            "median": -6.740571
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -2.371556,
+            "se": 2.152427,
+            "median": -3.658023
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 24,
+            "mean": -1.475261,
+            "se": 1.147184,
+            "median": -3.095609
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 23,
+            "mean": 0.08403,
+            "se": 2.376805,
+            "median": -4.226504
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 22,
+            "mean": -4.700855,
+            "se": 0.586127,
+            "median": -5.255577
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 23,
+            "mean": 0.326133,
+            "se": 1.621382,
+            "median": -2.56649
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": -1.40737,
+            "se": 0.977605,
+            "median": -2.551656
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": 16.77678,
+            "se": 3.490613,
+            "median": 18.770725
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 26,
+            "mean": 4.696459,
+            "se": 1.765855,
+            "median": 4.547613
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 22,
+            "mean": -1.715639,
+            "se": 1.256361,
+            "median": -2.633548
+          }
+        ],
+        "trajectory_at_flagged_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": -4.794528,
+            "se": 2.194997,
+            "median": -6.740571
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -2.371556,
+            "se": 2.152427,
+            "median": -3.658023
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": -1.40737,
+            "se": 0.977605,
+            "median": -2.551656
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": 16.77678,
+            "se": 3.490613,
+            "median": 18.770725
+          }
+        ],
+        "interaction_f_test": {
+          "n": 284,
+          "n_groups": 2,
+          "n_timepoints": 6,
+          "f_statistic": 8.821,
+          "df_diff": 5.0,
+          "p_value": 0.0,
+          "holm_adjusted_p": 0.0,
+          "significant_at_0.05_holm": true
+        }
+      },
+      "scaleC_h1_landscape_integral": {
+        "residualised_against": "n_localisations",
+        "trajectory_all_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 28,
+            "mean": 14943.510913,
+            "se": 37996.35272,
+            "median": -17300.54696
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 24,
+            "mean": 15501.504873,
+            "se": 37140.825193,
+            "median": 5318.372849
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 76801.685348,
+            "se": 46421.974722,
+            "median": 52810.86443
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -112113.500156,
+            "se": 36753.948456,
+            "median": -110957.559081
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 24,
+            "mean": 133730.322812,
+            "se": 46753.83436,
+            "median": 96549.226292
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 23,
+            "mean": -20094.461239,
+            "se": 44670.173471,
+            "median": -48435.15362
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 22,
+            "mean": -95194.519489,
+            "se": 75232.832076,
+            "median": -184172.178657
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 23,
+            "mean": 61838.735808,
+            "se": 51244.121615,
+            "median": -62207.820918
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 7235.114197,
+            "se": 39306.551981,
+            "median": -15078.900863
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -65147.523124,
+            "se": 65525.643264,
+            "median": -122561.237796
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 26,
+            "mean": -75123.744489,
+            "se": 26709.987206,
+            "median": -85994.043932
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 22,
+            "mean": 28935.234697,
+            "se": 62328.533083,
+            "median": -11032.115584
+          }
+        ],
+        "trajectory_at_flagged_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 76801.685348,
+            "se": 46421.974722,
+            "median": 52810.86443
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -112113.500156,
+            "se": 36753.948456,
+            "median": -110957.559081
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 7235.114197,
+            "se": 39306.551981,
+            "median": -15078.900863
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -65147.523124,
+            "se": 65525.643264,
+            "median": -122561.237796
+          }
+        ],
+        "interaction_f_test": {
+          "n": 284,
+          "n_groups": 2,
+          "n_timepoints": 6,
+          "f_statistic": 2.5011,
+          "df_diff": 5.0,
+          "p_value": 0.030979,
+          "holm_adjusted_p": 0.092937,
+          "significant_at_0.05_holm": false
+        }
+      },
+      "noise_h1_landscape_integral": {
+        "residualised_against": "n_localisations",
+        "trajectory_all_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 28,
+            "mean": -8775.751786,
+            "se": 33238.525099,
+            "median": -24279.527213
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 24,
+            "mean": -6518.711434,
+            "se": 31432.139294,
+            "median": -16059.857295
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 35132.282837,
+            "se": 38230.379701,
+            "median": 6825.322768
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -87920.51577,
+            "se": 34999.252986,
+            "median": -130609.830806
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 24,
+            "mean": 134517.680167,
+            "se": 46302.714116,
+            "median": 111855.055797
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 23,
+            "mean": -346.467353,
+            "se": 45729.620425,
+            "median": -44504.382562
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.08,
+            "timepoint_label": "0.08h",
+            "n": 22,
+            "mean": -93532.799917,
+            "se": 68469.527938,
+            "median": -171830.896766
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 0.5,
+            "timepoint_label": "0.5h",
+            "n": 23,
+            "mean": 68505.696935,
+            "se": 51077.279915,
+            "median": -62094.517623
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 12803.540058,
+            "se": 38629.105098,
+            "median": -20489.1292
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -55316.771312,
+            "se": 64432.057851,
+            "median": -93265.054472
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 8.0,
+            "timepoint_label": "8h",
+            "n": 26,
+            "mean": -60772.243291,
+            "se": 24996.102266,
+            "median": -74673.645011
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 24.0,
+            "timepoint_label": "24h",
+            "n": 22,
+            "mean": 44788.663125,
+            "se": 65469.513532,
+            "median": 1616.84332
+          }
+        ],
+        "trajectory_at_flagged_timepoints": [
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 25,
+            "mean": 35132.282837,
+            "se": 38230.379701,
+            "median": 6825.322768
+          },
+          {
+            "cell_type": "NHDF",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 21,
+            "mean": -87920.51577,
+            "se": 34999.252986,
+            "median": -130609.830806
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 1.0,
+            "timepoint_label": "1h",
+            "n": 26,
+            "mean": 12803.540058,
+            "se": 38629.105098,
+            "median": -20489.1292
+          },
+          {
+            "cell_type": "U87",
+            "timepoint_h": 4.0,
+            "timepoint_label": "4h",
+            "n": 20,
+            "mean": -55316.771312,
+            "se": 64432.057851,
+            "median": -93265.054472
+          }
+        ],
+        "interaction_f_test": {
+          "n": 284,
+          "n_groups": 2,
+          "n_timepoints": 6,
+          "f_statistic": 2.4773,
+          "df_diff": 5.0,
+          "p_value": 0.032416,
+          "holm_adjusted_p": 0.092937,
+          "significant_at_0.05_holm": false
+        }
+      }
+    },
+    "_note": "Holm correction over 5 features within kuentzelmann/yH2AX. Direct follow-up to step2 (1h/4h quasi-complete separation on cluster presence), step3 (yH2AX carries a real count-mediated classification component 53BP1 doesn't), and step4 (dropping 4h costs more accuracy than any other timepoint tested project-wide) -- see Section 13.",
+    "_interpretation": "If the interaction is significant and the flagged-timepoint trajectory shows the cell-line gap widening or reversing specifically at 4h, that would tie the count-mediated signal step3 found to a specific point in the repair timecourse rather than leaving it as a pooled classification result. If not, the three-script convergence on this stratum reflects something about its data structure (sample size, variance) rather than a specific temporal event at 4h -- worth stating either way, not just if it confirms the flagged-timepoint hypothesis."
+  }
+}

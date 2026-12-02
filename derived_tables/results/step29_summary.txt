@@ -1,0 +1,33 @@
+step29_position_stability: positions of the smooth lasso under subsampling of the nuclei
+==========================================================================================
+
+500 subsamples, fraction 0.8 of the nuclei per timepoint and class, one cross-validation seed (42);
+position of a subsample = median of its selected positions (nm); departure = position minus the median of the other timepoints; shift supported when the 95% interval excludes zero.
+
+hahn/Mre11/scaleC_h0/lambda1  (grid 0.0 to 714.4 nm, step 2.39 nm)
+    0.16h n  79  signal in 1.0  position [714.4, 714.4, 714.4, 714.4, 714.4]  published core [714.4]  within 2 steps 0.998  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) [714.4]  departure +0 [+0, +2] not supported
+     0.5h n  83  signal in 1.0  position [704.9, 714.4, 714.4, 714.4, 714.4]  published core [714.4]  within 2 steps 0.836  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) [714.4]  departure +0 [-10, +0] not supported
+       1h n  78  signal in 1.0  position [714.4, 714.4, 714.4, 714.4, 714.4]  published core [714.4]  within 2 steps 0.99  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) [714.4]  departure +0 [+0, +1] not supported
+      24h n  80  signal in 1.0  position [714.4, 714.4, 714.4, 714.4, 714.4]  published core [714.4]  within 2 steps 1.0  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) [714.4]  departure +0 [+0, +2] not supported
+       2h n  75  signal in 0.72  position [678.6, 709.6, 714.4, 714.4, 714.4]  published core []  within 2 steps None  seeds (step 11) range 4.8 nm  stable (freq >= 0.6) []  departure +0 [-36, +0] not supported
+       3h n  75  signal in 1.0  position [611.6, 705.7, 714.4, 714.4, 714.4]  published core []  within 2 steps None  seeds (step 11) range 4.8 nm  stable (freq >= 0.6) []  departure +0 [-101, +0] not supported
+      48h n  80  signal in 0.936  position [593.4, 714.4, 714.4, 714.4, 714.4]  published core [714.4]  within 2 steps 0.925  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) [714.4]  departure +0 [-121, +0] not supported
+
+kuentzelmann/yH2AX/scaleC_h1/lambda1  (grid 0.0 to 2076.1 nm, step 6.94 nm)
+    0.08h n  50  signal in 0.738  position [1758.1, 1819.2, 1840.0, 1951.1, 2076.1]  published core [1826.2, 1937.2]  within 2 steps 0.057  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) []  departure +288 [-19, +722] not supported
+     0.5h n  47  signal in 0.216  position [1062.4, 1798.4, 1923.4, 1951.1, 2071.4]  published core [1923.4]  within 2 steps 0.204  seeds (step 11) range 430.5 nm  stable (freq >= 0.6) []  departure +213 [-680, +540] not supported
+       1h n  51  signal in 0.276  position [1058.4, 1090.1, 1319.3, 1513.7, 1945.2]  published core [1083.2, 1319.3, 1895.6]  within 2 steps 0.058  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) []  departure -438 [-877, +194] not supported
+      24h n  45  signal in 0.074  position too few subsamples with signal  published core [1853.9]  within 2 steps 0.324  seeds (step 11) range 229.1 nm  stable (freq >= 0.6) []
+       4h n  41  signal in 0.0  position too few subsamples with signal  published core []  within 2 steps None  seeds (step 11) range None nm  stable (freq >= 0.6) []
+       8h n  50  signal in 0.776  position [1367.9, 1506.7, 1534.5, 1576.2, 1755.5]  published core [1534.5]  within 2 steps 0.374  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) []  departure -201 [-475, +213] not supported
+   control n  42  signal in 0.0  position too few subsamples with signal  published core [1201.2]  within 2 steps None  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) []
+
+hahn/yH2AX/noise_h1/lambda2  (grid 0.0 to 1303.3 nm, step 4.36 nm)
+    0.16h n  79  signal in 1.0  position [1015.6, 1211.8, 1246.6, 1248.8, 1255.3]  published core [1246.6]  within 2 steps 0.586  seeds (step 11) range 231.0 nm  stable (freq >= 0.6) []  departure +121 [-97, +161] not supported
+     0.5h n  83  signal in 1.0  position [1072.3, 1087.5, 1100.6, 1111.5, 1121.4]  published core [1102.8]  within 2 steps 0.436  seeds (step 11) range 2.2 nm  stable (freq >= 0.6) []  departure -41 [-96, +13] not supported
+       1h n  78  signal in 0.996  position [1095.0, 1107.1, 1111.5, 1111.5, 1128.9]  published core [1111.5]  within 2 steps 0.799  seeds (step 11) range 2.2 nm  stable (freq >= 0.6) []  departure -30 [-78, +32] not supported
+      24h n  80  signal in 1.0  position [1138.7, 1168.2, 1172.5, 1172.5, 1176.9]  published core [1172.5]  within 2 steps 0.82  seeds (step 11) range 30.5 nm  stable (freq >= 0.6) [1172.5]  departure +59 [+4, +92] SUPPORTED
+       2h n  75  signal in 1.0  position [1041.8, 1054.8, 1072.3, 1094.1, 1159.5]  published core [1081.0]  within 2 steps 0.182  seeds (step 11) range 30.5 nm  stable (freq >= 0.6) []  departure -70 [-120, +26] not supported
+       3h n  75  signal in 1.0  position [793.3, 839.1, 963.3, 1000.4, 1194.3]  published core [797.7]  within 2 steps 0.142  seeds (step 11) range 222.3 nm  stable (freq >= 0.6) []  departure -176 [-365, +57] not supported
+      48h n  80  signal in 0.996  position [1198.7, 1216.1, 1224.8, 1233.6, 1246.6]  published core [1224.8]  within 2 steps 0.43  seeds (step 11) range 0.0 nm  stable (freq >= 0.6) []  departure +113 [+70, +152] SUPPORTED
+

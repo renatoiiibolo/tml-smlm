@@ -1,0 +1,66 @@
+step26_count_adjustment_sensitivity: summary
+======================================================================
+
+Linear variant against step 7: {'largest_difference_observed': 0.0, 'largest_difference_p': 0.0}
+
+Rank correlation of the distances with the count difference, raw and after each adjustment
+  A kuentzelmann/53BP1: raw 0.1697; after linear 0.0071, log -0.0083, sqrt 0.0022, quadratic 0.004
+  A kuentzelmann/yH2AX: raw 0.2217; after linear 0.0125, log -0.0161, sqrt -0.01, quadratic -0.0066
+  A hahn/Mre11: raw 0.1648; after linear 0.022, log -0.0581, sqrt -0.0114, quadratic 0.0029
+  A hahn/yH2AX: raw 0.1756; after linear 0.0176, log -0.0791, sqrt -0.0289, quadratic -0.0185
+  B kuentzelmann/NHDF/53BP1: raw 0.1343; after linear 0.0164, log 0.0025, sqrt 0.0119, quadratic 0.0163
+  B kuentzelmann/NHDF/yH2AX: raw 0.2836; after linear 0.0277, log -0.0131, sqrt -0.0023, quadratic -0.0083
+  B kuentzelmann/U87/53BP1: raw 0.1919; after linear 0.0155, log 0.0172, sqrt 0.006, quadratic 0.0146
+  B kuentzelmann/U87/yH2AX: raw 0.2543; after linear 0.0588, log 0.0124, sqrt 0.0127, quadratic 0.0311
+  B hahn/HGF/Mre11: raw 0.1591; after linear -0.0141, log -0.0508, sqrt -0.0405, quadratic -0.0155
+  B hahn/HGF/yH2AX: raw 0.2101; after linear 0.0329, log -0.0952, sqrt -0.0315, quadratic -0.0299
+  B hahn/MCF7/Mre11: raw 0.2057; after linear -0.014, log -0.0354, sqrt -0.0347, quadratic -0.0172
+  B hahn/MCF7/yH2AX: raw 0.0975; after linear 0.0125, log -0.0019, sqrt 0.0046, quadratic 0.0002
+
+Section A: T1 p-values of the population-shape test, by adjustment
+  kuentzelmann/53BP1: linear 0.8462, log 1, sqrt 1, quadratic 0.8462
+  kuentzelmann/yH2AX: linear 0.1359, log 0.2957, sqrt 0.1568, quadratic 0.1259
+  hahn/Mre11: linear 0.000999, log 0.6743, sqrt 0.000999, quadratic 0.000999
+  hahn/yH2AX: linear 0.1159, log 0.006993, sqrt 0.003996, quadratic 0.1568
+
+Section B: timepoints surviving Holm correction against the unirradiated nuclei
+  kuentzelmann/NHDF/53BP1 linear: []
+  kuentzelmann/NHDF/53BP1 log: []
+  kuentzelmann/NHDF/53BP1 sqrt: []
+  kuentzelmann/NHDF/53BP1 quadratic: []
+  kuentzelmann/NHDF/53BP1 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.08h': 0.0, '0.5h': 0.0, '1h': 0.035, '24h': 0.0, '4h': 0.0, '8h': 0.0}
+  kuentzelmann/NHDF/yH2AX linear: []
+  kuentzelmann/NHDF/yH2AX log: []
+  kuentzelmann/NHDF/yH2AX sqrt: []
+  kuentzelmann/NHDF/yH2AX quadratic: []
+  kuentzelmann/NHDF/yH2AX 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.08h': 0.0, '0.5h': 0.0, '1h': 0.0, '24h': 0.0, '4h': 0.0, '8h': 0.0}
+  kuentzelmann/U87/53BP1 linear: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/53BP1 log: ['0.5h', '4h']
+  kuentzelmann/U87/53BP1 sqrt: ['0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/53BP1 quadratic: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/U87/53BP1 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.08h': 0.97, '0.5h': 0.98, '1h': 0.97, '24h': 0.9, '4h': 0.965, '8h': 0.96}
+  kuentzelmann/U87/yH2AX linear: ['4h']
+  kuentzelmann/U87/yH2AX log: ['4h']
+  kuentzelmann/U87/yH2AX sqrt: ['4h']
+  kuentzelmann/U87/yH2AX quadratic: ['4h']
+  kuentzelmann/U87/yH2AX 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.08h': 0.005, '0.5h': 0.005, '1h': 0.025, '24h': 0.115, '4h': 0.715, '8h': 0.195}
+  hahn/HGF/Mre11 linear: []
+  hahn/HGF/Mre11 log: []
+  hahn/HGF/Mre11 sqrt: []
+  hahn/HGF/Mre11 quadratic: []
+  hahn/HGF/Mre11 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.16h': 0.0, '0.5h': 0.005, '1h': 0.0, '24h': 0.0, '2h': 0.0, '3h': 0.0, '48h': 0.0}
+  hahn/HGF/yH2AX linear: ['0.16h']
+  hahn/HGF/yH2AX log: []
+  hahn/HGF/yH2AX sqrt: ['0.16h']
+  hahn/HGF/yH2AX quadratic: ['0.16h']
+  hahn/HGF/yH2AX 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.16h': 0.6, '0.5h': 0.0, '1h': 0.0, '24h': 0.0, '2h': 0.0, '3h': 0.0, '48h': 0.0}
+  hahn/MCF7/Mre11 linear: []
+  hahn/MCF7/Mre11 log: []
+  hahn/MCF7/Mre11 sqrt: []
+  hahn/MCF7/Mre11 quadratic: []
+  hahn/MCF7/Mre11 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.16h': 0.0, '0.5h': 0.0, '1h': 0.0, '24h': 0.0, '2h': 0.0, '3h': 0.105, '48h': 0.0}
+  hahn/MCF7/yH2AX linear: []
+  hahn/MCF7/yH2AX log: []
+  hahn/MCF7/yH2AX sqrt: []
+  hahn/MCF7/yH2AX quadratic: []
+  hahn/MCF7/yH2AX 80% of the unirradiated nuclei, 200 draws, share surviving: {'0.16h': 0.0, '0.5h': 0.0, '1h': 0.0, '24h': 0.0, '2h': 0.015, '3h': 0.0, '48h': 0.02}

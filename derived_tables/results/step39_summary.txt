@@ -1,0 +1,40 @@
+step39_ripley_k_comparison: the 82 tests of step 27g with the L(r) - r curve of Ripley's K in place of the persistence diagram
+====================================================================================================
+999 permutations; 50 radii from 20 to 1,000 nm; border correction in the convex hull; 0.0001 of the curve entries carried forward; ten-bin call as in step 27g (state of the count null: IN*).
+
+Tests compared: 82; same call: 67 (0.817); called with the Wasserstein energy test: 46; called with K: 47; rank correlation of the ten-bin p-values: 0.683.
+
+Called by the diagrams only (7):
+  A/hahn/Mre11/0.16h: p diagrams 0.001, p K 0.108
+  A/kuentzelmann/53BP1/1h: p diagrams 0.034, p K 0.346
+  A/kuentzelmann/53BP1/8h: p diagrams 0.001, p K 0.191
+  A/kuentzelmann/yH2AX/0.08h: p diagrams 0.001, p K 0.623
+  A/kuentzelmann/yH2AX/0.5h: p diagrams 0.022, p K 0.373
+  B/hahn/MCF7/Mre11/0.16h: p diagrams 0.001, p K 0.228
+  B/kuentzelmann/NHDF/yH2AX/4h: p diagrams 0.005, p K 0.124
+
+Called by K only (8):
+  A/hahn/yH2AX/2h: p diagrams 0.068, p K 0.002
+  A/kuentzelmann/53BP1/4h: p diagrams 0.135, p K 0.001
+  A/kuentzelmann/yH2AX/24h: p diagrams 0.110, p K 0.015
+  B/hahn/HGF/yH2AX/24h: p diagrams 0.229, p K 0.021
+  B/hahn/MCF7/Mre11/0.5h: p diagrams 0.081, p K 0.004
+  B/hahn/MCF7/yH2AX/0.5h: p diagrams 0.085, p K 0.001
+  B/kuentzelmann/NHDF/yH2AX/0.08h: p diagrams 0.132, p K 0.002
+  B/kuentzelmann/NHDF/yH2AX/1h: p diagrams 0.196, p K 0.011
+
+Holm survivors, section B (ten bins), K / diagrams:
+  kuentzelmann/NHDF/53BP1: ['0.08h', '0.5h', '1h', '24h', '4h', '8h'] / ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+  kuentzelmann/NHDF/yH2AX: ['0.08h', '1h', '8h'] / ['4h', '8h']
+  kuentzelmann/U87/53BP1: [] / []
+  kuentzelmann/U87/yH2AX: [] / []
+  hahn/HGF/Mre11: [] / []
+  hahn/HGF/yH2AX: ['0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.5h', '1h', '2h', '3h', '48h']
+  hahn/MCF7/Mre11: ['0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.16h', '1h', '24h', '2h', '3h', '48h']
+  hahn/MCF7/yH2AX: ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.16h', '1h', '24h', '2h', '3h', '48h']
+
+p < 0.05 per timepoint, section A (ten bins, identified), K / diagrams:
+  hahn/Mre11: ['0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.16h', '0.5h', '1h', '24h', '2h', '3h', '48h']
+  hahn/yH2AX: ['0.5h', '1h', '24h', '2h', '3h', '48h'] / ['0.5h', '1h', '24h', '3h', '48h']
+  kuentzelmann/53BP1: ['0.08h', '4h'] / ['0.08h', '1h', '8h']
+  kuentzelmann/yH2AX: ['1h', '24h', '8h'] / ['0.08h', '0.5h', '1h', '8h']

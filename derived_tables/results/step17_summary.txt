@@ -1,0 +1,21 @@
+step17_sparse_localization_shape_diagnostic -- summary
+======================================================================
+
+hahn/Mre11/scaleC_h0/lambda1: n_active=1 n_blocks=1 norm_range=0.0 hoyer=None
+    -> flat / piecewise-constant-like within its largest active block (favors a true L1-fusion penalty)
+    [L1-fusion, same lambda] converged=False n_active=5 (vs. L2's 1) jaccard_vs_L2=0.2 ||beta_l1-beta_l2||=0.000663 (rel=0.894449)
+      -> ambiguous -- neither pattern clearly dominates
+    [L1-fusion, sparsity-matched] mult=2e+03 converged=True n_active=0 (target 1, gap=1, clean_match=True) jaccard_vs_L2=0.0 ||beta_l1-beta_l2||=0.000741 (rel=1.0)
+      -> no active coefficients -- panel selected nothing at lam_min
+kuentzelmann/yH2AX/scaleC_h1/lambda1: n_active=2 n_blocks=2 norm_range=0.0 hoyer=None
+    -> flat / piecewise-constant-like within its largest active block (favors a true L1-fusion penalty)
+    [L1-fusion, same lambda] converged=False n_active=73 (vs. L2's 2) jaccard_vs_L2=0.0274 ||beta_l1-beta_l2||=0.000186 (rel=0.991109)
+      -> smoothly graded within its largest active block (consistent with the implemented L2 choice)
+    [L1-fusion, sparsity-matched] mult=2e+03 converged=True n_active=0 (target 2, gap=2, clean_match=False) jaccard_vs_L2=0.0 ||beta_l1-beta_l2||=0.000188 (rel=1.0)
+      -> no active coefficients -- panel selected nothing at lam_min
+hahn/yH2AX/noise_h1/lambda2: n_active=25 n_blocks=21 norm_range=0.9659 hoyer=None
+    -> smoothly graded within its largest active block (consistent with the implemented L2 choice)
+    [L1-fusion, same lambda] converged=True n_active=111 (vs. L2's 25) jaccard_vs_L2=0.2252 ||beta_l1-beta_l2||=0.00626 (rel=0.90714)
+      -> smoothly graded within its largest active block (consistent with the implemented L2 choice)
+    [L1-fusion, sparsity-matched] mult=2e+03 converged=True n_active=0 (target 25, gap=25, clean_match=False) jaccard_vs_L2=0.0 ||beta_l1-beta_l2||=0.006901 (rel=1.0)
+      -> no active coefficients -- panel selected nothing at lam_min

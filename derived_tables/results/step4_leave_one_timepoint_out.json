@@ -1,0 +1,38 @@
+{
+  "kuentzelmann/yH2AX/drop_1h": {
+    "n_dropped": 51,
+    "n_remaining": 275,
+    "full_population_resid_ba": 0.6812,
+    "timepoint_dropped_resid_ba": 0.6916,
+    "delta": 0.0104,
+    "flagged_disproportionate": false,
+    "_note": "step2 flagged 1h as 100% cluster presence for this source/marker (quasi-complete separation on the binary presence measure). This checks whether the continuous, shape-based classification result is similarly carried by that one timepoint."
+  },
+  "kuentzelmann/yH2AX/drop_4h": {
+    "n_dropped": 41,
+    "n_remaining": 285,
+    "full_population_resid_ba": 0.6812,
+    "timepoint_dropped_resid_ba": 0.6448,
+    "delta": -0.0364,
+    "flagged_disproportionate": false,
+    "_note": "step2 flagged 4h as 100% cluster presence for this source/marker (quasi-complete separation on the binary presence measure). This checks whether the continuous, shape-based classification result is similarly carried by that one timepoint."
+  },
+  "hahn/yH2AX/drop_1h": {
+    "n_dropped": 78,
+    "n_remaining": 472,
+    "full_population_resid_ba": 0.9019,
+    "timepoint_dropped_resid_ba": 0.8944,
+    "delta": -0.0075,
+    "flagged_disproportionate": false,
+    "_note": "step2 flagged 1h as 100% cluster presence for this source/marker (quasi-complete separation on the binary presence measure). This checks whether the continuous, shape-based classification result is similarly carried by that one timepoint."
+  },
+  "hahn/yH2AX/drop_3h": {
+    "n_dropped": 75,
+    "n_remaining": 475,
+    "full_population_resid_ba": 0.9019,
+    "timepoint_dropped_resid_ba": 0.8971,
+    "delta": -0.0048,
+    "flagged_disproportionate": false,
+    "_note": "step2 flagged 3h as 100% cluster presence for this source/marker (quasi-complete separation on the binary presence measure). This checks whether the continuous, shape-based classification result is similarly carried by that one timepoint."
+  }
+}

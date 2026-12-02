@@ -1,0 +1,921 @@
+{
+  "n_total": 1752,
+  "n_zero_cluster_overall": 617,
+  "zero_cluster_rate_overall": 0.3522,
+  "step1_degeneracy_cross_reference": {
+    "hahn__HGF": {
+      "source": "hahn",
+      "cell_type": "HGF",
+      "n_nuclei": 526,
+      "n_clusters_lt3": 181,
+      "frac_degenerate": 0.3441,
+      "flagged": true,
+      "threshold": 0.3
+    },
+    "hahn__MCF7": {
+      "source": "hahn",
+      "cell_type": "MCF7",
+      "n_nuclei": 574,
+      "n_clusters_lt3": 388,
+      "frac_degenerate": 0.676,
+      "flagged": true,
+      "threshold": 0.3
+    },
+    "kuentzelmann__NHDF": {
+      "source": "kuentzelmann",
+      "cell_type": "NHDF",
+      "n_nuclei": 330,
+      "n_clusters_lt3": 124,
+      "frac_degenerate": 0.3758,
+      "flagged": true,
+      "threshold": 0.3
+    },
+    "kuentzelmann__U87": {
+      "source": "kuentzelmann",
+      "cell_type": "U87",
+      "n_nuclei": 322,
+      "n_clusters_lt3": 242,
+      "frac_degenerate": 0.7516,
+      "flagged": true,
+      "threshold": 0.3
+    }
+  },
+  "per_source": {
+    "kuentzelmann": {
+      "source": "kuentzelmann",
+      "n_total": 652,
+      "n_zero_cluster": 239,
+      "zero_cluster_rate_overall": 0.3666,
+      "cell_type_ref": "NHDF",
+      "markers": [
+        "53BP1",
+        "yH2AX"
+      ],
+      "contingency_table": [
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "0.08h",
+          "n": 28,
+          "n_zero_cluster": 9,
+          "n_has_cluster": 19,
+          "zero_cluster_rate": 0.3214,
+          "wilson_ci_lo": 0.1793,
+          "wilson_ci_hi": 0.5066,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "0.5h",
+          "n": 24,
+          "n_zero_cluster": 2,
+          "n_has_cluster": 22,
+          "zero_cluster_rate": 0.0833,
+          "wilson_ci_lo": 0.0232,
+          "wilson_ci_hi": 0.2585,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "1h",
+          "n": 25,
+          "n_zero_cluster": 0,
+          "n_has_cluster": 25,
+          "zero_cluster_rate": 0.0,
+          "wilson_ci_lo": 0.0,
+          "wilson_ci_hi": 0.1332,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "24h",
+          "n": 23,
+          "n_zero_cluster": 7,
+          "n_has_cluster": 16,
+          "zero_cluster_rate": 0.3043,
+          "wilson_ci_lo": 0.156,
+          "wilson_ci_hi": 0.5087,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "4h",
+          "n": 21,
+          "n_zero_cluster": 4,
+          "n_has_cluster": 17,
+          "zero_cluster_rate": 0.1905,
+          "wilson_ci_lo": 0.0767,
+          "wilson_ci_hi": 0.4,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "8h",
+          "n": 24,
+          "n_zero_cluster": 2,
+          "n_has_cluster": 22,
+          "zero_cluster_rate": 0.0833,
+          "wilson_ci_lo": 0.0232,
+          "wilson_ci_hi": 0.2585,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "53BP1",
+          "timepoint_label": "control",
+          "n": 20,
+          "n_zero_cluster": 6,
+          "n_has_cluster": 14,
+          "zero_cluster_rate": 0.3,
+          "wilson_ci_lo": 0.1455,
+          "wilson_ci_hi": 0.519,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "0.08h",
+          "n": 28,
+          "n_zero_cluster": 6,
+          "n_has_cluster": 22,
+          "zero_cluster_rate": 0.2143,
+          "wilson_ci_lo": 0.1021,
+          "wilson_ci_hi": 0.3954,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "0.5h",
+          "n": 24,
+          "n_zero_cluster": 4,
+          "n_has_cluster": 20,
+          "zero_cluster_rate": 0.1667,
+          "wilson_ci_lo": 0.0668,
+          "wilson_ci_hi": 0.3585,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "1h",
+          "n": 25,
+          "n_zero_cluster": 0,
+          "n_has_cluster": 25,
+          "zero_cluster_rate": 0.0,
+          "wilson_ci_lo": 0.0,
+          "wilson_ci_hi": 0.1332,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "24h",
+          "n": 23,
+          "n_zero_cluster": 6,
+          "n_has_cluster": 17,
+          "zero_cluster_rate": 0.2609,
+          "wilson_ci_lo": 0.1255,
+          "wilson_ci_hi": 0.4647,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "4h",
+          "n": 21,
+          "n_zero_cluster": 0,
+          "n_has_cluster": 21,
+          "zero_cluster_rate": 0.0,
+          "wilson_ci_lo": 0.0,
+          "wilson_ci_hi": 0.1546,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "8h",
+          "n": 24,
+          "n_zero_cluster": 8,
+          "n_has_cluster": 16,
+          "zero_cluster_rate": 0.3333,
+          "wilson_ci_lo": 0.1797,
+          "wilson_ci_hi": 0.5329,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "NHDF",
+          "marker": "yH2AX",
+          "timepoint_label": "control",
+          "n": 20,
+          "n_zero_cluster": 10,
+          "n_has_cluster": 10,
+          "zero_cluster_rate": 0.5,
+          "wilson_ci_lo": 0.2993,
+          "wilson_ci_hi": 0.7007,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "0.08h",
+          "n": 22,
+          "n_zero_cluster": 13,
+          "n_has_cluster": 9,
+          "zero_cluster_rate": 0.5909,
+          "wilson_ci_lo": 0.3873,
+          "wilson_ci_hi": 0.7674,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "0.5h",
+          "n": 23,
+          "n_zero_cluster": 8,
+          "n_has_cluster": 15,
+          "zero_cluster_rate": 0.3478,
+          "wilson_ci_lo": 0.1881,
+          "wilson_ci_hi": 0.5511,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "1h",
+          "n": 26,
+          "n_zero_cluster": 17,
+          "n_has_cluster": 9,
+          "zero_cluster_rate": 0.6538,
+          "wilson_ci_lo": 0.4622,
+          "wilson_ci_hi": 0.8059,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "24h",
+          "n": 22,
+          "n_zero_cluster": 2,
+          "n_has_cluster": 20,
+          "zero_cluster_rate": 0.0909,
+          "wilson_ci_lo": 0.0253,
+          "wilson_ci_hi": 0.2782,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "4h",
+          "n": 20,
+          "n_zero_cluster": 16,
+          "n_has_cluster": 4,
+          "zero_cluster_rate": 0.8,
+          "wilson_ci_lo": 0.584,
+          "wilson_ci_hi": 0.9193,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "8h",
+          "n": 26,
+          "n_zero_cluster": 1,
+          "n_has_cluster": 25,
+          "zero_cluster_rate": 0.0385,
+          "wilson_ci_lo": 0.0068,
+          "wilson_ci_hi": 0.1889,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "53BP1",
+          "timepoint_label": "control",
+          "n": 22,
+          "n_zero_cluster": 22,
+          "n_has_cluster": 0,
+          "zero_cluster_rate": 1.0,
+          "wilson_ci_lo": 0.8513,
+          "wilson_ci_hi": 1.0,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "0.08h",
+          "n": 22,
+          "n_zero_cluster": 13,
+          "n_has_cluster": 9,
+          "zero_cluster_rate": 0.5909,
+          "wilson_ci_lo": 0.3873,
+          "wilson_ci_hi": 0.7674,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "0.5h",
+          "n": 23,
+          "n_zero_cluster": 14,
+          "n_has_cluster": 9,
+          "zero_cluster_rate": 0.6087,
+          "wilson_ci_lo": 0.4079,
+          "wilson_ci_hi": 0.7784,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "1h",
+          "n": 26,
+          "n_zero_cluster": 13,
+          "n_has_cluster": 13,
+          "zero_cluster_rate": 0.5,
+          "wilson_ci_lo": 0.3206,
+          "wilson_ci_hi": 0.6794,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "24h",
+          "n": 22,
+          "n_zero_cluster": 12,
+          "n_has_cluster": 10,
+          "zero_cluster_rate": 0.5455,
+          "wilson_ci_lo": 0.3466,
+          "wilson_ci_hi": 0.7308,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "4h",
+          "n": 20,
+          "n_zero_cluster": 19,
+          "n_has_cluster": 1,
+          "zero_cluster_rate": 0.95,
+          "wilson_ci_lo": 0.7639,
+          "wilson_ci_hi": 0.9911,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "8h",
+          "n": 26,
+          "n_zero_cluster": 6,
+          "n_has_cluster": 20,
+          "zero_cluster_rate": 0.2308,
+          "wilson_ci_lo": 0.1103,
+          "wilson_ci_hi": 0.4205,
+          "source": "kuentzelmann"
+        },
+        {
+          "cell_type": "U87",
+          "marker": "yH2AX",
+          "timepoint_label": "control",
+          "n": 22,
+          "n_zero_cluster": 19,
+          "n_has_cluster": 3,
+          "zero_cluster_rate": 0.8636,
+          "wilson_ci_lo": 0.6666,
+          "wilson_ci_hi": 0.9525,
+          "source": "kuentzelmann"
+        }
+      ],
+      "fisher_exact_pooled": {
+        "table_2x2": {
+          "NHDF": {
+            "no_clusters": 64,
+            "has_clusters": 266
+          },
+          "U87": {
+            "no_clusters": 175,
+            "has_clusters": 147
+          }
+        },
+        "OR_NHDF_vs_U87_has_clusters": 4.9479,
+        "p_value": 1.1403794658809871e-20,
+        "interpretation": "OR > 1 means NHDF has higher odds of having >=1 cluster than U87, unconditional (no covariate adjustment)."
+      },
+      "logistic_models": {
+        "main_effects": {
+          "formula": "has_clusters ~ C(cell_type) + C(marker) + C(timepoint_label)",
+          "n_obs": 652,
+          "pseudo_r2": 0.1946,
+          "cell_type_coef": {
+            "coef": -1.8439,
+            "odds_ratio": 0.1582,
+            "ci_95_lo": 0.1072,
+            "ci_95_hi": 0.2334,
+            "p_value": 0.0,
+            "reference_level": "NHDF",
+            "comparison_level": "U87",
+            "interpretation": "OR for U87 vs NHDF having >=1 cluster, adjusted for marker and timepoint. OR < 1 means U87 has lower odds of having >=1 cluster than NHDF."
+          }
+        },
+        "interaction_marker": {
+          "formula": "has_clusters ~ C(cell_type) * C(marker) + C(timepoint_label)",
+          "interaction_term": "C(cell_type)[T.U87]:C(marker)[T.53BP1]",
+          "interaction_coef": {
+            "coef": 0.3171,
+            "odds_ratio": 1.3731,
+            "ci_95_lo": 0.6512,
+            "ci_95_hi": 2.8955,
+            "p_value": 0.404866
+          },
+          "lrt_vs_main_effects": {
+            "llr_stat": 0.6934,
+            "df_diff": 1,
+            "p_value": 0.405004
+          },
+          "interpretation": "LRT p tests whether the U87-vs-NHDF effect on cluster presence significantly differs between 53BP1 and yH2AX. p < 0.05 = the cell-line effect is marker-dependent, not a single number pooling across markers would honestly represent."
+        },
+        "interaction_timepoint_descriptive": {
+          "formula": "has_clusters ~ C(cell_type) * C(timepoint_label) + C(marker)",
+          "lrt_vs_main_effects": {
+            "llr_stat": 66.7172,
+            "df_diff": 6,
+            "p_value": 0.0
+          },
+          "n_interaction_terms": 6,
+          "_note": "DESCRIPTIVE, not confirmatory. Tests whether the cell-line effect varies across the repair timecourse rather than being one condition-averaged OR. Cells at or near 0%/100% (see module docstring) will produce large, unstable individual coefficients here -- read the joint LRT p-value, not the per-term coefficients."
+        },
+        "sham_exclusion": {
+          "label": "irradiated only (single-aliquot control dropped)",
+          "n_obs": 568,
+          "cell_type_coef": {
+            "coef": -1.6946,
+            "odds_ratio": 0.1837,
+            "ci_95_lo": 0.1219,
+            "ci_95_hi": 0.2767,
+            "p_value": 0.0,
+            "reference_level": "NHDF",
+            "comparison_level": "U87"
+          },
+          "interpretation": "Compare OR and direction with main_effects. Discordance (different direction, or p crossing 0.05) would suggest the cluster-presence asymmetry is driven by the control condition rather than holding across the repair window."
+        }
+      }
+    },
+    "hahn": {
+      "source": "hahn",
+      "n_total": 1100,
+      "n_zero_cluster": 378,
+      "zero_cluster_rate_overall": 0.3436,
+      "cell_type_ref": "HGF",
+      "markers": [
+        "Mre11",
+        "yH2AX"
+      ],
+      "contingency_table": [
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "0.16h",
+          "n": 39,
+          "n_zero_cluster": 31,
+          "n_has_cluster": 8,
+          "zero_cluster_rate": 0.7949,
+          "wilson_ci_lo": 0.6447,
+          "wilson_ci_hi": 0.8922,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "0.5h",
+          "n": 39,
+          "n_zero_cluster": 19,
+          "n_has_cluster": 20,
+          "zero_cluster_rate": 0.4872,
+          "wilson_ci_lo": 0.3386,
+          "wilson_ci_hi": 0.638,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "1h",
+          "n": 37,
+          "n_zero_cluster": 10,
+          "n_has_cluster": 27,
+          "zero_cluster_rate": 0.2703,
+          "wilson_ci_lo": 0.154,
+          "wilson_ci_hi": 0.4298,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "24h",
+          "n": 40,
+          "n_zero_cluster": 12,
+          "n_has_cluster": 28,
+          "zero_cluster_rate": 0.3,
+          "wilson_ci_lo": 0.1807,
+          "wilson_ci_hi": 0.4543,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "2h",
+          "n": 35,
+          "n_zero_cluster": 7,
+          "n_has_cluster": 28,
+          "zero_cluster_rate": 0.2,
+          "wilson_ci_lo": 0.1004,
+          "wilson_ci_hi": 0.3589,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "3h",
+          "n": 33,
+          "n_zero_cluster": 10,
+          "n_has_cluster": 23,
+          "zero_cluster_rate": 0.303,
+          "wilson_ci_lo": 0.1738,
+          "wilson_ci_hi": 0.4734,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "Mre11",
+          "timepoint_label": "48h",
+          "n": 40,
+          "n_zero_cluster": 8,
+          "n_has_cluster": 32,
+          "zero_cluster_rate": 0.2,
+          "wilson_ci_lo": 0.105,
+          "wilson_ci_hi": 0.3476,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "0.16h",
+          "n": 39,
+          "n_zero_cluster": 21,
+          "n_has_cluster": 18,
+          "zero_cluster_rate": 0.5385,
+          "wilson_ci_lo": 0.3857,
+          "wilson_ci_hi": 0.6843,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "0.5h",
+          "n": 39,
+          "n_zero_cluster": 1,
+          "n_has_cluster": 38,
+          "zero_cluster_rate": 0.0256,
+          "wilson_ci_lo": 0.0045,
+          "wilson_ci_hi": 0.1318,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "1h",
+          "n": 37,
+          "n_zero_cluster": 0,
+          "n_has_cluster": 37,
+          "zero_cluster_rate": 0.0,
+          "wilson_ci_lo": 0.0,
+          "wilson_ci_hi": 0.0941,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "24h",
+          "n": 40,
+          "n_zero_cluster": 1,
+          "n_has_cluster": 39,
+          "zero_cluster_rate": 0.025,
+          "wilson_ci_lo": 0.0044,
+          "wilson_ci_hi": 0.1288,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "2h",
+          "n": 35,
+          "n_zero_cluster": 1,
+          "n_has_cluster": 34,
+          "zero_cluster_rate": 0.0286,
+          "wilson_ci_lo": 0.0051,
+          "wilson_ci_hi": 0.1453,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "3h",
+          "n": 33,
+          "n_zero_cluster": 0,
+          "n_has_cluster": 33,
+          "zero_cluster_rate": 0.0,
+          "wilson_ci_lo": 0.0,
+          "wilson_ci_hi": 0.1043,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "HGF",
+          "marker": "yH2AX",
+          "timepoint_label": "48h",
+          "n": 40,
+          "n_zero_cluster": 1,
+          "n_has_cluster": 39,
+          "zero_cluster_rate": 0.025,
+          "wilson_ci_lo": 0.0044,
+          "wilson_ci_hi": 0.1288,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "0.16h",
+          "n": 40,
+          "n_zero_cluster": 39,
+          "n_has_cluster": 1,
+          "zero_cluster_rate": 0.975,
+          "wilson_ci_lo": 0.8712,
+          "wilson_ci_hi": 0.9956,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "0.5h",
+          "n": 44,
+          "n_zero_cluster": 36,
+          "n_has_cluster": 8,
+          "zero_cluster_rate": 0.8182,
+          "wilson_ci_lo": 0.6804,
+          "wilson_ci_hi": 0.9049,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "1h",
+          "n": 41,
+          "n_zero_cluster": 26,
+          "n_has_cluster": 15,
+          "zero_cluster_rate": 0.6341,
+          "wilson_ci_lo": 0.4812,
+          "wilson_ci_hi": 0.7641,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "24h",
+          "n": 40,
+          "n_zero_cluster": 12,
+          "n_has_cluster": 28,
+          "zero_cluster_rate": 0.3,
+          "wilson_ci_lo": 0.1807,
+          "wilson_ci_hi": 0.4543,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "2h",
+          "n": 40,
+          "n_zero_cluster": 25,
+          "n_has_cluster": 15,
+          "zero_cluster_rate": 0.625,
+          "wilson_ci_lo": 0.4703,
+          "wilson_ci_hi": 0.7578,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "3h",
+          "n": 42,
+          "n_zero_cluster": 19,
+          "n_has_cluster": 23,
+          "zero_cluster_rate": 0.4524,
+          "wilson_ci_lo": 0.3122,
+          "wilson_ci_hi": 0.6005,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "Mre11",
+          "timepoint_label": "48h",
+          "n": 40,
+          "n_zero_cluster": 26,
+          "n_has_cluster": 14,
+          "zero_cluster_rate": 0.65,
+          "wilson_ci_lo": 0.4951,
+          "wilson_ci_hi": 0.7787,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "0.16h",
+          "n": 40,
+          "n_zero_cluster": 9,
+          "n_has_cluster": 31,
+          "zero_cluster_rate": 0.225,
+          "wilson_ci_lo": 0.1232,
+          "wilson_ci_hi": 0.375,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "0.5h",
+          "n": 44,
+          "n_zero_cluster": 13,
+          "n_has_cluster": 31,
+          "zero_cluster_rate": 0.2955,
+          "wilson_ci_lo": 0.1816,
+          "wilson_ci_hi": 0.4422,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "1h",
+          "n": 41,
+          "n_zero_cluster": 12,
+          "n_has_cluster": 29,
+          "zero_cluster_rate": 0.2927,
+          "wilson_ci_lo": 0.1761,
+          "wilson_ci_hi": 0.4448,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "24h",
+          "n": 40,
+          "n_zero_cluster": 9,
+          "n_has_cluster": 31,
+          "zero_cluster_rate": 0.225,
+          "wilson_ci_lo": 0.1232,
+          "wilson_ci_hi": 0.375,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "2h",
+          "n": 40,
+          "n_zero_cluster": 7,
+          "n_has_cluster": 33,
+          "zero_cluster_rate": 0.175,
+          "wilson_ci_lo": 0.0875,
+          "wilson_ci_hi": 0.3195,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "3h",
+          "n": 42,
+          "n_zero_cluster": 14,
+          "n_has_cluster": 28,
+          "zero_cluster_rate": 0.3333,
+          "wilson_ci_lo": 0.2101,
+          "wilson_ci_hi": 0.4845,
+          "source": "hahn"
+        },
+        {
+          "cell_type": "MCF7",
+          "marker": "yH2AX",
+          "timepoint_label": "48h",
+          "n": 40,
+          "n_zero_cluster": 9,
+          "n_has_cluster": 31,
+          "zero_cluster_rate": 0.225,
+          "wilson_ci_lo": 0.1232,
+          "wilson_ci_hi": 0.375,
+          "source": "hahn"
+        }
+      ],
+      "fisher_exact_pooled": {
+        "table_2x2": {
+          "HGF": {
+            "no_clusters": 122,
+            "has_clusters": 404
+          },
+          "MCF7": {
+            "no_clusters": 256,
+            "has_clusters": 318
+          }
+        },
+        "OR_HGF_vs_MCF7_has_clusters": 2.6658,
+        "p_value": 7.452001015351749e-14,
+        "interpretation": "OR > 1 means HGF has higher odds of having >=1 cluster than MCF7, unconditional (no covariate adjustment)."
+      },
+      "logistic_models": {
+        "main_effects": {
+          "formula": "has_clusters ~ C(cell_type) + C(marker) + C(timepoint_label)",
+          "n_obs": 1100,
+          "pseudo_r2": 0.2164,
+          "cell_type_coef": {
+            "coef": -1.2661,
+            "odds_ratio": 0.2819,
+            "ci_95_lo": 0.2083,
+            "ci_95_hi": 0.3815,
+            "p_value": 0.0,
+            "reference_level": "HGF",
+            "comparison_level": "MCF7",
+            "interpretation": "OR for MCF7 vs HGF having >=1 cluster, adjusted for marker and timepoint. OR < 1 means MCF7 has lower odds of having >=1 cluster than HGF."
+          }
+        },
+        "interaction_marker": {
+          "formula": "has_clusters ~ C(cell_type) * C(marker) + C(timepoint_label)",
+          "interaction_term": "C(cell_type)[T.MCF7]:C(marker)[T.Mre11]",
+          "interaction_coef": {
+            "coef": 0.0991,
+            "odds_ratio": 1.1042,
+            "ci_95_lo": 0.5864,
+            "ci_95_hi": 2.0792,
+            "p_value": 0.758896
+          },
+          "lrt_vs_main_effects": {
+            "llr_stat": 0.0946,
+            "df_diff": 1,
+            "p_value": 0.758411
+          },
+          "interpretation": "LRT p tests whether the MCF7-vs-HGF effect on cluster presence significantly differs between Mre11 and yH2AX. p < 0.05 = the cell-line effect is marker-dependent, not a single number pooling across markers would honestly represent."
+        },
+        "interaction_timepoint_descriptive": {
+          "formula": "has_clusters ~ C(cell_type) * C(timepoint_label) + C(marker)",
+          "lrt_vs_main_effects": {
+            "llr_stat": 30.8692,
+            "df_diff": 6,
+            "p_value": 2.7e-05
+          },
+          "n_interaction_terms": 6,
+          "_note": "DESCRIPTIVE, not confirmatory. Tests whether the cell-line effect varies across the repair timecourse rather than being one condition-averaged OR. Cells at or near 0%/100% (see module docstring) will produce large, unstable individual coefficients here -- read the joint LRT p-value, not the per-term coefficients."
+        },
+        "sham_exclusion": {
+          "label": "irradiated only (matched-sham rows dropped)",
+          "n_obs": 568,
+          "cell_type_coef": {
+            "coef": -0.4372,
+            "odds_ratio": 0.6458,
+            "ci_95_lo": 0.4024,
+            "ci_95_hi": 1.0366,
+            "p_value": 0.070132,
+            "reference_level": "HGF",
+            "comparison_level": "MCF7"
+          },
+          "interpretation": "Compare OR and direction with main_effects. Discordance (different direction, or p crossing 0.05) would suggest the cluster-presence asymmetry is driven by the control condition rather than holding across the repair window."
+        }
+      }
+    }
+  },
+  "cross_source_summary": [
+    {
+      "source": "kuentzelmann",
+      "radiation_type": "heavy-ion",
+      "n_total": 652,
+      "zero_cluster_rate_overall": 0.3666,
+      "fisher_p": 1.1403794658809871e-20,
+      "fisher_OR_ref_vs_other": 4.9479,
+      "logistic_OR": 0.1582,
+      "logistic_OR_lo": 0.1072,
+      "logistic_OR_hi": 0.2334,
+      "logistic_p": 0.0,
+      "sham_excl_OR": 0.1837,
+      "sham_excl_p": 0.0,
+      "cell_type_ref": "NHDF"
+    },
+    {
+      "source": "hahn",
+      "radiation_type": "photon",
+      "n_total": 1100,
+      "zero_cluster_rate_overall": 0.3436,
+      "fisher_p": 7.452001015351749e-14,
+      "fisher_OR_ref_vs_other": 2.6658,
+      "logistic_OR": 0.2819,
+      "logistic_OR_lo": 0.2083,
+      "logistic_OR_hi": 0.3815,
+      "logistic_p": 0.0,
+      "sham_excl_OR": 0.6458,
+      "sham_excl_p": 0.070132,
+      "cell_type_ref": "HGF"
+    }
+  ]
+}

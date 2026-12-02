@@ -1,0 +1,13 @@
+18:39:51 [INFO]   B kuentzelmann/NHDF/53BP1: 6 tests (0 s)
+18:39:51 [INFO]   B kuentzelmann/NHDF/yH2AX: 6 tests (1 s)
+18:39:51 [INFO]   B kuentzelmann/U87/53BP1: 6 tests (1 s)
+18:39:52 [INFO]   B kuentzelmann/U87/yH2AX: 6 tests (1 s)
+18:39:53 [INFO]   B hahn/HGF/Mre11: 7 tests (3 s)
+18:39:54 [INFO]   B hahn/HGF/yH2AX: 7 tests (4 s)
+18:39:56 [INFO]   B hahn/MCF7/Mre11: 7 tests (5 s)
+18:39:57 [INFO]   B hahn/MCF7/yH2AX: 7 tests (7 s)
+18:39:58 [INFO]   A hahn/Mre11: 8 tests (7 s)
+18:39:59 [INFO]   A hahn/yH2AX: 8 tests (8 s)
+18:39:59 [INFO]   A kuentzelmann/53BP1: 7 tests (9 s)
+18:40:00 [INFO]   A kuentzelmann/yH2AX: 7 tests (10 s)
+18:40:00 [INFO] wrote step27e_area_stratified_energy.json and step27e_summary.txt

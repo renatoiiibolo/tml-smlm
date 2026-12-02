@@ -1,0 +1,38 @@
+step35_coupling_matched_shuffle: cancer-minus-normal difference of the coupling coefficient, label permuted within cells of timepoint by count rank
+==============================================================================================================
+4999 permutations; 3 bins; identified from a free share of 0.5; p two-sided.
+
+kuentzelmann  all        timepoint_count        U87 minus normal: difference 0.3741, null sd 0.0767, p 0.0666, free share 0.86 (identified), cells 21, n 161+165; Fisher p of step 20 0.0001832
+kuentzelmann  all        timepoint_count_area   U87 minus normal: difference 0.3930, null sd 0.0788, p 0.1120, free share 0.86 (identified), cells 21, n 161+165; Fisher p of step 20 0.0001215
+kuentzelmann  irradiated timepoint_count        U87 minus normal: difference 0.3298, null sd 0.0873, p 0.1440, free share 0.94 (identified), cells 18, n 139+145; Fisher p of step 20 0.002355
+kuentzelmann  irradiated timepoint_count_area   U87 minus normal: difference 0.3377, null sd 0.0891, p 0.2172, free share 0.94 (identified), cells 18, n 139+145; Fisher p of step 20 0.002335
+hahn          all        timepoint_count        MCF7 minus normal: difference 0.1464, null sd 0.0704, p 0.0724, free share 0.97 (identified), cells 24, n 287+263; Fisher p of step 20 0.075948
+hahn          all        timepoint_count_area   MCF7 minus normal: difference 0.1044, null sd 0.0714, p 0.5818, free share 0.97 (identified), cells 24, n 287+263; Fisher p of step 20 0.208504
+hahn          irradiated timepoint_count        MCF7 minus normal: difference 0.1983, null sd 0.1132, p 0.0860, free share 0.95 (identified), cells 21, n 142+142; Fisher p of step 20 0.062778
+hahn          irradiated timepoint_count_area   MCF7 minus normal: difference 0.2531, null sd 0.0997, p 0.0120, free share 0.95 (identified), cells 21, n 142+142; Fisher p of step 20 0.02345
+
+Sensitivity to the number of bins, Kuentzelmann, audited level (1999 permutations; one bin is the timepoint alone; added after the first run):
+  all        bins 1: difference 0.3741, null mean 0.005, null sd 0.111, p (one-sided, up) 0.0020, free share 1.00
+  all        bins 2: difference 0.3741, null mean 0.253, null sd 0.084, p (one-sided, up) 0.0775, free share 1.00
+  all        bins 5: difference 0.3741, null mean 0.281, null sd 0.071, p (one-sided, up) 0.0970, free share 0.70
+  irradiated bins 1: difference 0.3298, null mean -0.001, null sd 0.117, p (one-sided, up) 0.0030, free share 1.00
+  irradiated bins 2: difference 0.3298, null mean 0.201, null sd 0.094, p (one-sided, up) 0.0845, free share 1.00
+  irradiated bins 5: difference 0.3298, null mean 0.276, null sd 0.078, p (one-sided, up) 0.2460, free share 0.75
+
+Declared sensitivity: removal by a polynomial of the standardized log count (degree 1 to 3) in place of the linear removal; 1,999 permutations, 1,000 bootstrap resamples:
+  kuentzelmann  all        degree 1: difference 0.2575, 95% interval [0.0333, 0.4918], null mean 0.238, p (two-sided) 0.4000, p (one-sided, up) 0.4000
+  kuentzelmann  all        degree 2: difference 0.3090, 95% interval [0.0892, 0.532], null mean 0.232, p (two-sided) 0.1635, p (one-sided, up) 0.1635
+  kuentzelmann  all        degree 3: difference 0.3184, 95% interval [0.0996, 0.534], null mean 0.243, p (two-sided) 0.1645, p (one-sided, up) 0.1645
+  kuentzelmann  irradiated degree 1: difference 0.2804, 95% interval [0.0459, 0.5113], null mean 0.221, p (two-sided) 0.2610, p (one-sided, up) 0.2610
+  kuentzelmann  irradiated degree 2: difference 0.3569, 95% interval [0.1155, 0.5773], null mean 0.219, p (two-sided) 0.0570, p (one-sided, up) 0.0570
+  kuentzelmann  irradiated degree 3: difference 0.3498, 95% interval [0.1073, 0.5616], null mean 0.237, p (two-sided) 0.1095, p (one-sided, up) 0.1095
+  hahn          all        degree 1: difference 0.1141, 95% interval [-0.0666, 0.2745], null mean -0.019, p (two-sided) 0.1000, p (one-sided, up) 0.0255
+  hahn          all        degree 2: difference 0.0567, 95% interval [-0.1267, 0.2175], null mean -0.019, p (two-sided) 0.4170, p (one-sided, up) 0.1285
+  hahn          all        degree 3: difference 0.0687, 95% interval [-0.1222, 0.2403], null mean -0.022, p (two-sided) 0.3545, p (one-sided, up) 0.1025
+  hahn          irradiated degree 1: difference 0.1653, 95% interval [-0.0907, 0.4052], null mean -0.041, p (two-sided) 0.1505, p (one-sided, up) 0.0255
+  hahn          irradiated degree 2: difference 0.1986, 95% interval [-0.0663, 0.4337], null mean 0.028, p (two-sided) 0.0800, p (one-sided, up) 0.0600
+  hahn          irradiated degree 3: difference 0.2426, 95% interval [-0.0182, 0.4556], null mean 0.020, p (two-sided) 0.0295, p (one-sided, up) 0.0220
+  kuentzelmann all: robust to the form of the count removal (interval excludes zero at degrees 1 to 3): True
+  kuentzelmann irradiated: robust to the form of the count removal (interval excludes zero at degrees 1 to 3): True
+  hahn all: robust to the form of the count removal (interval excludes zero at degrees 1 to 3): False
+  hahn irradiated: robust to the form of the count removal (interval excludes zero at degrees 1 to 3): False

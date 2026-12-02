@@ -1,0 +1,79 @@
+step20_coupling_controls: summary
+======================================================================
+
+view3 kuentzelmann  NHDF [all] timepoint_count: n=165 rho=0.1598 p=0.040359 95% CI [-0.0131, 0.3383]
+view3 kuentzelmann  NHDF [all] timepoint_count_area: n=165 rho=0.1143 p=0.143906 95% CI [-0.0551, 0.2973]
+view3 kuentzelmann  NHDF [irradiated] timepoint_count: n=145 rho=0.171 p=0.039779 95% CI [-0.0166, 0.3553]
+view3 kuentzelmann  NHDF [irradiated] timepoint_count_area: n=145 rho=0.1282 p=0.124326 95% CI [-0.0613, 0.312]
+view3 kuentzelmann  NHDF [sham] timepoint_count: n=20 rho=0.0301 p=0.899837 95% CI [-0.4579, 0.5467]
+view3 kuentzelmann  NHDF [sham] timepoint_count_area: n=20 rho=-0.0617 p=0.796239 95% CI [-0.519, 0.536]
+view3 kuentzelmann  U87 [all] timepoint_count: n=161 rho=0.5339 p=3.034e-13 95% CI [0.3935, 0.6525]
+view3 kuentzelmann  U87 [all] timepoint_count_area: n=161 rho=0.5072 p=6.577e-12 95% CI [0.3592, 0.6244]
+view3 kuentzelmann  U87 [irradiated] timepoint_count: n=139 rho=0.5008 p=3.42e-10 95% CI [0.3389, 0.6369]
+view3 kuentzelmann  U87 [irradiated] timepoint_count_area: n=139 rho=0.4659 p=7.47e-09 95% CI [0.3119, 0.6071]
+view3 kuentzelmann  U87 [sham] timepoint_count: n=22 rho=0.5189 p=0.013339 95% CI [0.0687, 0.7864]
+view3 kuentzelmann  U87 [sham] timepoint_count_area: n=22 rho=0.563 p=0.006376 95% CI [0.0137, 0.768]
+view3 hahn  HGF [all] timepoint_count: n=263 rho=0.1488 p=0.015755 95% CI [0.0271, 0.2777]
+view3 hahn  HGF [all] timepoint_count_area: n=263 rho=0.1535 p=0.012695 95% CI [0.0214, 0.2801]
+view3 hahn  HGF [irradiated] timepoint_count: n=142 rho=0.2719 p=0.001065 95% CI [0.106, 0.4562]
+view3 hahn  HGF [irradiated] timepoint_count_area: n=142 rho=0.1623 p=0.053585 95% CI [-0.0257, 0.3473]
+view3 hahn  HGF [sham] timepoint_count: n=121 rho=0.3316 p=0.000203 95% CI [0.1418, 0.5068]
+view3 hahn  HGF [sham] timepoint_count_area: n=121 rho=0.2831 p=0.001653 95% CI [0.0954, 0.4535]
+view3 hahn  MCF7 [all] timepoint_count: n=287 rho=0.2952 p=3.517e-07 95% CI [0.1768, 0.4155]
+view3 hahn  MCF7 [all] timepoint_count_area: n=287 rho=0.2579 p=9.657e-06 95% CI [0.1357, 0.3781]
+view3 hahn  MCF7 [irradiated] timepoint_count: n=142 rho=0.4701 p=3.562e-09 95% CI [0.3137, 0.6172]
+view3 hahn  MCF7 [irradiated] timepoint_count_area: n=142 rho=0.4155 p=2.727e-07 95% CI [0.2282, 0.5635]
+view3 hahn  MCF7 [sham] timepoint_count: n=145 rho=0.3155 p=0.000111 95% CI [0.1305, 0.4817]
+view3 hahn  MCF7 [sham] timepoint_count_area: n=145 rho=0.2402 p=0.003609 95% CI [0.066, 0.4189]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 pooled [all] timepoint_count: n=550 rho=0.3048 p=2.767e-13 95% CI [0.2249, 0.3709]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 pooled [all] timepoint_count_area: n=550 rho=0.0964 p=0.023828 95% CI [0.0105, 0.1775]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 HGF [all] timepoint_count: n=263 rho=0.1776 p=0.003851 95% CI [0.0575, 0.2934]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 HGF [all] timepoint_count_area: n=263 rho=0.0879 p=0.155088 95% CI [-0.0287, 0.2004]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 HGF [irradiated] timepoint_count: n=142 rho=0.2557 p=0.002134 95% CI [0.0899, 0.4067]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 HGF [irradiated] timepoint_count_area: n=142 rho=0.1116 p=0.186148 95% CI [-0.0655, 0.2697]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 MCF7 [all] timepoint_count: n=287 rho=0.3263 p=1.523e-08 95% CI [0.2148, 0.4259]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 MCF7 [all] timepoint_count_area: n=287 rho=0.1793 p=0.002301 95% CI [0.0562, 0.3004]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 MCF7 [irradiated] timepoint_count: n=142 rho=0.343 p=2.925e-05 95% CI [0.1754, 0.4922]
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 MCF7 [irradiated] timepoint_count_area: n=142 rho=0.1016 p=0.228946 95% CI [-0.0548, 0.2702]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 pooled [all] timepoint_count: n=326 rho=0.2753 p=4.424e-07 95% CI [0.1824, 0.3705]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 pooled [all] timepoint_count_area: n=326 rho=0.2684 p=8.742e-07 95% CI [0.1678, 0.3721]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 NHDF [all] timepoint_count: n=165 rho=0.2246 p=0.003727 95% CI [0.0574, 0.3684]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 NHDF [all] timepoint_count_area: n=165 rho=0.1834 p=0.018359 95% CI [0.0213, 0.3347]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 NHDF [irradiated] timepoint_count: n=145 rho=0.1937 p=0.019545 95% CI [0.0175, 0.3551]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 NHDF [irradiated] timepoint_count_area: n=145 rho=0.1472 p=0.077224 95% CI [-0.0291, 0.3062]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 U87 [all] timepoint_count: n=161 rho=0.38 p=6.64e-07 95% CI [0.2295, 0.5107]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 U87 [all] timepoint_count_area: n=161 rho=0.3766 p=8.463e-07 95% CI [0.2127, 0.5009]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 U87 [irradiated] timepoint_count: n=139 rho=0.3011 p=0.0003163 95% CI [0.1322, 0.4491]
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 U87 [irradiated] timepoint_count_area: n=139 rho=0.2881 p=0.0005843 95% CI [0.1199, 0.4398]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 pooled [all] timepoint_count: n=550 rho=0.1531 p=0.0003128 95% CI [0.0649, 0.2329]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 pooled [all] timepoint_count_area: n=550 rho=0.1628 p=0.0001251 95% CI [0.0756, 0.2432]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 HGF [all] timepoint_count: n=263 rho=0.0041 p=0.947348 95% CI [-0.1241, 0.1285]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 HGF [all] timepoint_count_area: n=263 rho=-0.0299 p=0.62955 95% CI [-0.1591, 0.096]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 HGF [irradiated] timepoint_count: n=142 rho=0.1426 p=0.090391 95% CI [-0.0259, 0.304]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 HGF [irradiated] timepoint_count_area: n=142 rho=0.131 p=0.12019 95% CI [-0.0457, 0.2911]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 MCF7 [all] timepoint_count: n=287 rho=0.1943 p=0.000938 95% CI [0.0684, 0.2993]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 MCF7 [all] timepoint_count_area: n=287 rho=0.1477 p=0.012236 95% CI [0.0276, 0.2546]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 MCF7 [irradiated] timepoint_count: n=142 rho=0.1094 p=0.194776 95% CI [-0.0598, 0.2717]
+view2 hahn hahn/yH2AX-Mre11/noise_h1 MCF7 [irradiated] timepoint_count_area: n=142 rho=0.0566 p=0.503121 95% CI [-0.1144, 0.2226]
+
+Cancer minus normal
+view3 kuentzelmann  [all] timepoint_count: diff=0.3741 boot CI [0.1506, 0.5865] fisher z CI [0.207, 0.662] p=0.0001832
+view3 kuentzelmann  [all] timepoint_count_area: diff=0.3929 boot CI [0.1541, 0.5848] fisher z CI [0.218, 0.671] p=0.0001215
+view3 kuentzelmann  [irradiated] timepoint_count: diff=0.3298 boot CI [0.0746, 0.561] fisher z CI [0.134, 0.621] p=0.002355
+view3 kuentzelmann  [irradiated] timepoint_count_area: diff=0.3377 boot CI [0.0953, 0.5749] fisher z CI [0.134, 0.618] p=0.002335
+view3 hahn  [all] timepoint_count: diff=0.1464 boot CI [-0.0328, 0.3158] fisher z CI [-0.016, 0.325] p=0.075948
+view3 hahn  [all] timepoint_count_area: diff=0.1044 boot CI [-0.0728, 0.2794] fisher z CI [-0.061, 0.279] p=0.208504
+view3 hahn  [irradiated] timepoint_count: diff=0.1982 boot CI [-0.0477, 0.4215] fisher z CI [-0.012, 0.475] p=0.062778
+view3 hahn  [irradiated] timepoint_count_area: diff=0.2532 boot CI [-0.0121, 0.4964] fisher z CI [0.038, 0.519] p=0.02345
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 [all] timepoint_count: diff=0.1487 boot CI [-0.0174, 0.3012] fisher z CI [-0.012, 0.330] p=0.068144
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 [all] timepoint_count_area: diff=0.0914 boot CI [-0.0713, 0.2677] fisher z CI [-0.076, 0.262] p=0.280225
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 [irradiated] timepoint_count: diff=0.0873 boot CI [-0.1331, 0.3128] fisher z CI [-0.144, 0.336] p=0.433918
+view2 hahn hahn/Mre11-yH2AX/scaleC_h0 [irradiated] timepoint_count_area: diff=-0.01 boot CI [-0.2184, 0.2493] fisher z CI [-0.246, 0.226] p=0.932988
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 [all] timepoint_count: diff=0.1554 boot CI [-0.0533, 0.369] fisher z CI [-0.053, 0.396] p=0.1341
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 [all] timepoint_count_area: diff=0.1932 boot CI [-0.0339, 0.3996] fisher z CI [-0.013, 0.435] p=0.065306
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 [irradiated] timepoint_count: diff=0.1074 boot CI [-0.1344, 0.3298] fisher z CI [-0.124, 0.353] p=0.347384
+view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1 [irradiated] timepoint_count_area: diff=0.1409 boot CI [-0.0964, 0.3649] fisher z CI [-0.090, 0.386] p=0.222734
+view2 hahn hahn/yH2AX-Mre11/noise_h1 [all] timepoint_count: diff=0.1902 boot CI [0.0215, 0.3509] fisher z CI [0.024, 0.362] p=0.025416
+view2 hahn hahn/yH2AX-Mre11/noise_h1 [all] timepoint_count_area: diff=0.1776 boot CI [-0.0014, 0.3416] fisher z CI [0.010, 0.347] p=0.037869
+view2 hahn hahn/yH2AX-Mre11/noise_h1 [irradiated] timepoint_count: diff=-0.0332 boot CI [-0.2626, 0.195] fisher z CI [-0.270, 0.202] p=0.779369
+view2 hahn hahn/yH2AX-Mre11/noise_h1 [irradiated] timepoint_count_area: diff=-0.0744 boot CI [-0.3092, 0.1682] fisher z CI [-0.311, 0.161] p=0.53232

@@ -1,0 +1,15 @@
+step43_euclidean_ground_metric: the 82 tests of step 27g and the coupling with the Euclidean ground metric of the Wasserstein distance
+====================================================================================================
+999 permutations; ten-bin call: identified and (B) Holm-significant within the stratum or (A) p < 0.05; state of the count null in step 27g: IN*.
+
+Tests compared: 82; same call: 80 (0.976); called with the max norm: 46, with the Euclidean norm: 44; rank correlation of the ten-bin p-values: 0.994; replicates (at least 0.9 same call): True.
+
+Ratio of the Euclidean to the max-norm distance, section A matrices (bounds 1 and sqrt 2):
+  hahn/Mre11: 40186 pairs, min 1.0483, max 1.4141, Spearman with the max-norm distance 0.9938
+  hahn/yH2AX: 40186 pairs, min 1.0372, max 1.4142, Spearman with the max-norm distance 0.9956
+  kuentzelmann/53BP1: 40186 pairs, min 1.0284, max 1.4023, Spearman with the max-norm distance 0.9927
+  kuentzelmann/yH2AX: 40186 pairs, min 1.0448, max 1.4139, Spearman with the max-norm distance 0.9896
+
+Flips:
+  B/hahn/MCF7/Mre11/48h: max norm called, Euclid not called; p max norm 0.018, Euclid 0.027
+  B/kuentzelmann/NHDF/yH2AX/4h: max norm called, Euclid not called; p max norm 0.005, Euclid 0.010

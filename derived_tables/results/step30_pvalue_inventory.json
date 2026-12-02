@@ -1,0 +1,347 @@
+{
+ "families": [
+  {
+   "family": "cluster-presence",
+   "file": "step2_cluster_presence.json",
+   "view_tier": "View 1, T1 baseline",
+   "test": "cluster presence by cell type: Fisher exact, logistic coefficients and likelihood-ratio tests",
+   "p_value": "exact or asymptotic",
+   "tests": 12,
+   "families": 2,
+   "tests_per_family": [
+    6,
+    6
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.0,
+   "below_005": 7,
+   "corrected_below_005": null
+  },
+  {
+   "family": "rf-existence",
+   "file": "step3_primary_analysis.json",
+   "view_tier": "View 1, T1",
+   "test": "random-forest balanced accuracy against a label-permutation null, by scale",
+   "p_value": "permutation",
+   "tests": 32,
+   "families": 5,
+   "tests_per_family": [
+    4,
+    16
+   ],
+   "correction": "none stored",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.0,
+   "below_005": 32,
+   "corrected_below_005": null
+  },
+  {
+   "family": "rf-wilcoxon",
+   "file": "step3_primary_analysis.json",
+   "view_tier": "View 1, T1 (descriptive)",
+   "test": "Wilcoxon rank-sum test of the leading features, by scale",
+   "p_value": "asymptotic",
+   "tests": 16,
+   "families": 4,
+   "tests_per_family": [
+    4,
+    4
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 1.7763568394002505e-15,
+   "below_005": 10,
+   "corrected_below_005": null
+  },
+  {
+   "family": "interaction",
+   "file": "step5_temporal_probes.json",
+   "view_tier": "View 1, T3",
+   "test": "cell type by timepoint interaction of each candidate leading feature (F test)",
+   "p_value": "asymptotic F",
+   "tests": 20,
+   "families": 4,
+   "tests_per_family": [
+    5,
+    5
+   ],
+   "correction": "Holm",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.0,
+   "below_005": 15,
+   "corrected_below_005": 12
+  },
+  {
+   "family": "lasso-existence",
+   "file": "step6_fl_results.json",
+   "view_tier": "View 2, T1 and T3",
+   "test": "smooth-lasso balanced accuracy against a label-permutation null, by panel",
+   "p_value": "permutation",
+   "tests": 36,
+   "families": 36,
+   "tests_per_family": [
+    1,
+    1
+   ],
+   "correction": "none stored",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.0,
+   "below_005": 30,
+   "corrected_below_005": null
+  },
+  {
+   "family": "lasso-selection-adjusted",
+   "file": "step25_selection_adjusted_permutation.json",
+   "view_tier": "View 2, T1 (headline panels)",
+   "test": "the same, with the choice of strength repeated in every permutation",
+   "p_value": "permutation",
+   "tests": 3,
+   "families": 1,
+   "tests_per_family": [
+    3,
+    3
+   ],
+   "correction": "Holm",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.000999000999000999,
+   "below_005": 3,
+   "corrected_below_005": 3
+  },
+  {
+   "family": "medoid-existence",
+   "file": "step7_population_geometry.json",
+   "view_tier": "View 3, T1",
+   "test": "medoid-to-medoid permutation test of the two cell lines, raw and count-removed",
+   "p_value": "permutation",
+   "tests": 8,
+   "families": 8,
+   "tests_per_family": [
+    1,
+    1
+   ],
+   "correction": "none stored",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.000999000999000999,
+   "below_005": 3,
+   "corrected_below_005": null
+  },
+  {
+   "family": "medoid-timepoints",
+   "file": "step7_population_geometry.json",
+   "view_tier": "View 3, T3",
+   "test": "the same, at each timepoint",
+   "p_value": "permutation",
+   "tests": 52,
+   "families": 8,
+   "tests_per_family": [
+    6,
+    7
+   ],
+   "correction": "none stored",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.000999000999000999,
+   "below_005": 21,
+   "corrected_below_005": null
+  },
+  {
+   "family": "baseline-return",
+   "file": "step14_holm_t4a.json",
+   "view_tier": "View 3, T4a",
+   "test": "medoid test of each timepoint against the unirradiated nuclei of the line, raw and count-removed",
+   "p_value": "permutation",
+   "tests": 104,
+   "families": 16,
+   "tests_per_family": [
+    6,
+    7
+   ],
+   "correction": "Holm",
+   "permutations": 1000,
+   "smallest_attainable": 0.000999,
+   "smallest_stored": 0.000999,
+   "below_005": 38,
+   "corrected_below_005": 30
+  },
+  {
+   "family": "cross-marker-shift",
+   "file": "step7_population_geometry.json",
+   "view_tier": "View 3, T4b",
+   "test": "existence of a time shift between two markers",
+   "p_value": "permutation",
+   "tests": 8,
+   "families": 8,
+   "tests_per_family": [
+    1,
+    1
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.19880119880119881,
+   "below_005": 0,
+   "corrected_below_005": null
+  },
+  {
+   "family": "coupling",
+   "file": "step8_paired_cross_marker.json",
+   "view_tier": "View 3, T5",
+   "test": "Spearman coupling of the two markers' distances to control, at three levels",
+   "p_value": "asymptotic t",
+   "tests": 12,
+   "families": 4,
+   "tests_per_family": [
+    3,
+    3
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.0,
+   "below_005": 12,
+   "corrected_below_005": null
+  },
+  {
+   "family": "coupling-timepoints",
+   "file": "step8_paired_cross_marker.json",
+   "view_tier": "View 3, T5 (descriptive)",
+   "test": "the same, within each timepoint",
+   "p_value": "asymptotic t",
+   "tests": 28,
+   "families": 6,
+   "tests_per_family": [
+    1,
+    7
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 5e-06,
+   "below_005": 16,
+   "corrected_below_005": null
+  },
+  {
+   "family": "coupling-landscape",
+   "file": "step12_position_coupling.json",
+   "view_tier": "View 2, T5",
+   "test": "Spearman coupling of the landscape values at the confirmed positions, at three levels",
+   "p_value": "asymptotic t",
+   "tests": 9,
+   "families": 3,
+   "tests_per_family": [
+    3,
+    3
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.0,
+   "below_005": 9,
+   "corrected_below_005": null
+  },
+  {
+   "family": "size-audit",
+   "file": "step9_size_confound_audit.json",
+   "view_tier": "audit",
+   "test": "Spearman correlation of each feature with nuclear area",
+   "p_value": "asymptotic t",
+   "tests": 71,
+   "families": 4,
+   "tests_per_family": [
+    14,
+    21
+   ],
+   "correction": "Holm",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 1.2583082137056485e-36,
+   "below_005": 49,
+   "corrected_below_005": 17
+  },
+  {
+   "family": "count-nonlinearity",
+   "file": "step13_count_nonlinearity.json",
+   "view_tier": "audit",
+   "test": "residual correlation of each feature with the count after the linear and the quadratic term",
+   "p_value": "asymptotic t",
+   "tests": 83,
+   "families": 4,
+   "tests_per_family": [
+    15,
+    25
+   ],
+   "correction": "none stored",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 2.5327915009497456e-120,
+   "below_005": 52,
+   "corrected_below_005": null
+  },
+  {
+   "family": "hole-size",
+   "file": "step21_hole_frequency.json",
+   "view_tier": "View 1, T1",
+   "test": "share of holes born beyond a scale, U87 against NHDF, raw and count-removed",
+   "p_value": "as stored",
+   "tests": 12,
+   "families": 2,
+   "tests_per_family": [
+    6,
+    6
+   ],
+   "correction": "Holm",
+   "permutations": null,
+   "smallest_attainable": null,
+   "smallest_stored": 0.0001663787205146379,
+   "below_005": 4,
+   "corrected_below_005": 4
+  }
+ ],
+ "reanalyses": [
+  {
+   "analysis": "coupling at five levels of control, inference by bootstrap interval (20)",
+   "files": [
+    "step20_coupling_controls.json"
+   ],
+   "stored_p_values": 185
+  },
+  {
+   "analysis": "count and area adjustments of the medoid tests (26, 26c, 26d)",
+   "files": [
+    "step26_count_adjustment_sensitivity.json",
+    "step26c_capped_count_adjustment.json",
+    "step26d_area_adjustment_sensitivity.json"
+   ],
+   "stored_p_values": 782
+  },
+  {
+   "analysis": "stratified permutation on the real matrices (27b)",
+   "files": [
+    "step27b_stratified_permutation.json"
+   ],
+   "stored_p_values": 328
+  },
+  {
+   "analysis": "area-conditional energy test (27e)",
+   "files": [
+    "step27e_area_stratified_energy.json"
+   ],
+   "stored_p_values": 164
+  },
+  {
+   "analysis": "energy permutation test on draw-averaged matrices (28d)",
+   "files": [
+    "step28d_bagged_estimates.json"
+   ],
+   "stored_p_values": 939
+  }
+ ]
+}

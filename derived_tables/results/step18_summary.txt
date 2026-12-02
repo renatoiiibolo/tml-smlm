@@ -1,0 +1,10 @@
+step18_leading_descriptor_loto_check -- summary
+======================================================================
+
+Does Figure 4's leading-descriptor selection, and the SNR/monotonicity
+statistics behind it, survive dropping any single timepoint?
+
+kuentzelmann/53BP1: pick=noise_h1_betti_mean  stable=1/6  formula_agrees_with_manuscript=False
+kuentzelmann/yH2AX: pick=scaleC_h1_betti_var  stable=0/6  formula_agrees_with_manuscript=False
+hahn/Mre11: pick=scaleC_h1_landscape_peak_t  stable=7/7  formula_agrees_with_manuscript=True
+hahn/yH2AX: pick=scaleC_h0_betti_var  stable=7/7  formula_agrees_with_manuscript=True

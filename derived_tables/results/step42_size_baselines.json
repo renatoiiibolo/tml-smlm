@@ -1,0 +1,342 @@
+{
+ "repeats": 10,
+ "margin": 0.05,
+ "grid_nm": "4000/2000",
+ "feature_sets": {
+  "S": 1,
+  "A": 1,
+  "CA": 3,
+  "T6": 6,
+  "F6": 6,
+  "T": 10,
+  "TCA": 13
+ },
+ "strata": {
+  "kuentzelmann/53BP1/all": {
+   "nuclei": 326,
+   "cancer": 161,
+   "normal": 165,
+   "sets": {
+    "S": {
+     "ba": 0.6109,
+     "sd_folds": 0.0533
+    },
+    "A": {
+     "ba": 0.5211,
+     "sd_folds": 0.0534
+    },
+    "CA": {
+     "ba": 0.7703,
+     "sd_folds": 0.0538
+    },
+    "T6": {
+     "ba": 0.6661,
+     "sd_folds": 0.054
+    },
+    "F6": {
+     "ba": 0.6279,
+     "sd_folds": 0.0458
+    },
+    "T": {
+     "ba": 0.6677,
+     "sd_folds": 0.0492
+    },
+    "TCA": {
+     "ba": 0.75,
+     "sd_folds": 0.0442
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": false,
+   "step3_raw_ba_scale_C": 0.668,
+   "T_minus_step3": -0.000311
+  },
+  "kuentzelmann/53BP1/irradiated": {
+   "nuclei": 284,
+   "cancer": 139,
+   "normal": 145,
+   "sets": {
+    "S": {
+     "ba": 0.5767,
+     "sd_folds": 0.0577
+    },
+    "A": {
+     "ba": 0.5184,
+     "sd_folds": 0.0479
+    },
+    "CA": {
+     "ba": 0.7604,
+     "sd_folds": 0.0491
+    },
+    "T6": {
+     "ba": 0.6307,
+     "sd_folds": 0.0494
+    },
+    "F6": {
+     "ba": 0.5722,
+     "sd_folds": 0.0599
+    },
+    "T": {
+     "ba": 0.6217,
+     "sd_folds": 0.0629
+    },
+    "TCA": {
+     "ba": 0.7322,
+     "sd_folds": 0.0547
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": true,
+   "step3_raw_ba_scale_C": 0.6235,
+   "T_minus_step3": -0.001772
+  },
+  "kuentzelmann/yH2AX/all": {
+   "nuclei": 326,
+   "cancer": 161,
+   "normal": 165,
+   "sets": {
+    "S": {
+     "ba": 0.5978,
+     "sd_folds": 0.0434
+    },
+    "A": {
+     "ba": 0.5211,
+     "sd_folds": 0.0534
+    },
+    "CA": {
+     "ba": 0.7009,
+     "sd_folds": 0.0616
+    },
+    "T6": {
+     "ba": 0.6379,
+     "sd_folds": 0.0475
+    },
+    "F6": {
+     "ba": 0.5887,
+     "sd_folds": 0.0575
+    },
+    "T": {
+     "ba": 0.6283,
+     "sd_folds": 0.0498
+    },
+    "TCA": {
+     "ba": 0.6773,
+     "sd_folds": 0.0443
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": false,
+   "step3_raw_ba_scale_C": 0.6295,
+   "T_minus_step3": -0.001186
+  },
+  "kuentzelmann/yH2AX/irradiated": {
+   "nuclei": 284,
+   "cancer": 139,
+   "normal": 145,
+   "sets": {
+    "S": {
+     "ba": 0.5838,
+     "sd_folds": 0.0642
+    },
+    "A": {
+     "ba": 0.5184,
+     "sd_folds": 0.0479
+    },
+    "CA": {
+     "ba": 0.7149,
+     "sd_folds": 0.054
+    },
+    "T6": {
+     "ba": 0.6075,
+     "sd_folds": 0.0634
+    },
+    "F6": {
+     "ba": 0.5804,
+     "sd_folds": 0.0504
+    },
+    "T": {
+     "ba": 0.6122,
+     "sd_folds": 0.0584
+    },
+    "TCA": {
+     "ba": 0.6754,
+     "sd_folds": 0.0574
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": false,
+   "step3_raw_ba_scale_C": 0.6126,
+   "T_minus_step3": -0.000363
+  },
+  "hahn/Mre11/all": {
+   "nuclei": 550,
+   "cancer": 287,
+   "normal": 263,
+   "sets": {
+    "S": {
+     "ba": 0.6189,
+     "sd_folds": 0.0311
+    },
+    "A": {
+     "ba": 0.7109,
+     "sd_folds": 0.0397
+    },
+    "CA": {
+     "ba": 0.8446,
+     "sd_folds": 0.0362
+    },
+    "T6": {
+     "ba": 0.6961,
+     "sd_folds": 0.049
+    },
+    "F6": {
+     "ba": 0.762,
+     "sd_folds": 0.0334
+    },
+    "T": {
+     "ba": 0.7117,
+     "sd_folds": 0.0437
+    },
+    "TCA": {
+     "ba": 0.8707,
+     "sd_folds": 0.0298
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": true,
+   "step3_raw_ba_scale_C": 0.7122,
+   "T_minus_step3": -0.000511
+  },
+  "hahn/Mre11/irradiated": {
+   "nuclei": 284,
+   "cancer": 142,
+   "normal": 142,
+   "sets": {
+    "S": {
+     "ba": 0.607,
+     "sd_folds": 0.055
+    },
+    "A": {
+     "ba": 0.7,
+     "sd_folds": 0.0583
+    },
+    "CA": {
+     "ba": 0.8257,
+     "sd_folds": 0.0419
+    },
+    "T6": {
+     "ba": 0.6728,
+     "sd_folds": 0.0663
+    },
+    "F6": {
+     "ba": 0.7353,
+     "sd_folds": 0.0546
+    },
+    "T": {
+     "ba": 0.677,
+     "sd_folds": 0.0514
+    },
+    "TCA": {
+     "ba": 0.8601,
+     "sd_folds": 0.0397
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": true,
+   "step3_raw_ba_scale_C": 0.677,
+   "T_minus_step3": 3.2e-05
+  },
+  "hahn/yH2AX/all": {
+   "nuclei": 550,
+   "cancer": 287,
+   "normal": 263,
+   "sets": {
+    "S": {
+     "ba": 0.7222,
+     "sd_folds": 0.0438
+    },
+    "A": {
+     "ba": 0.7109,
+     "sd_folds": 0.0397
+    },
+    "CA": {
+     "ba": 0.8726,
+     "sd_folds": 0.0306
+    },
+    "T6": {
+     "ba": 0.7847,
+     "sd_folds": 0.0391
+    },
+    "F6": {
+     "ba": 0.8255,
+     "sd_folds": 0.0311
+    },
+    "T": {
+     "ba": 0.8346,
+     "sd_folds": 0.0319
+    },
+    "TCA": {
+     "ba": 0.907,
+     "sd_folds": 0.0285
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": false,
+   "step3_raw_ba_scale_C": 0.8344,
+   "T_minus_step3": 0.000183
+  },
+  "hahn/yH2AX/irradiated": {
+   "nuclei": 284,
+   "cancer": 142,
+   "normal": 142,
+   "sets": {
+    "S": {
+     "ba": 0.6959,
+     "sd_folds": 0.0511
+    },
+    "A": {
+     "ba": 0.7,
+     "sd_folds": 0.0583
+    },
+    "CA": {
+     "ba": 0.8604,
+     "sd_folds": 0.0441
+    },
+    "T6": {
+     "ba": 0.7274,
+     "sd_folds": 0.0545
+    },
+    "F6": {
+     "ba": 0.8091,
+     "sd_folds": 0.0587
+    },
+    "T": {
+     "ba": 0.7966,
+     "sd_folds": 0.0556
+    },
+    "TCA": {
+     "ba": 0.8872,
+     "sd_folds": 0.0451
+    }
+   },
+   "R1_size_carries": true,
+   "R2_topology_adds": false,
+   "R3_fixed_grid_changes": true,
+   "step3_raw_ba_scale_C": 0.7963,
+   "T_minus_step3": 0.000326
+  }
+ },
+ "readings": {
+  "R1_size_carries": 8,
+  "R2_topology_adds": 0,
+  "R3_fixed_grid_changes": 4
+ },
+ "strata_count": 8
+}

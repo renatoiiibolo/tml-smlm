@@ -1,0 +1,28 @@
+step45_coupling_capped_count: the coupling difference with the count that enters the diagram (c* = min(n_localisations, 2,000))
+==============================================================================================================
+
+T1 kuentzelmann  all        timepoint_count        U87 minus normal: difference 0.2485 interval [0.0501, 0.4635], null mean 0.119, null sd 0.096, p 0.0828, free share 0.94 (identified), cells 14, n 161+165; read
+T2 kuentzelmann  all        timepoint_count        U87 minus normal: difference 0.2725 interval [0.0632, 0.4803], null mean 0.123, null sd 0.096, p 0.0540, free share 0.94 (identified), cells 14, n 161+165; NOT read (null mean not near zero)
+T1 kuentzelmann  all        timepoint_count_area   U87 minus normal: difference 0.3639 interval [0.1411, 0.5755], null mean 0.115, null sd 0.099, p 0.0050, free share 0.94 (identified), cells 14, n 161+165; read
+T2 kuentzelmann  all        timepoint_count_area   U87 minus normal: difference 0.3555 interval [0.1379, 0.5708], null mean 0.123, null sd 0.100, p 0.0078, free share 0.94 (identified), cells 14, n 161+165; NOT read (null mean not near zero)
+T1 kuentzelmann  irradiated timepoint_count        U87 minus normal: difference 0.2601 interval [0.0569, 0.4856], null mean 0.083, null sd 0.108, p 0.0476, free share 0.96 (identified), cells 12, n 139+145; read
+T2 kuentzelmann  irradiated timepoint_count        U87 minus normal: difference 0.2789 interval [0.0562, 0.5023], null mean 0.088, null sd 0.108, p 0.0372, free share 0.96 (identified), cells 12, n 139+145; NOT read (null mean not near zero)
+T1 kuentzelmann  irradiated timepoint_count_area   U87 minus normal: difference 0.3521 interval [0.1228, 0.5752], null mean 0.075, null sd 0.108, p 0.0052, free share 0.96 (identified), cells 12, n 139+145; read
+T2 kuentzelmann  irradiated timepoint_count_area   U87 minus normal: difference 0.3471 interval [0.1208, 0.5608], null mean 0.081, null sd 0.109, p 0.0064, free share 0.96 (identified), cells 12, n 139+145; NOT read (null mean not near zero)
+T1 hahn          all        timepoint_count        MCF7 minus normal: difference -0.0120 interval [-0.1831, 0.1771], null mean 0.008, null sd 0.078, p 0.8760, free share 0.96 (identified), cells 16, n 287+263; read
+T2 hahn          all        timepoint_count        MCF7 minus normal: difference 0.0477 interval [-0.1141, 0.2332], null mean 0.018, null sd 0.084, p 0.5778, free share 0.96 (identified), cells 16, n 287+263; read
+T1 hahn          all        timepoint_count_area   MCF7 minus normal: difference -0.0399 interval [-0.204, 0.1356], null mean 0.007, null sd 0.086, p 0.6458, free share 0.96 (identified), cells 16, n 287+263; read
+T2 hahn          all        timepoint_count_area   MCF7 minus normal: difference 0.0461 interval [-0.1203, 0.2469], null mean 0.019, null sd 0.089, p 0.6114, free share 0.96 (identified), cells 16, n 287+263; read
+T1 hahn          irradiated timepoint_count        MCF7 minus normal: difference 0.1320 interval [-0.1015, 0.3884], null mean -0.001, null sd 0.116, p 0.2566, free share 0.93 (identified), cells 14, n 142+142; read
+T2 hahn          irradiated timepoint_count        MCF7 minus normal: difference 0.1650 interval [-0.0661, 0.4496], null mean 0.029, null sd 0.123, p 0.1964, free share 0.93 (identified), cells 14, n 142+142; read
+T1 hahn          irradiated timepoint_count_area   MCF7 minus normal: difference 0.2281 interval [-0.0091, 0.4696], null mean 0.003, null sd 0.119, p 0.0556, free share 0.93 (identified), cells 14, n 142+142; read
+T2 hahn          irradiated timepoint_count_area   MCF7 minus normal: difference 0.2658 interval [0.0298, 0.5284], null mean 0.027, null sd 0.131, p 0.0440, free share 0.93 (identified), cells 14, n 142+142; read
+
+Size and power on the Kuentzelmann design: 200 studies per D, 499 permutations, rho of NHDF 0.16, rho of U87 0.16 + D; rejection rate at p < 0.05 (two-sided)
+  D 0.00: declared 0.140, T1 0.115, T2 0.070 (median null mean of T2 -0.036)
+  D 0.15: declared 0.480, T1 0.460, T2 0.190 (median null mean of T2 -0.007)
+  D 0.25: declared 0.640, T1 0.710, T2 0.520 (median null mean of T2 0.016)
+  D 0.37: declared 0.915, T1 0.975, T2 0.895 (median null mean of T2 0.042)
+  declared: outside the zone 0.025 to 0.075 at D = 0 (rate 0.140)
+  T1: outside the zone 0.025 to 0.075 at D = 0 (rate 0.115)
+  T2: calibrated at D = 0 (rate 0.070)

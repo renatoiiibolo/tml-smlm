@@ -1,0 +1,250 @@
+step2_cluster_presence — model summaries
+==============================================================================
+
+Cross-reference, step1 Scale-A degeneracy report (Section 12, item 1):
+  hahn__HGF: frac_degenerate=0.3441  flagged=True
+  hahn__MCF7: frac_degenerate=0.676  flagged=True
+  kuentzelmann__NHDF: frac_degenerate=0.3758  flagged=True
+  kuentzelmann__U87: frac_degenerate=0.7516  flagged=True
+
+SOURCE: kuentzelmann
+------------------------------------------------------------
+
+==================================================
+Model: main_effects
+Formula/label: has_clusters ~ C(cell_type) + C(marker) + C(timepoint_label)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                  652
+Model:                          Logit   Df Residuals:                      643
+Method:                           MLE   Df Model:                            8
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.1946
+Time:                        20:32:29   Log-Likelihood:                -345.07
+converged:                       True   LL-Null:                       -428.43
+Covariance Type:            nonrobust   LLR p-value:                 6.266e-32
+=================================================================================================
+                                    coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                         1.0612      0.261      4.069      0.000       0.550       1.572
+C(cell_type)[T.U87]              -1.8439      0.198     -9.292      0.000      -2.233      -1.455
+C(marker)[T.53BP1]                0.3633      0.187      1.945      0.052      -0.003       0.730
+C(timepoint_label)[T.0.5h]        0.6972      0.334      2.085      0.037       0.042       1.353
+C(timepoint_label)[T.1h]          0.7581      0.328      2.311      0.021       0.115       1.401
+C(timepoint_label)[T.24h]         0.6843      0.338      2.024      0.043       0.022       1.347
+C(timepoint_label)[T.4h]         -0.2263      0.333     -0.680      0.497      -0.879       0.426
+C(timepoint_label)[T.8h]          1.5807      0.363      4.351      0.000       0.869       2.293
+C(timepoint_label)[T.control]    -1.1820      0.342     -3.459      0.001      -1.852      -0.512
+=================================================================================================
+
+==================================================
+Model: interaction_marker
+Formula/label: has_clusters ~ C(cell_type) * C(marker) + C(timepoint_label)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                  652
+Model:                          Logit   Df Residuals:                      642
+Method:                           MLE   Df Model:                            9
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.1954
+Time:                        20:32:29   Log-Likelihood:                -344.72
+converged:                       True   LL-Null:                       -428.43
+Covariance Type:            nonrobust   LLR p-value:                 2.130e-31
+==========================================================================================================
+                                             coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------
+Intercept                                  1.1483      0.283      4.051      0.000       0.593       1.704
+C(cell_type)[T.U87]                       -1.9973      0.273     -7.316      0.000      -2.532      -1.462
+C(marker)[T.53BP1]                         0.1730      0.294      0.588      0.557      -0.404       0.750
+C(timepoint_label)[T.0.5h]                 0.6991      0.335      2.087      0.037       0.043       1.356
+C(timepoint_label)[T.1h]                   0.7604      0.328      2.315      0.021       0.117       1.404
+C(timepoint_label)[T.24h]                  0.6862      0.339      2.027      0.043       0.023       1.350
+C(timepoint_label)[T.4h]                  -0.2265      0.333     -0.680      0.497      -0.879       0.426
+C(timepoint_label)[T.8h]                   1.5872      0.364      4.359      0.000       0.874       2.301
+C(timepoint_label)[T.control]             -1.1794      0.341     -3.456      0.001      -1.848      -0.511
+C(cell_type)[T.U87]:C(marker)[T.53BP1]     0.3171      0.381      0.833      0.405      -0.429       1.063
+==========================================================================================================
+
+==================================================
+Model: interaction_timepoint_descriptive
+Formula/label: has_clusters ~ C(cell_type) * C(timepoint_label) + C(marker)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                  652
+Model:                          Logit   Df Residuals:                      637
+Method:                           MLE   Df Model:                           14
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.2724
+Time:                        20:32:29   Log-Likelihood:                -311.71
+converged:                      False   LL-Null:                       -428.43
+Covariance Type:            nonrobust   LLR p-value:                 7.539e-42
+=====================================================================================================================
+                                                        coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------------
+Intercept                                             0.8125      0.316      2.572      0.010       0.193       1.432
+C(cell_type)[T.U87]                                  -1.3865      0.432     -3.207      0.001      -2.234      -0.539
+C(timepoint_label)[T.0.5h]                            0.9462      0.532      1.778      0.075      -0.097       1.989
+C(timepoint_label)[T.1h]                             27.3094   1.98e+05      0.000      1.000   -3.88e+05    3.88e+05
+C(timepoint_label)[T.24h]                            -0.0746      0.447     -0.167      0.868      -0.951       0.802
+C(timepoint_label)[T.4h]                              1.2528      0.608      2.062      0.039       0.062       2.444
+C(timepoint_label)[T.8h]                              0.3319      0.468      0.709      0.478      -0.585       1.249
+C(timepoint_label)[T.control]                        -0.6055      0.444     -1.364      0.173      -1.475       0.264
+C(marker)[T.53BP1]                                    0.4050      0.198      2.051      0.040       0.018       0.792
+C(cell_type)[T.U87]:C(timepoint_label)[T.0.5h]       -0.4868      0.683     -0.713      0.476      -1.825       0.851
+C(cell_type)[T.U87]:C(timepoint_label)[T.1h]        -27.2513   1.98e+05     -0.000      1.000   -3.88e+05    3.88e+05
+C(cell_type)[T.U87]:C(timepoint_label)[T.24h]         1.2156      0.633      1.920      0.055      -0.025       2.456
+C(cell_type)[T.U87]:C(timepoint_label)[T.4h]         -2.8426      0.833     -3.412      0.001      -4.475      -1.210
+C(cell_type)[T.U87]:C(timepoint_label)[T.8h]          1.9153      0.693      2.764      0.006       0.557       3.273
+C(cell_type)[T.U87]:C(timepoint_label)[T.control]    -1.6557      0.807     -2.053      0.040      -3.237      -0.075
+=====================================================================================================================
+
+==================================================
+Model: sham_exclusion
+Formula/label: irradiated only (single-aliquot control dropped)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                  568
+Model:                          Logit   Df Residuals:                      560
+Method:                           MLE   Df Model:                            7
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.1437
+Time:                        20:32:29   Log-Likelihood:                -305.04
+converged:                       True   LL-Null:                       -356.24
+Covariance Type:            nonrobust   LLR p-value:                 3.439e-19
+==============================================================================================
+                                 coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+Intercept                      0.9728      0.261      3.722      0.000       0.461       1.485
+C(cell_type)[T.U87]           -1.6946      0.209     -8.106      0.000      -2.104      -1.285
+C(marker)[T.53BP1]             0.3901      0.198      1.965      0.049       0.001       0.779
+C(timepoint_label)[T.0.5h]     0.6723      0.330      2.035      0.042       0.025       1.320
+C(timepoint_label)[T.1h]       0.7294      0.324      2.251      0.024       0.094       1.365
+C(timepoint_label)[T.24h]      0.6598      0.334      1.976      0.048       0.005       1.314
+C(timepoint_label)[T.4h]      -0.2269      0.328     -0.691      0.489      -0.870       0.416
+C(timepoint_label)[T.8h]       1.5390      0.360      4.272      0.000       0.833       2.245
+==============================================================================================
+
+Note: Compare OR and direction with main_effects. Discordance (different direction, or p crossing 0.05) would suggest the cluster-presence asymmetry is driven by the control condition rather than holding across the repair window.
+
+
+SOURCE: hahn
+------------------------------------------------------------
+
+==================================================
+Model: main_effects
+Formula/label: has_clusters ~ C(cell_type) + C(marker) + C(timepoint_label)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                 1100
+Model:                          Logit   Df Residuals:                     1091
+Method:                           MLE   Df Model:                            8
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.2164
+Time:                        20:32:29   Log-Likelihood:                -554.63
+converged:                       True   LL-Null:                       -707.76
+Covariance Type:            nonrobust   LLR p-value:                 1.908e-61
+==============================================================================================
+                                 coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+Intercept                      0.8757      0.212      4.129      0.000       0.460       1.291
+C(cell_type)[T.MCF7]          -1.2661      0.154     -8.203      0.000      -1.569      -0.964
+C(marker)[T.Mre11]            -1.8687      0.160    -11.703      0.000      -2.182      -1.556
+C(timepoint_label)[T.0.5h]     1.1700      0.261      4.490      0.000       0.659       1.681
+C(timepoint_label)[T.1h]       1.7612      0.274      6.418      0.000       1.223       2.299
+C(timepoint_label)[T.24h]      2.3388      0.290      8.071      0.000       1.771       2.907
+C(timepoint_label)[T.2h]       2.0199      0.284      7.121      0.000       1.464       2.576
+C(timepoint_label)[T.3h]       1.9306      0.281      6.874      0.000       1.380       2.481
+C(timepoint_label)[T.48h]      1.9249      0.277      6.949      0.000       1.382       2.468
+==============================================================================================
+
+==================================================
+Model: interaction_marker
+Formula/label: has_clusters ~ C(cell_type) * C(marker) + C(timepoint_label)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                 1100
+Model:                          Logit   Df Residuals:                     1090
+Method:                           MLE   Df Model:                            9
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.2164
+Time:                        20:32:29   Log-Likelihood:                -554.58
+converged:                       True   LL-Null:                       -707.76
+Covariance Type:            nonrobust   LLR p-value:                 1.167e-60
+===========================================================================================================
+                                              coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------
+Intercept                                   0.9183      0.255      3.598      0.000       0.418       1.419
+C(cell_type)[T.MCF7]                       -1.3319      0.265     -5.021      0.000      -1.852      -0.812
+C(marker)[T.Mre11]                         -1.9325      0.263     -7.341      0.000      -2.449      -1.417
+C(timepoint_label)[T.0.5h]                  1.1751      0.262      4.490      0.000       0.662       1.688
+C(timepoint_label)[T.1h]                    1.7653      0.275      6.416      0.000       1.226       2.305
+C(timepoint_label)[T.24h]                   2.3414      0.290      8.069      0.000       1.773       2.910
+C(timepoint_label)[T.2h]                    2.0232      0.284      7.120      0.000       1.466       2.580
+C(timepoint_label)[T.3h]                    1.9340      0.281      6.874      0.000       1.383       2.485
+C(timepoint_label)[T.48h]                   1.9287      0.278      6.947      0.000       1.385       2.473
+C(cell_type)[T.MCF7]:C(marker)[T.Mre11]     0.0991      0.323      0.307      0.759      -0.534       0.732
+===========================================================================================================
+
+==================================================
+Model: interaction_timepoint_descriptive
+Formula/label: has_clusters ~ C(cell_type) * C(timepoint_label) + C(marker)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                 1100
+Model:                          Logit   Df Residuals:                     1085
+Method:                           MLE   Df Model:                           14
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.2382
+Time:                        20:32:29   Log-Likelihood:                -539.19
+converged:                       True   LL-Null:                       -707.76
+Covariance Type:            nonrobust   LLR p-value:                 2.046e-63
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                           0.1065      0.269      0.396      0.692      -0.420       0.633
+C(cell_type)[T.MCF7]                                0.3502      0.365      0.958      0.338      -0.366       1.067
+C(timepoint_label)[T.0.5h]                          2.1467      0.390      5.511      0.000       1.383       2.910
+C(timepoint_label)[T.1h]                            3.0306      0.448      6.765      0.000       2.153       3.909
+C(timepoint_label)[T.24h]                           2.7947      0.420      6.658      0.000       1.972       3.617
+C(timepoint_label)[T.2h]                            3.2362      0.476      6.797      0.000       2.303       4.169
+C(timepoint_label)[T.3h]                            2.8856      0.452      6.387      0.000       2.000       3.771
+C(timepoint_label)[T.48h]                           3.2551      0.458      7.111      0.000       2.358       4.152
+C(marker)[T.Mre11]                                 -1.9212      0.163    -11.813      0.000      -2.240      -1.602
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.0.5h]    -1.9274      0.522     -3.695      0.000      -2.950      -0.905
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.1h]      -2.3437      0.568     -4.126      0.000      -3.457      -1.230
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.24h]     -1.0349      0.557     -1.859      0.063      -2.126       0.056
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.2h]      -2.2283      0.592     -3.764      0.000      -3.388      -1.068
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.3h]      -1.8410      0.570     -3.229      0.001      -2.959      -0.723
+C(cell_type)[T.MCF7]:C(timepoint_label)[T.48h]     -2.4379      0.577     -4.226      0.000      -3.569      -1.307
+===================================================================================================================
+
+==================================================
+Model: sham_exclusion
+Formula/label: irradiated only (matched-sham rows dropped)
+==================================================
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:           has_clusters   No. Observations:                  568
+Model:                          Logit   Df Residuals:                      559
+Method:                           MLE   Df Model:                            8
+Date:                Tue, 21 Jul 2026   Pseudo R-squ.:                  0.3652
+Time:                        20:32:29   Log-Likelihood:                -214.36
+converged:                       True   LL-Null:                       -337.70
+Covariance Type:            nonrobust   LLR p-value:                 8.720e-49
+==============================================================================================
+                                 coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+Intercept                     -0.0518      0.322     -0.161      0.872      -0.683       0.580
+C(cell_type)[T.MCF7]          -0.4372      0.241     -1.811      0.070      -0.910       0.036
+C(marker)[T.Mre11]            -2.9740      0.352     -8.440      0.000      -3.665      -2.283
+C(timepoint_label)[T.0.5h]     2.9975      0.472      6.344      0.000       2.072       3.924
+C(timepoint_label)[T.1h]       4.7210      0.568      8.310      0.000       3.607       5.835
+C(timepoint_label)[T.24h]      3.2431      0.487      6.661      0.000       2.289       4.197
+C(timepoint_label)[T.2h]       4.8714      0.583      8.351      0.000       3.728       6.015
+C(timepoint_label)[T.3h]       4.1269      0.522      7.899      0.000       3.103       5.151
+C(timepoint_label)[T.48h]      3.2431      0.487      6.661      0.000       2.289       4.197
+==============================================================================================
+
+Note: Compare OR and direction with main_effects. Discordance (different direction, or p crossing 0.05) would suggest the cluster-presence asymmetry is driven by the control condition rather than holding across the repair window.
+
+

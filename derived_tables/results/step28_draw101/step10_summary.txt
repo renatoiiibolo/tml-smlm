@@ -1,0 +1,33 @@
+step10_sparse_localization_robustness — summary
+======================================================================
+
+[CV-seed sensitivity]
+  hahn/Mre11/scaleC_h0/lambda1: resid_ba_mean=0.6478 range=0.0144 mean_jaccard=1.0 min_jaccard=1.0
+  kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba_mean=0.5583 range=0.0236 mean_jaccard=0.2231 min_jaccard=0.0
+  hahn/yH2AX/noise_h1/lambda2: resid_ba_mean=0.64 range=0.02 mean_jaccard=0.3685 min_jaccard=0.0952
+
+[Leave-one-timepoint-out]
+  hahn/Mre11/scaleC_h0/lambda1: full_ba=0.647835816833009
+    0.16h: delta_ba=+0.0040 jaccard_vs_full=1.0
+    0.5h: delta_ba=+0.0101 jaccard_vs_full=1.0
+    1h: delta_ba=+0.0001 jaccard_vs_full=1.0
+    24h: delta_ba=-0.0134 jaccard_vs_full=1.0
+    2h: delta_ba=+0.0220 jaccard_vs_full=1.0
+    3h: delta_ba=-0.0076 jaccard_vs_full=0.5
+    48h: delta_ba=-0.0026 jaccard_vs_full=1.0
+  kuentzelmann/yH2AX/scaleC_h1/lambda1: full_ba=0.5546401515151516
+    0.08h: delta_ba=+0.0036 jaccard_vs_full=0.3333
+    0.5h: delta_ba=+0.0117 jaccard_vs_full=0.0
+    1h: delta_ba=+0.0009 jaccard_vs_full=0.0833
+    24h: delta_ba=+0.0025 jaccard_vs_full=0.0
+    4h: delta_ba=+0.0067 jaccard_vs_full=0.0
+    8h: delta_ba=-0.0141 jaccard_vs_full=0.0385
+    control: delta_ba=+0.0501 jaccard_vs_full=0.0
+  hahn/yH2AX/noise_h1/lambda2: full_ba=0.6516602834095899
+    0.16h: delta_ba=-0.0340 jaccard_vs_full=0.3448
+    0.5h: delta_ba=-0.0741 jaccard_vs_full=0.2917
+    1h: delta_ba=-0.0850 jaccard_vs_full=0.3182
+    24h: delta_ba=-0.0080 jaccard_vs_full=0.0741
+    2h: delta_ba=-0.0087 jaccard_vs_full=0.3077
+    3h: delta_ba=-0.0253 jaccard_vs_full=0.1304
+    48h: delta_ba=+0.0226 jaccard_vs_full=0.1667

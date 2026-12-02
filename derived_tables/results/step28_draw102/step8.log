@@ -1,0 +1,60 @@
+02:04:51 [INFO] ======================================================================
+02:04:51 [INFO] step8_paired_cross_marker — within-nucleus coupling (View 3, T5)
+02:04:51 [INFO] ======================================================================
+02:04:51 [INFO] Loaded manifest (1752 rows) and feature matrix (1752 rows)
+02:04:51 [INFO] Control references available for: [('hahn', 'HGF', 'Mre11'), ('hahn', 'HGF', 'yH2AX'), ('hahn', 'MCF7', 'Mre11'), ('hahn', 'MCF7', 'yH2AX'), ('kuentzelmann', 'NHDF', '53BP1'), ('kuentzelmann', 'NHDF', 'yH2AX'), ('kuentzelmann', 'U87', '53BP1'), ('kuentzelmann', 'U87', 'yH2AX')]
+02:04:51 [INFO] 
+[kuentzelmann/NHDF] 53BP1 vs yH2AX
+02:05:00 [INFO]   kuentzelmann/NHDF (53BP1 vs yH2AX): 165 pairs built. Excluded: 0 no co_stain_partner, 0 partner marker != yH2AX, 0 co_stain_size_check != agree, 0 no control reference, 0 diagram/feature-row load failure
+02:05:00 [INFO]     Primary (timepoint-resid): n=165 rho=0.313 p=4.242e-05  (raw pooled rho=0.3854, confounded)
+02:05:00 [INFO]     Primary (timepoint+count-resid): n=165 rho=0.2167 p=0.005185
+02:05:00 [INFO]     0.08h: n=28 rho=0.4204 p=0.025929
+02:05:00 [INFO]     0.5h: n=24 rho=0.5835 p=0.002763
+02:05:00 [INFO]     1h: n=25 rho=0.5108 p=0.009079
+02:05:00 [INFO]     24h: n=23 rho=0.5603 p=0.005427
+02:05:00 [INFO]     4h: n=21 rho=-0.6078 p=0.00347
+02:05:00 [INFO]     8h: n=24 rho=0.1339 p=0.532736
+02:05:00 [INFO]     control: n=20 rho=0.2541 p=0.279598
+02:05:00 [INFO] 
+[kuentzelmann/U87] 53BP1 vs yH2AX
+02:05:00 [INFO]   kuentzelmann/U87 (53BP1 vs yH2AX): 161 pairs built. Excluded: 0 no co_stain_partner, 0 partner marker != yH2AX, 0 co_stain_size_check != agree, 0 no control reference, 0 diagram/feature-row load failure
+02:05:00 [INFO]     Primary (timepoint-resid): n=161 rho=0.6622 p=1.129e-21  (raw pooled rho=0.7411, confounded)
+02:05:00 [INFO]     Primary (timepoint+count-resid): n=161 rho=0.5618 p=8.945e-15
+02:05:00 [INFO]     0.08h: n=22 rho=0.5562 p=0.007189
+02:05:00 [INFO]     0.5h: n=23 rho=0.7342 p=6.659e-05
+02:05:00 [INFO]     1h: n=26 rho=0.6725 p=0.0001677
+02:05:00 [INFO]     24h: n=22 rho=0.7188 p=0.000164
+02:05:00 [INFO]     4h: n=20 rho=0.6466 p=0.002064
+02:05:00 [INFO]     8h: n=26 rho=0.6369 p=0.0004674
+02:05:00 [INFO]     control: n=22 rho=0.6601 p=0.0008292
+02:05:00 [INFO] 
+[hahn/HGF] Mre11 vs yH2AX
+02:05:13 [INFO]   hahn/HGF (Mre11 vs yH2AX): 263 pairs built. Excluded: 0 no co_stain_partner, 0 partner marker != yH2AX, 0 co_stain_size_check != agree, 0 no control reference, 0 diagram/feature-row load failure
+02:05:13 [INFO]     Primary (timepoint-resid): n=263 rho=0.1622 p=0.008424  (raw pooled rho=0.1987, confounded)
+02:05:13 [INFO]     Primary (timepoint+count-resid): n=263 rho=0.1728 p=0.004943
+02:05:13 [INFO]     0.16h: n=39 rho=0.0775 p=0.638976
+02:05:13 [INFO]     0.5h: n=39 rho=0.1354 p=0.411071
+02:05:13 [INFO]     1h: n=37 rho=0.215 p=0.201214
+02:05:13 [INFO]     24h: n=40 rho=0.4178 p=0.007303
+02:05:13 [INFO]     2h: n=35 rho=0.1602 p=0.357869
+02:05:13 [INFO]     3h: n=33 rho=0.4629 p=0.006675
+02:05:13 [INFO]     48h: n=40 rho=0.3038 p=0.056718
+02:05:13 [INFO] 
+[hahn/MCF7] Mre11 vs yH2AX
+02:05:24 [INFO]   hahn/MCF7 (Mre11 vs yH2AX): 287 pairs built. Excluded: 0 no co_stain_partner, 0 partner marker != yH2AX, 0 co_stain_size_check != agree, 0 no control reference, 0 diagram/feature-row load failure
+02:05:24 [INFO]     Primary (timepoint-resid): n=287 rho=0.2937 p=4.052e-07  (raw pooled rho=0.2434, confounded)
+02:05:24 [INFO]     Primary (timepoint+count-resid): n=287 rho=0.2902 p=5.668e-07
+02:05:24 [INFO]     0.16h: n=40 rho=0.3906 p=0.012701
+02:05:24 [INFO]     0.5h: n=44 rho=0.2426 p=0.112633
+02:05:24 [INFO]     1h: n=41 rho=-0.066 p=0.68169
+02:05:24 [INFO]     24h: n=40 rho=0.3062 p=0.054662
+02:05:24 [INFO]     2h: n=40 rho=0.4614 p=0.002732
+02:05:24 [INFO]     3h: n=42 rho=0.2138 p=0.173891
+02:05:24 [INFO]     48h: n=40 rho=0.3452 p=0.029134
+02:05:24 [INFO] 
+Paired dataset -> results_draw102/step8_paired_dataset.csv
+02:05:24 [INFO] JSON results -> results_draw102/step8_paired_cross_marker.json
+02:05:24 [INFO] Summary -> results_draw102/step8_summary.txt
+02:05:24 [INFO] ======================================================================
+02:05:24 [INFO] step8 complete.
+02:05:24 [INFO] ======================================================================

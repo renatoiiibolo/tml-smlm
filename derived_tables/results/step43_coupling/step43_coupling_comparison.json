@@ -1,0 +1,84 @@
+{
+ "coefficients": [
+  {
+   "archive": "hahn",
+   "line": "HGF",
+   "n": 263,
+   "rho_max_norm": 0.1488,
+   "rho_euclid": 0.1567,
+   "ci_euclid": [
+    0.0269,
+    0.2925
+   ],
+   "within_tol": true
+  },
+  {
+   "archive": "hahn",
+   "line": "MCF7",
+   "n": 287,
+   "rho_max_norm": 0.2952,
+   "rho_euclid": 0.2845,
+   "ci_euclid": [
+    0.1601,
+    0.4089
+   ],
+   "within_tol": true
+  },
+  {
+   "archive": "kuentzelmann",
+   "line": "NHDF",
+   "n": 165,
+   "rho_max_norm": 0.1598,
+   "rho_euclid": 0.1116,
+   "ci_euclid": [
+    -0.0609,
+    0.2933
+   ],
+   "within_tol": true
+  },
+  {
+   "archive": "kuentzelmann",
+   "line": "U87",
+   "n": 161,
+   "rho_max_norm": 0.5339,
+   "rho_euclid": 0.5069,
+   "ci_euclid": [
+    0.3438,
+    0.6212
+   ],
+   "within_tol": true
+  }
+ ],
+ "differences": [
+  {
+   "archive": "hahn",
+   "difference_max_norm": 0.1464,
+   "difference_euclid": 0.1278,
+   "boot_ci_euclid": [
+    -0.0572,
+    0.3138
+   ],
+   "boot_ci_max_norm": [
+    -0.0328,
+    0.3158
+   ],
+   "same_sign": true
+  },
+  {
+   "archive": "kuentzelmann",
+   "difference_max_norm": 0.3741,
+   "difference_euclid": 0.3953,
+   "boot_ci_euclid": [
+    0.1497,
+    0.5991
+   ],
+   "boot_ci_max_norm": [
+    0.1506,
+    0.5865
+   ],
+   "same_sign": true
+  }
+ ],
+ "replicates": true,
+ "coef_tolerance": 0.05
+}

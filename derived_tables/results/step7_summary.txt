@@ -1,0 +1,24 @@
+step7_population_geometry — summary
+======================================================================
+
+[Section A: T1 existence, full population -- raw | residualized against n_localisations]
+  kuentzelmann/53BP1: U87 vs NHDF  raw observed=719.78 p=0.1119  |  resid observed=-328.62 p=0.8462
+  kuentzelmann/yH2AX: U87 vs NHDF  raw observed=622.34 p=0.7722  |  resid observed=92.79 p=0.1359
+  hahn/Mre11: MCF7 vs HGF  raw observed=865.88 p=0.002997  |  resid observed=134.22 p=0.000999
+  hahn/yH2AX: MCF7 vs HGF  raw observed=953.87 p=0.000999  |  resid observed=102.00 p=0.1159
+
+[Section B: T4a latest-timepoint test vs. own control -- raw | residualized]
+  kuentzelmann/NHDF/53BP1 @ 24h (latest tested): raw W2=1104.02 p=0.02597  |  resid W2=-108.35 p=0.7493
+  kuentzelmann/NHDF/yH2AX @ 24h (latest tested): raw W2=696.40 p=0.6204  |  resid W2=-33.69 p=0.4336
+  kuentzelmann/U87/53BP1 @ 24h (latest tested): raw W2=1450.19 p=0.008991  |  resid W2=129.27 p=0.002997
+  kuentzelmann/U87/yH2AX @ 24h (latest tested): raw W2=1213.38 p=0.001998  |  resid W2=135.60 p=0.03796
+  hahn/HGF/Mre11 @ 48h (latest tested): raw W2=895.96 p=0.1808  |  resid W2=-185.37 p=0.4535
+  hahn/HGF/yH2AX @ 48h (latest tested): raw W2=1096.30 p=0.000999  |  resid W2=-300.16 p=0.5704
+  hahn/MCF7/Mre11 @ 48h (latest tested): raw W2=695.87 p=0.6414  |  resid W2=-8.12 p=0.5095
+  hahn/MCF7/yH2AX @ 48h (latest tested): raw W2=1055.32 p=0.004995  |  resid W2=65.35 p=0.02797
+
+[Section C: T4b best-lag alignment -- raw | residualized]
+  kuentzelmann/NHDF (53BP1 vs yH2AX): raw best_lag=-7.00h p=0.2177822177822178  |  resid best_lag=-23.92h p=0.7902097902097902
+  kuentzelmann/U87 (53BP1 vs yH2AX): raw best_lag=-20.00h p=0.19880119880119881  |  resid best_lag=+3.00h p=0.998001998001998
+  hahn/HGF (Mre11 vs yH2AX): raw best_lag=+23.00h p=0.4565434565434565  |  resid best_lag=+47.84h p=0.7702297702297702
+  hahn/MCF7 (Mre11 vs yH2AX): raw best_lag=-21.00h p=0.24775224775224775  |  resid best_lag=-47.00h p=0.8731268731268731

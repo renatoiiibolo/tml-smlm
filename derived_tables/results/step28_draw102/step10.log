@@ -1,0 +1,61 @@
+02:05:28 [INFO] ======================================================================
+02:05:28 [INFO] step10_sparse_localization_robustness — View 2, T2
+02:05:28 [INFO] ======================================================================
+02:05:28 [INFO] Panels: ['scaleC_h0/hahn/Mre11', 'scaleC_h1/kuentzelmann/yH2AX', 'noise_h1/hahn/yH2AX']
+02:05:28 [INFO] 
+============================================================
+hahn/Mre11/scaleC_h0/lambda1
+============================================================
+02:05:29 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=42: resid_ba=0.6150 n_nz=1 indices=[299]
+02:05:30 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=11: resid_ba=0.6190 n_nz=2 indices=[230, 299]
+02:05:30 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=22: resid_ba=0.6204 n_nz=2 indices=[230, 299]
+02:05:31 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=33: resid_ba=0.6113 n_nz=1 indices=[299]
+02:05:32 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=44: resid_ba=0.6089 n_nz=1 indices=[299]
+02:05:32 [INFO]   [CV-seed] hahn/Mre11/scaleC_h0/lambda1 seed=55: resid_ba=0.6091 n_nz=1 indices=[299]
+02:05:33 [INFO]   [drop_0.16h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6034 (delta=-0.0116) jaccard_vs_full=1.0000
+02:05:34 [INFO]   [drop_0.5h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6169 (delta=+0.0019) jaccard_vs_full=0.5000
+02:05:35 [INFO]   [drop_1h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6251 (delta=+0.0101) jaccard_vs_full=0.5000
+02:05:35 [INFO]   [drop_24h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6150 (delta=+0.0001) jaccard_vs_full=0.5000
+02:05:35 [INFO]   [drop_2h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6401 (delta=+0.0251) jaccard_vs_full=0.5000
+02:05:37 [INFO]   [drop_3h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6065 (delta=-0.0084) jaccard_vs_full=1.0000
+02:05:38 [INFO]   [drop_48h] hahn/Mre11/scaleC_h0/lambda1: resid_ba=0.6149 (delta=-0.0001) jaccard_vs_full=1.0000
+02:05:38 [INFO] 
+============================================================
+kuentzelmann/yH2AX/scaleC_h1/lambda1
+============================================================
+02:05:49 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=42: resid_ba=0.6190 n_nz=10 indices=[61, 84, 121, 122, 134, 168, 192, 218, 280, 299]
+02:05:58 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=11: resid_ba=0.5769 n_nz=1 indices=[218]
+02:06:08 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=22: resid_ba=0.5873 n_nz=10 indices=[61, 84, 121, 122, 134, 168, 192, 218, 280, 299]
+02:06:19 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=33: resid_ba=0.5979 n_nz=2 indices=[218, 250]
+02:06:31 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=44: resid_ba=0.5796 n_nz=1 indices=[218]
+02:06:41 [INFO]   [CV-seed] kuentzelmann/yH2AX/scaleC_h1/lambda1 seed=55: resid_ba=0.5798 n_nz=2 indices=[218, 250]
+02:07:03 [INFO]   [drop_0.08h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.5802 (delta=-0.0389) jaccard_vs_full=0.1429
+02:07:17 [INFO]   [drop_0.5h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.6022 (delta=-0.0169) jaccard_vs_full=0.1667
+02:07:22 [INFO]   [drop_1h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.5956 (delta=-0.0234) jaccard_vs_full=0.0769
+02:07:44 [INFO]   [drop_24h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.6076 (delta=-0.0114) jaccard_vs_full=0.0000
+02:08:09 [INFO]   [drop_4h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.6172 (delta=-0.0018) jaccard_vs_full=0.0000
+02:08:17 [INFO]   [drop_8h] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.5284 (delta=-0.0906) jaccard_vs_full=0.2000
+02:08:27 [INFO]   [drop_control] kuentzelmann/yH2AX/scaleC_h1/lambda1: resid_ba=0.5912 (delta=-0.0279) jaccard_vs_full=0.0952
+02:08:27 [INFO] 
+============================================================
+hahn/yH2AX/noise_h1/lambda2
+============================================================
+02:09:13 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=42: resid_ba=0.6411 n_nz=7 indices=[103, 117, 118, 155, 156, 222, 298]
+02:10:13 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=11: resid_ba=0.6373 n_nz=10 indices=[91, 92, 96, 97, 103, 118, 156, 222, 295, 297]
+02:11:15 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=22: resid_ba=0.6410 n_nz=7 indices=[117, 118, 120, 145, 155, 222, 299]
+02:11:57 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=33: resid_ba=0.6482 n_nz=18 indices=[36, 40, 44, 49, 90, 91, 92, 96, 97, 103, 117, 118, 156, 181, 209, 222, 265, 295]
+02:13:00 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=44: resid_ba=0.6215 n_nz=21 indices=[36, 39, 40, 44, 49, 90, 92, 96, 97, 103, 117, 118, 156, 181, 202, 209, 222, 236, 265, 285, 295]
+02:13:52 [INFO]   [CV-seed] hahn/yH2AX/noise_h1/lambda2 seed=55: resid_ba=0.6463 n_nz=8 indices=[91, 96, 97, 103, 118, 156, 222, 295]
+02:15:05 [INFO]   [drop_0.16h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.6090 (delta=-0.0321) jaccard_vs_full=0.1000
+02:15:33 [INFO]   [drop_0.5h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.5728 (delta=-0.0683) jaccard_vs_full=0.0000
+02:15:40 [INFO]   [drop_1h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.5536 (delta=-0.0875) jaccard_vs_full=0.1250
+02:15:57 [INFO]   [drop_24h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.6487 (delta=+0.0076) jaccard_vs_full=0.0000
+02:16:19 [INFO]   [drop_2h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.6474 (delta=+0.0063) jaccard_vs_full=0.0714
+02:16:56 [INFO]   [drop_3h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.6261 (delta=-0.0150) jaccard_vs_full=0.1053
+02:17:20 [INFO]   [drop_48h] hahn/yH2AX/noise_h1/lambda2: resid_ba=0.6497 (delta=+0.0086) jaccard_vs_full=0.1818
+02:17:20 [INFO] 
+Results -> results_draw102/step10_fl_robustness.json
+02:17:20 [INFO] Summary -> results_draw102/step10_summary.txt
+02:17:20 [INFO] ======================================================================
+02:17:20 [INFO] step10 complete.
+02:17:20 [INFO] ======================================================================

@@ -1,0 +1,78 @@
+step28: the three signatures on new draws of the capped clouds
+======================================================================
+draws: [101, 102, 103]
+
+Audited coupling, cancer minus normal (published; draws; range over the published value and the draws; intervals over nuclei that exclude zero; interval of the published value)
+  view3 kuentzelmann : 0.3741; 0.3224, 0.3451, 0.3813; range [0.3224, 0.3813]; excluding zero 4 of 4; published interval [0.1506, 0.5865]
+  view3 hahn : 0.1464; 0.1458, 0.1173, 0.126; range [0.1173, 0.1464]; excluding zero 0 of 4; published interval [-0.0328, 0.3158]
+  view2 hahn hahn/Mre11-yH2AX/scaleC_h0: 0.1487; 0.2384, 0.2201, 0.1322; range [0.1322, 0.2384]; excluding zero 2 of 4; published interval [-0.0174, 0.3012]
+  view2 kuentzelmann kuentzelmann/yH2AX-53BP1/scaleC_h1: 0.1554; 0.1951, 0.0828, 0.1568; range [0.0828, 0.1951]; excluding zero 0 of 4; published interval [-0.0533, 0.369]
+  view2 hahn hahn/yH2AX-Mre11/noise_h1: 0.1902; 0.1705, 0.1684, 0.135; range [0.135, 0.1902]; excluding zero 1 of 4; published interval [0.0215, 0.3509]
+
+Baseline return, timepoints surviving Holm correction (linear adjustment)
+  kuentzelmann/NHDF/53BP1: published []
+      draw 101: []
+      draw 102: ['24h', '4h']
+      draw 103: ['24h', '4h']
+      number surviving (published, draws): [0, 0, 2, 2]; draws with the timepoint surviving, of 4: {'24h': 2, '4h': 2}
+  kuentzelmann/NHDF/yH2AX: published []
+      draw 101: []
+      draw 102: []
+      draw 103: []
+      number surviving (published, draws): [0, 0, 0, 0]; draws with the timepoint surviving, of 4: {}
+  kuentzelmann/U87/53BP1: published ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      draw 101: ['0.5h', '1h', '24h', '4h', '8h']
+      draw 102: ['0.08h', '0.5h', '1h', '24h', '4h', '8h']
+      draw 103: ['0.5h', '1h', '24h', '4h', '8h']
+      number surviving (published, draws): [6, 5, 6, 5]; draws with the timepoint surviving, of 4: {'0.08h': 2, '0.5h': 4, '1h': 4, '24h': 4, '4h': 4, '8h': 4}
+  kuentzelmann/U87/yH2AX: published ['4h']
+      draw 101: ['4h', '8h']
+      draw 102: ['0.5h', '4h']
+      draw 103: ['4h', '8h']
+      number surviving (published, draws): [1, 2, 2, 2]; draws with the timepoint surviving, of 4: {'0.5h': 1, '4h': 4, '8h': 2}
+  hahn/HGF/Mre11: published []
+      draw 101: []
+      draw 102: []
+      draw 103: []
+      number surviving (published, draws): [0, 0, 0, 0]; draws with the timepoint surviving, of 4: {}
+  hahn/HGF/yH2AX: published ['0.16h']
+      draw 101: ['0.16h']
+      draw 102: ['0.16h']
+      draw 103: ['0.16h']
+      number surviving (published, draws): [1, 1, 1, 1]; draws with the timepoint surviving, of 4: {'0.16h': 4}
+  hahn/MCF7/Mre11: published []
+      draw 101: []
+      draw 102: []
+      draw 103: []
+      number surviving (published, draws): [0, 0, 0, 0]; draws with the timepoint surviving, of 4: {}
+  hahn/MCF7/yH2AX: published []
+      draw 101: []
+      draw 102: []
+      draw 103: []
+      number surviving (published, draws): [0, 0, 0, 0]; draws with the timepoint surviving, of 4: {}
+
+Spatial scale (View 2): balanced accuracy (seed 42) and selected position at each timepoint
+  hahn/Mre11/scaleC_h0/lambda1: published 0.649; 101: 0.648, 102: 0.615, 103: 0.644; range 0.615 to 0.649
+      0.16h: published [714.4]; 101: [712.5]; 102: [712.1]; 103: [712.5]
+      0.5h: published [714.4]; 101: []; 102: []; 103: []
+      1h: published [714.4]; 101: [712.5]; 102: [712.1]; 103: [712.5]
+      24h: published [714.4]; 101: [712.5]; 102: [712.1]; 103: [712.5]
+      2h: published []; 101: [712.5]; 102: []; 103: [712.5]
+      3h: published []; 101: [712.5]; 102: [712.1]; 103: [712.5]
+      48h: published [714.4]; 101: [712.5]; 102: [712.1]; 103: []
+  kuentzelmann/yH2AX/scaleC_h1/lambda1: published 0.592; 101: 0.555, 102: 0.619, 103: 0.566; range 0.555 to 0.619
+      0.08h: published [1826.2, 1937.2]; 101: [1744.0, 2051.0]; 102: [1706.0, 2061.2]; 103: [1922.4, 2055.7]
+      0.5h: published [1923.4]; 101: []; 102: [1121.1, 1169.9, 1949.8]; 103: [1950.5]
+      1h: published [1083.2, 1319.3, 1895.6]; 101: [1081.3, 1144.1]; 102: []; 103: [1073.5]
+      24h: published [1853.9]; 101: [1855.6]; 102: [1866.2]; 103: [2097.8]
+      4h: published []; 101: []; 102: []; 103: []
+      8h: published [1534.5]; 101: [1925.4]; 102: []; 103: [1613.7]
+      control: published [1201.2]; 101: [1199.9]; 102: [1197.7]; 103: [1199.8]
+  hahn/yH2AX/noise_h1/lambda2: published 0.631; 101: 0.652, 102: 0.641, 103: 0.634; range 0.631 to 0.652
+      0.16h: published [1246.6]; 101: [715.0, 1181.5, 1251.3]; 102: [797.4, 1241.8]; 103: []
+      0.5h: published [1102.8]; 101: []; 102: [1106.7]; 103: []
+      1h: published [1111.5]; 101: [1142.3]; 102: []; 103: []
+      24h: published [1172.5]; 101: [1172.8]; 102: []; 103: [1172.4]
+      2h: published [1081.0]; 101: [1059.5]; 102: [1058.8]; 103: [1085.2]
+      3h: published [797.7]; 101: [723.8, 793.5]; 102: [762.5, 788.7, 1150.3]; 103: [793.2]
+      48h: published [1224.8]; 101: []; 102: []; 103: [1198.5]

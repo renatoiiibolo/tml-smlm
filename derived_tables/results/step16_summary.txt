@@ -1,0 +1,22 @@
+step16_count_resid_diagonal_check — summary
+======================================================================
+
+Does count-residualization (already applied throughout the pipeline) also reduce
+the diagonal correlation step9 found, for all 16 of step9's hahn-flagged features?
+
+hahn/Mre11/scaleC_h1_landscape_peak_t: raw=0.5031 -> count-resid=0.5776  (increased=True)
+hahn/Mre11/scaleC_h0_landscape_integral: raw=0.4272 -> count-resid=0.6019  (increased=True)
+hahn/Mre11/scaleC_h1_persistent_entropy: raw=0.4211 -> count-resid=0.0374  (increased=False)
+hahn/Mre11/noise_h1_persistent_entropy: raw=0.4152 -> count-resid=0.0677  (increased=False)
+hahn/Mre11/scaleC_h0_landscape_peak_t: raw=0.4128 -> count-resid=0.5504  (increased=True)
+hahn/Mre11/noise_h1_betti_var: raw=0.3882 -> count-resid=0.1432  (increased=False)
+hahn/Mre11/scaleC_h0_betti_var: raw=0.3562 -> count-resid=-0.1672  (increased=False)
+hahn/Mre11/scaleC_h1_betti_var: raw=0.3318 -> count-resid=0.0117  (increased=False)
+hahn/Mre11/noise_h1_landscape_peak_t: raw=0.3174 -> count-resid=0.5188  (increased=True)
+hahn/Mre11/scaleC_h0_betti_mean: raw=0.3159 -> count-resid=-0.1378  (increased=False)
+hahn/yH2AX/scaleC_h0_landscape_peak_t: raw=0.4832 -> count-resid=0.4688  (increased=False)
+hahn/yH2AX/scaleC_h0_landscape_integral: raw=0.4821 -> count-resid=0.5116  (increased=True)
+hahn/yH2AX/noise_h1_betti_var: raw=0.4222 -> count-resid=0.2391  (increased=False)
+hahn/yH2AX/scaleB_h0_betti_var: raw=0.3247 -> count-resid=-0.5871  (increased=True)
+hahn/yH2AX/scaleC_h1_betti_var: raw=0.3085 -> count-resid=0.1956  (increased=False)
+hahn/yH2AX/scaleC_h0_betti_var: raw=0.3042 -> count-resid=-0.011  (increased=False)
